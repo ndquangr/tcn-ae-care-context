@@ -39,7 +39,7 @@ Earliness component, 95 sub-datasets, 3 wind farms, turbine-cluster bootstrap in
 | `configs/grid/` | 33 grid configs (11 cells x 3 farms), `W_CONFIGS.json` ledger, `base/` |
 | `configs/checks/` | Robustness-check configs (28 cells x 3 farms = 84 files; 18 of the cells are the 54 optimizer-search configs) and the `X_CONFIGS.json` ledger |
 | `configs/optimizer_selection/` | TCN optimizer-selection configs: `tcn` (20) and `tcn_rf45` (10) |
-| `configs/care_to_compare/` | The three CARE-to-Compare farm configs used for the adaptive-threshold protocol |
+| `configs/care_to_compare/` | The three CARE-to-Compare farm configs used for the adaptive-threshold protocol (from EnergyFaultDetector, modified) |
 | `analysis/{A,B,C,E4,E5,M,R1,T,V2,X}/` | Analysis scripts, each with the compact tables it writes |
 | `results/summary/` | Compact per-event results of the sweep (`E2_rf/`) and reference tables read by the analysis and by `paper/make_floats.py` |
 | `paper/make_floats.py` | Rebuilds Tables I-V and Figures 1-4; the generated files are in `paper/tables`, `paper/figures` |
@@ -191,4 +191,6 @@ the upstream [EnergyFaultDetector](https://github.com/AEFDI/EnergyFaultDetector)
 
 ## Licence
 
-MIT, except `analysis/A/event_metadata.csv`, which is derived from the CARE dataset (CC BY-SA 4.0). The upstream MIT notice (Fraunhofer IEE) and the authors' own MIT notice are in `LICENSE`.
+MIT, except `analysis/A/event_metadata.csv`, which is derived from the CARE dataset (CC BY-SA 4.0). The authors' MIT notice is in `LICENSE`. The upstream MIT notice (Fraunhofer IEE) is in
+`energy_fault_detector/LICENSE` and covers the files of that directory and of `configs/care_to_compare/` that originate from upstream; the authors' additions and
+modifications there are listed in `CHANGES.md`.

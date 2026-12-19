@@ -28,6 +28,11 @@ re-diffed against a fresh upstream checkout.
 | `threshold_selectors/adaptive_threshold.py` | New parameter `n_threshold_features` for `AdaptiveThresholdSelector` (mutual-information feature selection before the threshold network). Not used by the configurations in this repository. |
 | `utils/visualisation.py` | `plot_score_with_threshold()` can additionally draw the true status labels; validates that `normal_index` covers the index of `scores`. |
 
+## Example configurations (`configs/care_to_compare/`)
+
+From the upstream CARE to Compare example. Farm A: the autoencoder layers follow Table 3 of the CARE paper (`[44, 25]`). Farm B:
+batch size 64 and 200 epochs, as in that table. Comments were removed. The threshold settings are those of the benchmark authors.
+
 ## Removed from the public copy
 
 `autoencoders/lstm_autoencoder.py`, `autoencoders/masked_autoencoder.py` (and their registrations), a code-citation note

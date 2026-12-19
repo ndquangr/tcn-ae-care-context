@@ -34,8 +34,8 @@ B_VERSION = "1"
 
 # ----------------------------------------------------------------------------------------------------------
 # P2 hyper-parameters = CARE / Gueck configuration of the repo.  Source of every value (file:line):
-#   configs/care_to_compare/windfarm_A.yaml   lines 49-59  (threshold_selector block)
-#   configs/care_to_compare/windfarm_B.yaml   lines 45-55
+#   configs/care_to_compare/windfarm_A.yaml  (threshold_selector block)
+#   configs/care_to_compare/windfarm_B.yaml  (threshold_selector block)
 #   farm C: windfarm_C.yaml line 61-65 = fbeta (P1 protocol, "paper baseline" comment) -> P2 == P1 at farm C
 # Parameters NOT given in those yaml files fall back to the constructor defaults of
 #   energy_fault_detector/threshold_selectors/adaptive_threshold.py:96-98 (__init__ signature):

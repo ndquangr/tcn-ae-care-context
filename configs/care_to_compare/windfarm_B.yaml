@@ -1,10 +1,5 @@
-# Farm B config — offshore, Germany, 9 turbines, 257 features
-# Paper Table 3: layers=[40,15,40], lr=0.003, noise=0, batch=64, epochs=200, threshold=adaptive, gamma=0.234, nn_size=36
-#
-# Version history (tag → results/aefdy/<tag>/all-farm/):
-#   v0  (untagged, all-farm/)     batch=128  epochs=100  CARE_B≈0.619
-#   v1+ (paper-fix-v1)            batch=64   epochs=200  CARE_B≈0.647  # fixed to paper — clear improvement
-
+# From the CARE to Compare example configurations of EnergyFaultDetector (https://github.com/AEFDI/EnergyFaultDetector),
+# Copyright 2025 Fraunhofer IEE, MIT licence (see energy_fault_detector/LICENSE); modified.
 train:
   data_clipping:
     lower_percentile: 0.001
@@ -30,10 +25,10 @@ train:
     name: default
     verbose: 0
     params:
-      batch_size: 64    # v0: 128 → v1+: 64 (paper Table 3)
+      batch_size: 64
       code_size: 15
       early_stopping: true
-      epochs: 200       # v0: 100 → v1+: 200 (paper Table 3)
+      epochs: 200
       layers:
       - 40
       learning_rate: 0.0029611612451500868

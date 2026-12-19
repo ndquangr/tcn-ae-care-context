@@ -1,12 +1,5 @@
-# Farm A config — onshore, Portugal (EDP data), 5 turbines, 86 features
-# Paper Table 3: layers=[44,25,4,25,44], lr=0.0018, noise=0.06, batch=64, epochs=200, threshold=adaptive, gamma=0.344, nn_size=23
-#
-# Version history (tag → results/aefdy/<tag>/all-farm/):
-#   v0  (untagged, all-farm/)     layers=[75,44,25] gamma=0.344  CARE_A≈0.588  (3 seeds)
-#   v1  (paper-fix-v1)            layers=[44,25]    gamma=0.344  CARE_A≈0.594  # architecture fixed to paper
-#   v2  (paper-fix-v2)            layers=[44,25]    gamma=0.22   CARE_A≈0.593  # coverage+0.061 accuracy-0.069 → zero net gain
-#   v3  (paper-fix-v3)            layers=[44,25]    gamma=0.344  CARE_A≈0.594  # reverted — same as v1, gamma=0.22 proved no benefit
-
+# From the CARE to Compare example configurations of EnergyFaultDetector (https://github.com/AEFDI/EnergyFaultDetector),
+# Copyright 2025 Fraunhofer IEE, MIT licence (see energy_fault_detector/LICENSE); modified.
 train:
   data_clipping:
     lower_percentile: 0.001
@@ -37,7 +30,7 @@ train:
       early_stopping: true
       epochs: 200
       layers:
-      - 44   # v0: 75 (extra layer, not in paper) → v1+: 44 (paper Table 3)
+      - 44
       - 25
       learning_rate: 0.0018241002968897644
       loss_name: mean_squared_error
@@ -50,7 +43,7 @@ train:
     fit_on_val: true
     name: adaptive
     params:
-      gamma: 0.344  # v0+v1: 0.344 (paper), v2: 0.22 (zero net CARE gain), v3: reverted to paper
+      gamma: 0.344
       nn_batch_size: 128
       nn_learning_rate: 0.001
       nn_size: 23

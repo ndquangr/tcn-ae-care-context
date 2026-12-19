@@ -5,8 +5,9 @@
 - Upstream: https://github.com/AEFDI/EnergyFaultDetector
 - Upstream commit the work was forked from: `506e2e1618933602efda91890ef39bd7980ea886` (2026-01-14).
 - Licence: MIT, Copyright 2025 Fraunhofer Institute for Energy Economics and Energy System Technology (IEE), Kassel.
-  The upstream licence text is reproduced verbatim at the top of `LICENSE`.
-- What is vendored: a trimmed copy of the `energy_fault_detector/` package. What differs from upstream is listed in
+  The upstream licence text is reproduced verbatim in `energy_fault_detector/LICENSE`.
+- What is vendored: a trimmed copy of the `energy_fault_detector/` package, and the three farm configurations in
+  `configs/care_to_compare/` (from the upstream CARE to Compare example, modified). What differs from upstream is listed in
   `CHANGES.md`.
 
 ## CARE to Compare dataset - not redistributed

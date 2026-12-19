@@ -1,33 +1,6 @@
-Copyright 2025, Fraunhofer Institute for Energy Economics and Energy System Technology (IEE), Kassel
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
-documentation files (the “Software”), to deal in the Software without restriction, including without limitation the
-rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to
-permit persons to whom the Software is furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the
-Software.
-
-THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
-WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
-COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
-OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
-================================================================================
-The text above is the licence of the upstream package (EnergyFaultDetector by
-Fraunhofer IEE), reproduced verbatim. It applies to the files under
-energy_fault_detector/ that originate from upstream.
-================================================================================
-
-MIT License - code written for this study
+MIT License
 
 Copyright (c) 2026 Quang Nguyen Dinh, Xuan Duc Nguyen, Manh Hung Nguyen
-
-This notice covers the files written by the authors of this repository: the
-training and configuration-generation scripts (aefdy.py, train/), the analysis
-scripts and the compact result files derived from the authors' own runs
-(analysis/, results/, paper/), the tests, and the authors' modifications of
-and additions to energy_fault_detector/ (listed in CHANGES.md).
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of
 this software and associated documentation files (the "Software"), to deal in
@@ -49,3 +22,6 @@ SOFTWARE.
 
 The CARE to Compare dataset is NOT part of this repository and is licensed
 separately (CC BY-SA 4.0, see README.md).
+
+The directories energy_fault_detector/ and configs/care_to_compare/ contain
+third-party material (Fraunhofer IEE, MIT), see energy_fault_detector/LICENSE.
