@@ -9,6 +9,12 @@ This repository holds the code written for the study (not the whole working hist
 training run it reports, the compact per-event results needed to recompute the statistics, and the script that rebuilds
 the tables and figures of the paper. It is released for transparency of the analysis.
 
+## Built on EnergyFaultDetector
+
+The training and scoring code builds on **[EnergyFaultDetector](https://github.com/AEFDI/EnergyFaultDetector)** by Fraunhofer IEE (MIT licence).
+This repository contains only a trimmed and modified copy, kept to reproduce the paper. For the complete, maintained package
+and its documentation, please go to the original repository. Our changes are listed in `CHANGES.md`.
+
 ## What the paper asks
 
 A temporal convolutional autoencoder (TCN-AE) scores anomalies on SCADA windows of wind turbines. Its *receptive field*
@@ -26,7 +32,7 @@ Earliness component, 95 sub-datasets, 3 wind farms, turbine-cluster bootstrap in
 
 | Path | Content |
 |---|---|
-| `energy_fault_detector/` | Trimmed copy of the upstream package (Fraunhofer IEE, MIT) plus the authors' TCN autoencoder; see `CHANGES.md`, `THIRD_PARTY.md` |
+| `energy_fault_detector/` | Trimmed copy of the [EnergyFaultDetector](https://github.com/AEFDI/EnergyFaultDetector) package (Fraunhofer IEE, MIT) plus the authors' TCN autoencoder; see `CHANGES.md`, `THIRD_PARTY.md` |
 | `aefdy.py` | Standalone CARE runner (per-event / per-farm / per-turbine training and scoring) |
 | `train/` | Config generators, grid and check runners, optimizer selection, result collectors |
 | `configs/sweep/` | 9 sweep configurations x 3 farms (`lr0.001_batch64`, 27 files) and the `lr0.0005_batch32` robustness variants of the RF 45 and RF 60 configurations (12 files); the 27 farm base configs in `farm_configs/` |
@@ -181,7 +187,7 @@ recomputation of table values from the result CSVs; and regeneration of the five
 ## Citation
 
 If you use this code, cite the paper above (publication details to be added) and the CARE to Compare dataset and
-the upstream EnergyFaultDetector (see `THIRD_PARTY.md`).
+the upstream [EnergyFaultDetector](https://github.com/AEFDI/EnergyFaultDetector) (see `THIRD_PARTY.md`).
 
 ## Licence
 
