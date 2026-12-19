@@ -191,6 +191,6 @@ the upstream [EnergyFaultDetector](https://github.com/AEFDI/EnergyFaultDetector)
 
 ## Licence
 
-MIT, except `analysis/A/event_metadata.csv`, which is derived from the CARE dataset (CC BY-SA 4.0). The authors' MIT notice is in `LICENSE`. The upstream MIT notice (Fraunhofer IEE) is in
+MIT, except `analysis/A/event_metadata.csv`, which is derived from the CARE dataset (CC BY-SA 4.0). The authors' MIT notice is in `LICENSE`. Third-party material is listed in `THIRD_PARTY.md`. The upstream MIT notice (Fraunhofer IEE) is in
 `energy_fault_detector/LICENSE` and covers the files of that directory and of `configs/care_to_compare/` that originate from upstream; the authors' additions and
 modifications there are listed in `CHANGES.md`.

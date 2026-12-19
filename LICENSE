@@ -19,9 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-The CARE to Compare dataset is NOT part of this repository and is licensed
-separately (CC BY-SA 4.0, see README.md).
-
-The directories energy_fault_detector/ and configs/care_to_compare/ contain
-third-party material (Fraunhofer IEE, MIT), see energy_fault_detector/LICENSE.

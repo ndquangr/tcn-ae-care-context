@@ -1,5 +1,12 @@
 # Third-party material
 
+The MIT licence in `LICENSE` covers the authors' own work. It does not cover the following material:
+
+- `energy_fault_detector/` and `configs/care_to_compare/` contain third-party material (Fraunhofer IEE, MIT), see
+  `energy_fault_detector/LICENSE`.
+- The CARE to Compare dataset is not part of this repository and is licensed separately (CC BY-SA 4.0). The derived table
+  `analysis/A/event_metadata.csv` is under the same licence.
+
 ## EnergyFaultDetector (AEFDI), Fraunhofer IEE - MIT licence
 
 - Upstream: https://github.com/AEFDI/EnergyFaultDetector
