@@ -1,0 +1,15 @@
+# Training environment (what the reported runs used, from the recorded environment of the grid runs).
+# Python 3.11. A GPU build of TensorFlow is needed for practical training times.
+numpy==1.26.4
+pandas==3.0.3
+scipy==1.16.3
+scikit-learn==1.7.0
+tensorflow==2.21.0
+keras==3.14.1
+h5py==3.14.0
+pyyaml==6.0.3
+cerberus==1.3.8
+optuna==4.9.0
+matplotlib==3.10.9
+chardet>=5.0
+requests~=2.32.4

@@ -1,0 +1,32 @@
+{
+  "all_farms_common_optimizer": false,
+  "cell": "X3F_RF15",
+  "config_dir": "runs/X3_selection/configs/X3F_RF15",
+  "endpoint": "RF15",
+  "note": "per-farm optimizer differs from the common one at >= 1 farm -> run 10 seeds",
+  "per_farm": {
+    "A": {
+      "batch": 64,
+      "fold": "foldA",
+      "lr": 0.001,
+      "sha256": "31458a4a1214d2c2ca44dd23919c0661322ae37af66ab1c60990895df7930a56",
+      "source_config": "configs/X3S_RF15_lr0.001_b64/windfarm_A_lr0.001_batch64.yaml"
+    },
+    "B": {
+      "batch": 64,
+      "fold": "foldB",
+      "lr": 0.001,
+      "sha256": "3bf27b80c5f98b8534b70a29fcbe0c90c15b0cde6771aaf74418830531e5d63f",
+      "source_config": "configs/X3S_RF15_lr0.001_b64/windfarm_B_lr0.001_batch64.yaml"
+    },
+    "C": {
+      "batch": 32,
+      "fold": "foldC",
+      "lr": 0.001,
+      "sha256": "313ac256f3d6f4c7d210bfa9d2f2636b049a7f1c6014bf255d4360fd44452aa4",
+      "source_config": "configs/X3S_RF15_lr0.001_b32/windfarm_C_lr0.001_batch32.yaml"
+    }
+  },
+  "reuse_of": null,
+  "suffix": "_perfarm"
+}

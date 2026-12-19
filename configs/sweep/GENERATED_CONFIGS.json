@@ -1,0 +1,353 @@
+{
+  "tcn_k8_L1_q1_rf15|A|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L1_q1_rf15/windfarm_A_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L1_q1_rf15",
+    "farm": "A",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L1_q1_rf15/windfarm_A_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L1_q1_rf15|B|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L1_q1_rf15/windfarm_B_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L1_q1_rf15",
+    "farm": "B",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L1_q1_rf15/windfarm_B_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L1_q1_rf15|C|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L1_q1_rf15/windfarm_C_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L1_q1_rf15",
+    "farm": "C",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L1_q1_rf15/windfarm_C_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L2_q1-1_rf30|A|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L2_q1-1_rf30/windfarm_A_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L2_q1-1_rf30",
+    "farm": "A",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L2_q1-1_rf30/windfarm_A_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L2_q1-1_rf30|B|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L2_q1-1_rf30/windfarm_B_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L2_q1-1_rf30",
+    "farm": "B",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L2_q1-1_rf30/windfarm_B_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L2_q1-1_rf30|C|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L2_q1-1_rf30/windfarm_C_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L2_q1-1_rf30",
+    "farm": "C",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L2_q1-1_rf30/windfarm_C_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L2_q1-2_rf45|A|lr=0.0005|batch=32": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L2_q1-2_rf45/windfarm_A_final.yaml",
+    "batch": 32,
+    "config_id": "tcn_k8_L2_q1-2_rf45",
+    "farm": "A",
+    "lr": 0.0005,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L2_q1-2_rf45/windfarm_A_lr0.0005_batch32.yaml"
+  },
+  "tcn_k8_L2_q1-2_rf45|A|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L2_q1-2_rf45/windfarm_A_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L2_q1-2_rf45",
+    "farm": "A",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L2_q1-2_rf45/windfarm_A_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L2_q1-2_rf45|B|lr=0.0005|batch=32": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L2_q1-2_rf45/windfarm_B_final.yaml",
+    "batch": 32,
+    "config_id": "tcn_k8_L2_q1-2_rf45",
+    "farm": "B",
+    "lr": 0.0005,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L2_q1-2_rf45/windfarm_B_lr0.0005_batch32.yaml"
+  },
+  "tcn_k8_L2_q1-2_rf45|B|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L2_q1-2_rf45/windfarm_B_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L2_q1-2_rf45",
+    "farm": "B",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L2_q1-2_rf45/windfarm_B_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L2_q1-2_rf45|C|lr=0.0005|batch=32": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L2_q1-2_rf45/windfarm_C_final.yaml",
+    "batch": 32,
+    "config_id": "tcn_k8_L2_q1-2_rf45",
+    "farm": "C",
+    "lr": 0.0005,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L2_q1-2_rf45/windfarm_C_lr0.0005_batch32.yaml"
+  },
+  "tcn_k8_L2_q1-2_rf45|C|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L2_q1-2_rf45/windfarm_C_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L2_q1-2_rf45",
+    "farm": "C",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L2_q1-2_rf45/windfarm_C_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L3_q1-1-1_rf45|A|lr=0.0005|batch=32": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L3_q1-1-1_rf45/windfarm_A_final.yaml",
+    "batch": 32,
+    "config_id": "tcn_k8_L3_q1-1-1_rf45",
+    "farm": "A",
+    "lr": 0.0005,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L3_q1-1-1_rf45/windfarm_A_lr0.0005_batch32.yaml"
+  },
+  "tcn_k8_L3_q1-1-1_rf45|A|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L3_q1-1-1_rf45/windfarm_A_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L3_q1-1-1_rf45",
+    "farm": "A",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L3_q1-1-1_rf45/windfarm_A_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L3_q1-1-1_rf45|B|lr=0.0005|batch=32": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L3_q1-1-1_rf45/windfarm_B_final.yaml",
+    "batch": 32,
+    "config_id": "tcn_k8_L3_q1-1-1_rf45",
+    "farm": "B",
+    "lr": 0.0005,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L3_q1-1-1_rf45/windfarm_B_lr0.0005_batch32.yaml"
+  },
+  "tcn_k8_L3_q1-1-1_rf45|B|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L3_q1-1-1_rf45/windfarm_B_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L3_q1-1-1_rf45",
+    "farm": "B",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L3_q1-1-1_rf45/windfarm_B_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L3_q1-1-1_rf45|C|lr=0.0005|batch=32": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L3_q1-1-1_rf45/windfarm_C_final.yaml",
+    "batch": 32,
+    "config_id": "tcn_k8_L3_q1-1-1_rf45",
+    "farm": "C",
+    "lr": 0.0005,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L3_q1-1-1_rf45/windfarm_C_lr0.0005_batch32.yaml"
+  },
+  "tcn_k8_L3_q1-1-1_rf45|C|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L3_q1-1-1_rf45/windfarm_C_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L3_q1-1-1_rf45",
+    "farm": "C",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L3_q1-1-1_rf45/windfarm_C_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L3_q1-1-2_rf60|A|lr=0.0005|batch=32": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L3_q1-1-2_rf60/windfarm_A_final.yaml",
+    "batch": 32,
+    "config_id": "tcn_k8_L3_q1-1-2_rf60",
+    "farm": "A",
+    "lr": 0.0005,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L3_q1-1-2_rf60/windfarm_A_lr0.0005_batch32.yaml"
+  },
+  "tcn_k8_L3_q1-1-2_rf60|A|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L3_q1-1-2_rf60/windfarm_A_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L3_q1-1-2_rf60",
+    "farm": "A",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L3_q1-1-2_rf60/windfarm_A_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L3_q1-1-2_rf60|B|lr=0.0005|batch=32": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L3_q1-1-2_rf60/windfarm_B_final.yaml",
+    "batch": 32,
+    "config_id": "tcn_k8_L3_q1-1-2_rf60",
+    "farm": "B",
+    "lr": 0.0005,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L3_q1-1-2_rf60/windfarm_B_lr0.0005_batch32.yaml"
+  },
+  "tcn_k8_L3_q1-1-2_rf60|B|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L3_q1-1-2_rf60/windfarm_B_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L3_q1-1-2_rf60",
+    "farm": "B",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L3_q1-1-2_rf60/windfarm_B_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L3_q1-1-2_rf60|C|lr=0.0005|batch=32": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L3_q1-1-2_rf60/windfarm_C_final.yaml",
+    "batch": 32,
+    "config_id": "tcn_k8_L3_q1-1-2_rf60",
+    "farm": "C",
+    "lr": 0.0005,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L3_q1-1-2_rf60/windfarm_C_lr0.0005_batch32.yaml"
+  },
+  "tcn_k8_L3_q1-1-2_rf60|C|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L3_q1-1-2_rf60/windfarm_C_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L3_q1-1-2_rf60",
+    "farm": "C",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L3_q1-1-2_rf60/windfarm_C_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L4_q1-1-1-1_rf60|A|lr=0.0005|batch=32": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L4_q1-1-1-1_rf60/windfarm_A_final.yaml",
+    "batch": 32,
+    "config_id": "tcn_k8_L4_q1-1-1-1_rf60",
+    "farm": "A",
+    "lr": 0.0005,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L4_q1-1-1-1_rf60/windfarm_A_lr0.0005_batch32.yaml"
+  },
+  "tcn_k8_L4_q1-1-1-1_rf60|A|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L4_q1-1-1-1_rf60/windfarm_A_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L4_q1-1-1-1_rf60",
+    "farm": "A",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L4_q1-1-1-1_rf60/windfarm_A_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L4_q1-1-1-1_rf60|B|lr=0.0005|batch=32": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L4_q1-1-1-1_rf60/windfarm_B_final.yaml",
+    "batch": 32,
+    "config_id": "tcn_k8_L4_q1-1-1-1_rf60",
+    "farm": "B",
+    "lr": 0.0005,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L4_q1-1-1-1_rf60/windfarm_B_lr0.0005_batch32.yaml"
+  },
+  "tcn_k8_L4_q1-1-1-1_rf60|B|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L4_q1-1-1-1_rf60/windfarm_B_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L4_q1-1-1-1_rf60",
+    "farm": "B",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L4_q1-1-1-1_rf60/windfarm_B_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L4_q1-1-1-1_rf60|C|lr=0.0005|batch=32": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L4_q1-1-1-1_rf60/windfarm_C_final.yaml",
+    "batch": 32,
+    "config_id": "tcn_k8_L4_q1-1-1-1_rf60",
+    "farm": "C",
+    "lr": 0.0005,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L4_q1-1-1-1_rf60/windfarm_C_lr0.0005_batch32.yaml"
+  },
+  "tcn_k8_L4_q1-1-1-1_rf60|C|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L4_q1-1-1-1_rf60/windfarm_C_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L4_q1-1-1-1_rf60",
+    "farm": "C",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L4_q1-1-1-1_rf60/windfarm_C_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L4_q1-1-1-2_rf71|A|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L4_q1-1-1-2_rf71/windfarm_A_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L4_q1-1-1-2_rf71",
+    "farm": "A",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L4_q1-1-1-2_rf71/windfarm_A_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L4_q1-1-1-2_rf71|B|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L4_q1-1-1-2_rf71/windfarm_B_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L4_q1-1-1-2_rf71",
+    "farm": "B",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L4_q1-1-1-2_rf71/windfarm_B_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L4_q1-1-1-2_rf71|C|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L4_q1-1-1-2_rf71/windfarm_C_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L4_q1-1-1-2_rf71",
+    "farm": "C",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L4_q1-1-1-2_rf71/windfarm_C_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L4_q1-2-4-8_rf213|A|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L4_q1-2-4-8_rf213/windfarm_A_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L4_q1-2-4-8_rf213",
+    "farm": "A",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L4_q1-2-4-8_rf213/windfarm_A_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L4_q1-2-4-8_rf213|B|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L4_q1-2-4-8_rf213/windfarm_B_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L4_q1-2-4-8_rf213",
+    "farm": "B",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L4_q1-2-4-8_rf213/windfarm_B_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L4_q1-2-4-8_rf213|C|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L4_q1-2-4-8_rf213/windfarm_C_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L4_q1-2-4-8_rf213",
+    "farm": "C",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L4_q1-2-4-8_rf213/windfarm_C_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L5_q1-1-1-1-1_rf71|A|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L5_q1-1-1-1-1_rf71/windfarm_A_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L5_q1-1-1-1-1_rf71",
+    "farm": "A",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L5_q1-1-1-1-1_rf71/windfarm_A_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L5_q1-1-1-1-1_rf71|B|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L5_q1-1-1-1-1_rf71/windfarm_B_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L5_q1-1-1-1-1_rf71",
+    "farm": "B",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L5_q1-1-1-1-1_rf71/windfarm_B_lr0.001_batch64.yaml"
+  },
+  "tcn_k8_L5_q1-1-1-1-1_rf71|C|lr=0.001|batch=64": {
+    "base": "configs/sweep/farm_configs/tcn_k8_L5_q1-1-1-1-1_rf71/windfarm_C_final.yaml",
+    "batch": 64,
+    "config_id": "tcn_k8_L5_q1-1-1-1-1_rf71",
+    "farm": "C",
+    "lr": 0.001,
+    "native_match": false,
+    "path": "configs/sweep/tcn_k8_L5_q1-1-1-1-1_rf71/windfarm_C_lr0.001_batch64.yaml"
+  }
+}

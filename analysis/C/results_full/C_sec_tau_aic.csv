@@ -1,0 +1,5 @@
+response,model,AIC,n_fixed,n_var,converged,optimizer,dAIC_vs_full,label
+earliness,full,-6216.933399796722,14,4,True,lbfgs,0.0,10 seeds
+earliness,additive,-6212.547938479132,13,4,True,lbfgs,4.385461317589943,10 seeds
+earliness,rf_only,-6214.398667673624,12,4,True,lbfgs,2.5347321230983653,10 seeds
+earliness,constrained_RF_over_tau,-6214.463898388312,12,4,True,lbfgs,2.4695014084099967,10 seeds

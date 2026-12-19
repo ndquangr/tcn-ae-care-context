@@ -1,0 +1,27 @@
+{
+  "max_abs_diff_primary": 9.974659986866641e-17,
+  "n_primary_rows": 9,
+  "max_abs_diff_models": 9.974659986866641e-17,
+  "n_model_rows": 81,
+  "farm_event_weight_totals": {
+    "A": {
+      "strat_min": 20,
+      "strat_max": 25,
+      "unstrat_min": 0,
+      "unstrat_max": 58
+    },
+    "B": {
+      "strat_min": 11,
+      "strat_max": 18,
+      "unstrat_min": 3,
+      "unstrat_max": 33
+    },
+    "C": {
+      "strat_min": 38,
+      "strat_max": 78,
+      "unstrat_min": 26,
+      "unstrat_max": 95
+    }
+  },
+  "passed": true
+}

@@ -1,0 +1,16 @@
+item,ok,detail
+"grid: every (cell,seed) has exactly the 95 event_ids 0..94",True,"40 runs, row counts [95]"
+grid: seeds == the 10 FAIR seeds,True,"[np.int64(0), np.int64(1), np.int64(7), np.int64(13), np.int64(42), np.int64(77), np.int64(123), np.int64(2024), np.int64(2718), np.int64(31415)]"
+grid: event_label constant across all runs for each event_id,True,max distinct labels 1
+grid: event_label == raw event_info.csv label,True,95/95 match
+"sweep: every (cell,seed) has exactly the 95 event_ids 0..94",True,"40 runs, row counts [95]"
+sweep: seeds == the 10 FAIR seeds,True,"[np.int64(0), np.int64(1), np.int64(7), np.int64(13), np.int64(42), np.int64(77), np.int64(123), np.int64(2024), np.int64(2718), np.int64(31415)]"
+sweep: event_label constant across all runs for each event_id,True,max distinct labels 1
+sweep: event_label == raw event_info.csv label,True,95/95 match
+sweep vs grid: event_id -> event_label identical,True,"95/95; n_anomaly grid=45, sweep=45"
+grid: farm per event_id unique and == event_info farm,True,"farm counts {'C': 58, 'A': 22, 'B': 15}"
+event_info.csv used for event->turbine map == grid dataset manifest (sha256),True,Wind Farm A/event_info.csv:sha256 match; Wind Farm B/event_info.csv:sha256 match; Wind Farm C/event_info.csv:sha256 match
+"event->turbine map: 95 events, 36 turbines (single map applied to both regimes)",True,"36 turbines; events/turbine [1, 2, 3, 4, 5, 6]"
+"grid: n scored windows constant across seeds for each (cell,event)",True,0 varying
+"sweep: n scored windows constant across seeds for each (cfg,event)",True,0 varying
+"same (cell,event): n scored windows grid == sweep",True,"events (of 95) with different window count per cell {'W_L72_RF15': 0, 'W_L72_RF30': 0, 'W_L72_RF60': 0, 'W_L72_RF213': 0}; max |diff|=0"

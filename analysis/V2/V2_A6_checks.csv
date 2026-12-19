@@ -1,0 +1,21 @@
+check,value
+P1 rows of B_events_long == C/results_full/grid_events.csv (index identical),True
+"max |diff| of weighted_score/f_beta/accuracy/max_criticality, B(P1) vs grid_events",0.0
+P1: f_beta_score has no NaN on anomaly sub-datasets (Coverage defined on all 45),True
+P1: n anomaly / normal sub-datasets in cube,45/50
+P2: f_beta_score has no NaN on anomaly sub-datasets (Coverage defined on all 45),True
+P2: n anomaly / normal sub-datasets in cube,45/50
+P1 Earliness/CARE/y_comb additive (18 terms): max |diff| vs C/results_full/C_sec_models.csv (all stat columns) [required <= 1e-12],9.71445146547012e-17
+"P1: max |diff| vs c_secondary.models_table (independent call, same cube/W)",0.0
+"P2: max |diff| vs c_secondary.models_table (independent call, same cube/W)",0.0
+P1/P2/P2-P1 Earliness/CARE/y_comb additive: max |diff| vs B/analysis/B_models_P1_P2_paired.csv,1.5178830414797062e-16
+"P1: 110 (cell,seed) point values of Earliness vs job table global_earliness: max |diff|",1.1102230246251565e-16
+"P1: 110 (cell,seed) point values of Coverage vs job table global_coverage: max |diff|",1.1102230246251565e-16
+"P1: 110 (cell,seed) point values of Accuracy vs job table global_accuracy: max |diff|",3.3306690738754696e-16
+"P1: 110 (cell,seed) point values of CARE vs job table global_care_score: max |diff|",2.220446049250313e-16
+"P1: 110 (cell,seed) point values of R_global (event-wise F0.5, extra) vs job table global_reliability: max |diff|",5.551115123125783e-17
+"P2: 110 (cell,seed) point values of Earliness vs job table global_earliness: max |diff|",1.1102230246251565e-16
+"P2: 110 (cell,seed) point values of Coverage vs job table global_coverage: max |diff|",1.1102230246251565e-16
+"P2: 110 (cell,seed) point values of Accuracy vs job table global_accuracy: max |diff|",4.440892098500626e-16
+"P2: 110 (cell,seed) point values of CARE vs job table global_care_score: max |diff|",2.220446049250313e-16
+"P2: 110 (cell,seed) point values of R_global (event-wise F0.5, extra) vs job table global_reliability: max |diff|",5.551115123125783e-17

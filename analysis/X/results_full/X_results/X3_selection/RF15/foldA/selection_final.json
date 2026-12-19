@@ -1,0 +1,67 @@
+{
+  "anchor": 64,
+  "batch_star": 64,
+  "best_score": 0.5914641844314223,
+  "best_value": 32,
+  "branch": "anchor",
+  "candidate_scores": {
+    "128": 0.5854897957972052,
+    "32": 0.5914641844314223,
+    "64": 0.5913793888984518
+  },
+  "candidate_seed": 42,
+  "delta": 0.0049785403808745715,
+  "endpoint": "RF15",
+  "fold": "foldA",
+  "leading_group": [
+    32,
+    64
+  ],
+  "lr_star": 0.001,
+  "notes": "candidates tied within delta and anchor is among them -> anchor (spec branch 3).",
+  "o0_mean": 0.5913793888984518,
+  "o0_scores": [
+    0.5896397064784671,
+    0.5972659045625622,
+    0.5959709036274522,
+    0.5880601019423414,
+    0.5859603278814359
+  ],
+  "o0_seeds": [
+    42,
+    0,
+    1,
+    123,
+    2024
+  ],
+  "protocol": "FAIR E1 protocol via select_optimizer.select_branch",
+  "runs_root": "runs",
+  "selected_value": 64,
+  "selection_farms": [
+    "B",
+    "C"
+  ],
+  "source_runs": {
+    "O0": [
+      "runs/X3S_RF15_foldA_lr0.001_b64/seed42",
+      "runs/X3S_RF15_foldA_lr0.001_b64/seed0",
+      "runs/X3S_RF15_foldA_lr0.001_b64/seed1",
+      "runs/X3S_RF15_foldA_lr0.001_b64/seed123",
+      "runs/X3S_RF15_foldA_lr0.001_b64/seed2024"
+    ],
+    "O1-a": [
+      "runs/X3S_RF15_foldA_lr0.0005_b64/seed42"
+    ],
+    "O1-c": [
+      "runs/X3S_RF15_foldA_lr0.003_b64/seed42"
+    ],
+    "O2-a": [
+      "runs/X3S_RF15_foldA_lr0.001_b32/seed42"
+    ],
+    "O2-c": [
+      "runs/X3S_RF15_foldA_lr0.001_b128/seed42"
+    ]
+  },
+  "stage": "o2",
+  "test_farm": "A"
+}

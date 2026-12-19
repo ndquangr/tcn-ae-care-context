@@ -1,0 +1,7 @@
+endpoint,farm,from_fold,lr,batch,all_farms_common,reuse_of
+RF15,A,foldA,0.001,64,False,
+RF15,B,foldB,0.001,64,False,
+RF15,C,foldC,0.001,32,False,
+RF213,A,foldA,0.001,64,False,
+RF213,B,foldB,0.003,64,False,
+RF213,C,foldC,0.001,32,False,

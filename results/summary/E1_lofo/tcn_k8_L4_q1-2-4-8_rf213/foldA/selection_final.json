@@ -1,0 +1,36 @@
+{
+  "anchor": 64,
+  "best_score": 0.5890685676349533,
+  "best_value": 32,
+  "branch": "anchor",
+  "candidate_scores": {
+    "128": 0.5814307416086482,
+    "32": 0.5890685676349533,
+    "64": 0.5865364047720859
+  },
+  "combo_dir": "E1_lofo/tcn_k8_L4_q1-2-4-8_rf213/foldA",
+  "delta": 0.00486983478128075,
+  "leading_group": [
+    32,
+    64
+  ],
+  "notes": "candidates tied within delta and anchor is among them -> anchor (spec branch 3).",
+  "o0_mean": 0.57306700398049,
+  "o0_scores": [
+    0.5775483780520013,
+    0.5673486319473457,
+    0.5787278445358048,
+    0.5705026883944695,
+    0.5712074769728287
+  ],
+  "selected_value": 64,
+  "source_paths": {
+    "o0": "[PosixPath('E1_lofo/tcn_k8_L4_q1-2-4-8_rf213/foldA/O0/rep0/metrics_per-event.json'), PosixPath('E1_lofo/tcn_k8_L4_q1-2-4-8_rf213/foldA/O0/rep1/metrics_per-event.json'), PosixPath('E1_lofo/tcn_k8_L4_q1-2-4-8_rf213/foldA/O0/rep2/metrics_per-event.json'), PosixPath('E1_lofo/tcn_k8_L4_q1-2-4-8_rf213/foldA/O0/rep3/metrics_per-event.json'), PosixPath('E1_lofo/tcn_k8_L4_q1-2-4-8_rf213/foldA/O0/rep4/metrics_per-event.json')]",
+    "o2": {
+      "O2-a": "E1_lofo/tcn_k8_L4_q1-2-4-8_rf213/foldA/O2/O2-a/metrics_per-event.json",
+      "O2-c": "E1_lofo/tcn_k8_L4_q1-2-4-8_rf213/foldA/O2/O2-c/metrics_per-event.json"
+    },
+    "o2_b_reused": "[PosixPath('E1_lofo/tcn_k8_L4_q1-2-4-8_rf213/foldA/O1/O1-c/metrics_per-event.json')]"
+  },
+  "stage": "o2"
+}

@@ -1,0 +1,25 @@
+{
+  "contrast_baseline_mean": 0.025507445208808953,
+  "contrast_e6_mean": 0.018809260563699116,
+  "delta_contrast_mean": -0.006698184645109839,
+  "delta_contrast_ci": [
+    -0.016820017210096825,
+    0.0043756697268052275
+  ],
+  "delta_contrast_wilcoxon_p": 0.20262160771231197,
+  "contrast_same_sign": true,
+  "corr_rf15": -0.27444403380926863,
+  "corr_rf213": 0.24710361586012153,
+  "pair_baseline_mean": -0.0010616283596499132,
+  "pair_baseline_p": 0.20262160771231197,
+  "pair_e6_mean": -0.0011986865051839212,
+  "pair_e6_p": 0.3862707203664827,
+  "delta_pair_mean": -0.0001370581455340081,
+  "delta_pair_ci": [
+    -0.004870205679508658,
+    0.004698874243693026
+  ],
+  "delta_pair_wilcoxon_p": 0.9593536340401635,
+  "null_to_significant_flip": false,
+  "significant_to_null_flip": false
+}

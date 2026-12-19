@@ -1,0 +1,440 @@
+{
+  "endpoint": "RF213",
+  "status": "PASS",
+  "n_runs_audited": 27,
+  "rows": [
+    {
+      "fold": "foldA",
+      "run": "runs/X3S_RF213_foldA_lr0.0005_b64/seed42",
+      "test_farm": "A",
+      "selection_farms": [
+        "B",
+        "C"
+      ],
+      "n_events": 73,
+      "farms_read": [
+        "B",
+        "C"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldA",
+      "run": "runs/X3S_RF213_foldA_lr0.001_b128/seed42",
+      "test_farm": "A",
+      "selection_farms": [
+        "B",
+        "C"
+      ],
+      "n_events": 73,
+      "farms_read": [
+        "B",
+        "C"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldA",
+      "run": "runs/X3S_RF213_foldA_lr0.001_b32/seed42",
+      "test_farm": "A",
+      "selection_farms": [
+        "B",
+        "C"
+      ],
+      "n_events": 73,
+      "farms_read": [
+        "B",
+        "C"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldA",
+      "run": "runs/X3S_RF213_foldA_lr0.001_b64/seed0",
+      "test_farm": "A",
+      "selection_farms": [
+        "B",
+        "C"
+      ],
+      "n_events": 73,
+      "farms_read": [
+        "B",
+        "C"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldA",
+      "run": "runs/X3S_RF213_foldA_lr0.001_b64/seed1",
+      "test_farm": "A",
+      "selection_farms": [
+        "B",
+        "C"
+      ],
+      "n_events": 73,
+      "farms_read": [
+        "B",
+        "C"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldA",
+      "run": "runs/X3S_RF213_foldA_lr0.001_b64/seed123",
+      "test_farm": "A",
+      "selection_farms": [
+        "B",
+        "C"
+      ],
+      "n_events": 73,
+      "farms_read": [
+        "B",
+        "C"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldA",
+      "run": "runs/X3S_RF213_foldA_lr0.001_b64/seed2024",
+      "test_farm": "A",
+      "selection_farms": [
+        "B",
+        "C"
+      ],
+      "n_events": 73,
+      "farms_read": [
+        "B",
+        "C"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldA",
+      "run": "runs/X3S_RF213_foldA_lr0.001_b64/seed42",
+      "test_farm": "A",
+      "selection_farms": [
+        "B",
+        "C"
+      ],
+      "n_events": 73,
+      "farms_read": [
+        "B",
+        "C"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldA",
+      "run": "runs/X3S_RF213_foldA_lr0.003_b64/seed42",
+      "test_farm": "A",
+      "selection_farms": [
+        "B",
+        "C"
+      ],
+      "n_events": 73,
+      "farms_read": [
+        "B",
+        "C"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldB",
+      "run": "runs/X3S_RF213_foldB_lr0.0005_b64/seed42",
+      "test_farm": "B",
+      "selection_farms": [
+        "A",
+        "C"
+      ],
+      "n_events": 80,
+      "farms_read": [
+        "A",
+        "C"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldB",
+      "run": "runs/X3S_RF213_foldB_lr0.001_b64/seed0",
+      "test_farm": "B",
+      "selection_farms": [
+        "A",
+        "C"
+      ],
+      "n_events": 80,
+      "farms_read": [
+        "A",
+        "C"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldB",
+      "run": "runs/X3S_RF213_foldB_lr0.001_b64/seed1",
+      "test_farm": "B",
+      "selection_farms": [
+        "A",
+        "C"
+      ],
+      "n_events": 80,
+      "farms_read": [
+        "A",
+        "C"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldB",
+      "run": "runs/X3S_RF213_foldB_lr0.001_b64/seed123",
+      "test_farm": "B",
+      "selection_farms": [
+        "A",
+        "C"
+      ],
+      "n_events": 80,
+      "farms_read": [
+        "A",
+        "C"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldB",
+      "run": "runs/X3S_RF213_foldB_lr0.001_b64/seed2024",
+      "test_farm": "B",
+      "selection_farms": [
+        "A",
+        "C"
+      ],
+      "n_events": 80,
+      "farms_read": [
+        "A",
+        "C"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldB",
+      "run": "runs/X3S_RF213_foldB_lr0.001_b64/seed42",
+      "test_farm": "B",
+      "selection_farms": [
+        "A",
+        "C"
+      ],
+      "n_events": 80,
+      "farms_read": [
+        "A",
+        "C"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldB",
+      "run": "runs/X3S_RF213_foldB_lr0.003_b128/seed42",
+      "test_farm": "B",
+      "selection_farms": [
+        "A",
+        "C"
+      ],
+      "n_events": 80,
+      "farms_read": [
+        "A",
+        "C"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldB",
+      "run": "runs/X3S_RF213_foldB_lr0.003_b32/seed42",
+      "test_farm": "B",
+      "selection_farms": [
+        "A",
+        "C"
+      ],
+      "n_events": 80,
+      "farms_read": [
+        "A",
+        "C"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldB",
+      "run": "runs/X3S_RF213_foldB_lr0.003_b64/seed42",
+      "test_farm": "B",
+      "selection_farms": [
+        "A",
+        "C"
+      ],
+      "n_events": 80,
+      "farms_read": [
+        "A",
+        "C"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldC",
+      "run": "runs/X3S_RF213_foldC_lr0.0005_b64/seed42",
+      "test_farm": "C",
+      "selection_farms": [
+        "A",
+        "B"
+      ],
+      "n_events": 37,
+      "farms_read": [
+        "A",
+        "B"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldC",
+      "run": "runs/X3S_RF213_foldC_lr0.001_b128/seed42",
+      "test_farm": "C",
+      "selection_farms": [
+        "A",
+        "B"
+      ],
+      "n_events": 37,
+      "farms_read": [
+        "A",
+        "B"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldC",
+      "run": "runs/X3S_RF213_foldC_lr0.001_b32/seed42",
+      "test_farm": "C",
+      "selection_farms": [
+        "A",
+        "B"
+      ],
+      "n_events": 37,
+      "farms_read": [
+        "A",
+        "B"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldC",
+      "run": "runs/X3S_RF213_foldC_lr0.001_b64/seed0",
+      "test_farm": "C",
+      "selection_farms": [
+        "A",
+        "B"
+      ],
+      "n_events": 37,
+      "farms_read": [
+        "A",
+        "B"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldC",
+      "run": "runs/X3S_RF213_foldC_lr0.001_b64/seed1",
+      "test_farm": "C",
+      "selection_farms": [
+        "A",
+        "B"
+      ],
+      "n_events": 37,
+      "farms_read": [
+        "A",
+        "B"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldC",
+      "run": "runs/X3S_RF213_foldC_lr0.001_b64/seed123",
+      "test_farm": "C",
+      "selection_farms": [
+        "A",
+        "B"
+      ],
+      "n_events": 37,
+      "farms_read": [
+        "A",
+        "B"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldC",
+      "run": "runs/X3S_RF213_foldC_lr0.001_b64/seed2024",
+      "test_farm": "C",
+      "selection_farms": [
+        "A",
+        "B"
+      ],
+      "n_events": 37,
+      "farms_read": [
+        "A",
+        "B"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldC",
+      "run": "runs/X3S_RF213_foldC_lr0.001_b64/seed42",
+      "test_farm": "C",
+      "selection_farms": [
+        "A",
+        "B"
+      ],
+      "n_events": 37,
+      "farms_read": [
+        "A",
+        "B"
+      ],
+      "ok": true,
+      "problems": ""
+    },
+    {
+      "fold": "foldC",
+      "run": "runs/X3S_RF213_foldC_lr0.003_b64/seed42",
+      "test_farm": "C",
+      "selection_farms": [
+        "A",
+        "B"
+      ],
+      "n_events": 37,
+      "farms_read": [
+        "A",
+        "B"
+      ],
+      "ok": true,
+      "problems": ""
+    }
+  ],
+  "rule": "test farm of a fold never trained and never read in that fold's selection CARE"
+}

@@ -1,0 +1,4 @@
+term,coef,se,t,p,n,dof,r2,source
+intercept,0.649806,0.008937,72.7118,0,90,78,0.3248,b2_regression_rf_depth.py
+log(RF),-0.008248,0.002842,-2.9023,0.00481353,90,78,0.3248,b2_regression_rf_depth.py
+depth,-0.001091,0.001604,-0.6802,0.498413,90,78,0.3248,b2_regression_rf_depth.py

@@ -1,0 +1,54 @@
+{
+  "label": "E4 gamma sensitivity, 11 cells x 10 seeds",
+  "jobs_per_m": {
+    "G0.50": {
+      "n_jobs": 110,
+      "n_events_min": 95,
+      "n_events_max": 95
+    },
+    "G0.75": {
+      "n_jobs": 110,
+      "n_events_min": 95,
+      "n_events_max": 95
+    },
+    "G1.00": {
+      "n_jobs": 110,
+      "n_events_min": 95,
+      "n_events_max": 95
+    },
+    "G1.25": {
+      "n_jobs": 110,
+      "n_events_min": 95,
+      "n_events_max": 95
+    },
+    "G1.50": {
+      "n_jobs": 110,
+      "n_events_min": 95,
+      "n_events_max": 95
+    }
+  },
+  "complete": true,
+  "farmC_identical_across_m": true,
+  "m1_events_in_E4": 10450,
+  "m1_events_in_B_P2": 10450,
+  "m1_events_matched": 10450,
+  "m1_event_int_mismatches": {
+    "tn": 0,
+    "fp": 0,
+    "fn": 0,
+    "tp": 0,
+    "max_criticality": 0,
+    "n_pred_pos": 0
+  },
+  "m1_event_max_abs_float_diff": {
+    "weighted_score": 1.1102230246251565e-16,
+    "f_beta_score": 1.1102230246251565e-16,
+    "accuracy": 1.1102230246251565e-16
+  },
+  "m1_jobs_matched": 110,
+  "m1_jobs_in_E4": 110,
+  "m1_jobs_in_B_P2": 110,
+  "m1_job_max_abs_diff": 1.1102230246251565e-16,
+  "m1_vs_B_pass": true,
+  "pass": true
+}

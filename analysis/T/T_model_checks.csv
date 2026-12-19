@@ -1,0 +1,9 @@
+outcome,tau_variant,check,long_wls,reduction,absdiff
+earliness,main,gamma: long-data WLS vs event-level reduction,0.008462269872676412,0.008462269872676407,5.204170427930421e-18
+earliness,s1_geomean,gamma: long-data WLS vs event-level reduction,0.005487781924242172,0.005487781924242263,9.107298248878237e-17
+earliness,s2_thr05,gamma: long-data WLS vs event-level reduction,0.07254613410773139,0.0725461341077313,9.71445146547012e-17
+earliness,A_statusrule,gamma: long-data WLS vs event-level reduction,0.010396919747048173,0.010396919747048138,3.469446951953614e-17
+y_comb,main,gamma: long-data WLS vs event-level reduction,-0.0045202154987896495,-0.0045202154987896495,0.0
+y_comb,s1_geomean,gamma: long-data WLS vs event-level reduction,-0.00548541789920667,-0.005485417899206639,3.122502256758253e-17
+y_comb,s2_thr05,gamma: long-data WLS vs event-level reduction,-0.00035137624422326187,-0.00035137624422325493,6.938893903907228e-18
+y_comb,A_statusrule,gamma: long-data WLS vs event-level reduction,-0.004273894951999525,-0.0042738949519995325,7.806255641895632e-18

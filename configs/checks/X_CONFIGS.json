@@ -1,0 +1,1831 @@
+{
+  "cells": {
+    "X1_L72_n1_k4": {
+      "config_dir": "configs/checks/X1_L72_n1_k4",
+      "experiment": "X1",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.kernel_size"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X1_L72_n1_k4/windfarm_A_lr0.001_batch64.yaml",
+          "sha256": "bb698baba2c77e397f1e2d4dc3a54d8ee188c41562c6251132b40943f0e1a256"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.kernel_size"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X1_L72_n1_k4/windfarm_B_lr0.001_batch64.yaml",
+          "sha256": "d4dd5d0430d7d671fe5c4aff7b637d425abc83a2b770d286850194a2d4222f5c"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.kernel_size"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X1_L72_n1_k4/windfarm_C_lr0.001_batch64.yaml",
+          "sha256": "1c00ad15ddc04043fba587b17886666c589225f5baa2e1d10a5b589ffb984237"
+        }
+      ],
+      "n_params_A": 26758,
+      "params": {
+        "L": 72,
+        "batch": 64,
+        "bottleneck": 16,
+        "dilations": [
+          1
+        ],
+        "filters": 64,
+        "kernel": 4,
+        "lr": 0.001,
+        "n_layers": 1,
+        "stride": 36
+      },
+      "rf_encoder": 4,
+      "rf_full": 7,
+      "rf_full_uncapped": 7,
+      "role": "run",
+      "suffix": "_lr0.001_batch64"
+    },
+    "X1_L72_n1_k8_f279": {
+      "config_dir": "configs/checks/X1_L72_n1_k8_f279",
+      "experiment": "X1",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.n_filters"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X1_L72_n1_k8_f279/windfarm_A_lr0.001_batch64.yaml",
+          "sha256": "d091bb494674623c1ccbc4b526fcfb905b0a9d4aab6eb98bdc1c08ddb64b4946"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.n_filters"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X1_L72_n1_k8_f279/windfarm_B_lr0.001_batch64.yaml",
+          "sha256": "cc4feff991a7e281ebd643193b1b02118547e8c490e8096525f50829c12f96ba"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.n_filters"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X1_L72_n1_k8_f279/windfarm_C_lr0.001_batch64.yaml",
+          "sha256": "fd9dc76c434ab0800677442af595accf35e8ad59728f7f60013540fedc754351"
+        }
+      ],
+      "n_params_A": 254518,
+      "params": {
+        "L": 72,
+        "batch": 64,
+        "bottleneck": 16,
+        "dilations": [
+          1
+        ],
+        "filters": 279,
+        "kernel": 8,
+        "lr": 0.001,
+        "n_layers": 1,
+        "stride": 36
+      },
+      "rf_encoder": 8,
+      "rf_full": 15,
+      "rf_full_uncapped": 15,
+      "role": "run",
+      "suffix": "_lr0.001_batch64"
+    },
+    "X1_L72_n2_k2": {
+      "config_dir": "configs/checks/X1_L72_n2_k2",
+      "experiment": "X1",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.kernel_size",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X1_L72_n2_k2/windfarm_A_lr0.001_batch64.yaml",
+          "sha256": "27c03e9e02c20497894ec4949c609e0645565678c5281922e09b7c005e1697ca"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.kernel_size",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X1_L72_n2_k2/windfarm_B_lr0.001_batch64.yaml",
+          "sha256": "f8750e9bcad54401af1c49b0d866cd6a44594685319fbf826f7ae4d6c37412cb"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.kernel_size",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X1_L72_n2_k2/windfarm_C_lr0.001_batch64.yaml",
+          "sha256": "eca3d1f43e65db4a5755e62bb1773d8f4fe6c3a000f18f7eb161aeffde99eaba"
+        }
+      ],
+      "n_params_A": 38470,
+      "params": {
+        "L": 72,
+        "batch": 64,
+        "bottleneck": 16,
+        "dilations": [
+          1,
+          1
+        ],
+        "filters": 64,
+        "kernel": 2,
+        "lr": 0.001,
+        "n_layers": 2,
+        "stride": 36
+      },
+      "rf_encoder": 3,
+      "rf_full": 6,
+      "rf_full_uncapped": 6,
+      "role": "run",
+      "suffix": "_lr0.001_batch64"
+    },
+    "X1_L72_n2_k4": {
+      "config_dir": "configs/checks/X1_L72_n2_k4",
+      "experiment": "X1",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.kernel_size",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X1_L72_n2_k4/windfarm_A_lr0.001_batch64.yaml",
+          "sha256": "49bc34792e3f5baca0b570d550e4c0e877f189f8ae91a8e4b8142d953d8a25a0"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.kernel_size",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X1_L72_n2_k4/windfarm_B_lr0.001_batch64.yaml",
+          "sha256": "781548e6a95ced78b8d7f2dc325e162375f90668b8e2eeb1b6631ed3ebbe04bd"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.kernel_size",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X1_L72_n2_k4/windfarm_C_lr0.001_batch64.yaml",
+          "sha256": "45e17826c719169af5ee95d16d7f91a71ac75d830a3255ec2bb5f735567b0769"
+        }
+      ],
+      "n_params_A": 63814,
+      "params": {
+        "L": 72,
+        "batch": 64,
+        "bottleneck": 16,
+        "dilations": [
+          1,
+          1
+        ],
+        "filters": 64,
+        "kernel": 4,
+        "lr": 0.001,
+        "n_layers": 2,
+        "stride": 36
+      },
+      "rf_encoder": 7,
+      "rf_full": 14,
+      "rf_full_uncapped": 14,
+      "role": "run",
+      "suffix": "_lr0.001_batch64"
+    },
+    "X1_L72_n4_k2": {
+      "config_dir": "configs/checks/X1_L72_n4_k2",
+      "experiment": "X1",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.kernel_size",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X1_L72_n4_k2/windfarm_A_lr0.001_batch64.yaml",
+          "sha256": "5ab9b6f5a6fe55ad5c14e4eaabbebeffee6a319d873bd25df97d0a9f923d4c5c"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.kernel_size",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X1_L72_n4_k2/windfarm_B_lr0.001_batch64.yaml",
+          "sha256": "55fcd95d440dfc6434b73ff41eccab4f235d22ebf8e3f2970587ffb0416ca830"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.kernel_size",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X1_L72_n4_k2/windfarm_C_lr0.001_batch64.yaml",
+          "sha256": "12223291b9482d64ae938e2131e1c2d8048a4abbdec65292e94854bfc559ee8b"
+        }
+      ],
+      "n_params_A": 79814,
+      "params": {
+        "L": 72,
+        "batch": 64,
+        "bottleneck": 16,
+        "dilations": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "filters": 64,
+        "kernel": 2,
+        "lr": 0.001,
+        "n_layers": 4,
+        "stride": 36
+      },
+      "rf_encoder": 5,
+      "rf_full": 12,
+      "rf_full_uncapped": 12,
+      "role": "run",
+      "suffix": "_lr0.001_batch64"
+    },
+    "X1_L72_n4_k4": {
+      "config_dir": "configs/checks/X1_L72_n4_k4",
+      "experiment": "X1",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.kernel_size",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X1_L72_n4_k4/windfarm_A_lr0.001_batch64.yaml",
+          "sha256": "26862813300f7bb1578070a663b44d707cc5375aea11626fe08da9cff3c79e6c"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.kernel_size",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X1_L72_n4_k4/windfarm_B_lr0.001_batch64.yaml",
+          "sha256": "6929f34e2a802a9407417599e3bf24d4187d19f86370daa23c3bb475553dfe6b"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.kernel_size",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X1_L72_n4_k4/windfarm_C_lr0.001_batch64.yaml",
+          "sha256": "a05c744999d72391418ae649612b8f6bfbb7589d79a640e7c1985a5e47fb48dc"
+        }
+      ],
+      "n_params_A": 137926,
+      "params": {
+        "L": 72,
+        "batch": 64,
+        "bottleneck": 16,
+        "dilations": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "filters": 64,
+        "kernel": 4,
+        "lr": 0.001,
+        "n_layers": 4,
+        "stride": 36
+      },
+      "rf_encoder": 13,
+      "rf_full": 28,
+      "rf_full_uncapped": 28,
+      "role": "run",
+      "suffix": "_lr0.001_batch64"
+    },
+    "X3S_RF15_lr0.0005_b128": {
+      "config_dir": "configs/checks/X3S_RF15_lr0.0005_b128",
+      "experiment": "X3",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.learning_rate"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X3S_RF15_lr0.0005_b128/windfarm_A_lr0.0005_batch128.yaml",
+          "sha256": "d6b1f13b3b8d53f1bfe65cfbb2e8a8588cea7deb91246be8192c6c01d1002dfa"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.learning_rate"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X3S_RF15_lr0.0005_b128/windfarm_B_lr0.0005_batch128.yaml",
+          "sha256": "cc1474b2ee11a61b1f6a720a7515e634bea3d77dbaed01aff182331aaf52464a"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.learning_rate"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X3S_RF15_lr0.0005_b128/windfarm_C_lr0.0005_batch128.yaml",
+          "sha256": "3f92e52d444394848684087cfa91bcceba4e2b5a813c14217bf09f2b7b305e84"
+        }
+      ],
+      "n_params_A": 44678,
+      "params": {
+        "L": 72,
+        "batch": 128,
+        "bottleneck": 16,
+        "dilations": [
+          1
+        ],
+        "filters": 64,
+        "kernel": 8,
+        "lr": 0.0005,
+        "n_layers": 1,
+        "stride": 36
+      },
+      "rf_encoder": 8,
+      "rf_full": 15,
+      "rf_full_uncapped": 15,
+      "role": "search_config",
+      "suffix": "_lr0.0005_batch128"
+    },
+    "X3S_RF15_lr0.0005_b32": {
+      "config_dir": "configs/checks/X3S_RF15_lr0.0005_b32",
+      "experiment": "X3",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.learning_rate"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X3S_RF15_lr0.0005_b32/windfarm_A_lr0.0005_batch32.yaml",
+          "sha256": "9649695c6e5218ff9d0c162e8e82b7ab488a0caf1129220be8269aa3c70993ea"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.learning_rate"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X3S_RF15_lr0.0005_b32/windfarm_B_lr0.0005_batch32.yaml",
+          "sha256": "060b967d95d3d05ad6f0320a1f92be2f2984d434d9efd10f8b6596247749c2b7"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.learning_rate"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X3S_RF15_lr0.0005_b32/windfarm_C_lr0.0005_batch32.yaml",
+          "sha256": "9b525e9bd1555932118e26bfa0cecdb999ceef153e7cb7cae9ee08bd7fbe3b06"
+        }
+      ],
+      "n_params_A": 44678,
+      "params": {
+        "L": 72,
+        "batch": 32,
+        "bottleneck": 16,
+        "dilations": [
+          1
+        ],
+        "filters": 64,
+        "kernel": 8,
+        "lr": 0.0005,
+        "n_layers": 1,
+        "stride": 36
+      },
+      "rf_encoder": 8,
+      "rf_full": 15,
+      "rf_full_uncapped": 15,
+      "role": "search_config",
+      "suffix": "_lr0.0005_batch32"
+    },
+    "X3S_RF15_lr0.0005_b64": {
+      "config_dir": "configs/checks/X3S_RF15_lr0.0005_b64",
+      "experiment": "X3",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.learning_rate"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X3S_RF15_lr0.0005_b64/windfarm_A_lr0.0005_batch64.yaml",
+          "sha256": "a65e41a00e8dab6544642d58c204196110d64ca5eee5da872ff0d287d651276b"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.learning_rate"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X3S_RF15_lr0.0005_b64/windfarm_B_lr0.0005_batch64.yaml",
+          "sha256": "48cfbf8aa877fa70cfabd342823ff3cb0b513f2c102b13dc81afd8c89d48b146"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.learning_rate"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X3S_RF15_lr0.0005_b64/windfarm_C_lr0.0005_batch64.yaml",
+          "sha256": "db69fb79c02747027ca2e65ddf4ccc14fcc9d9f15387ac9fbc36ca69ea141d7e"
+        }
+      ],
+      "n_params_A": 44678,
+      "params": {
+        "L": 72,
+        "batch": 64,
+        "bottleneck": 16,
+        "dilations": [
+          1
+        ],
+        "filters": 64,
+        "kernel": 8,
+        "lr": 0.0005,
+        "n_layers": 1,
+        "stride": 36
+      },
+      "rf_encoder": 8,
+      "rf_full": 15,
+      "rf_full_uncapped": 15,
+      "role": "search_config",
+      "suffix": "_lr0.0005_batch64"
+    },
+    "X3S_RF15_lr0.001_b128": {
+      "config_dir": "configs/checks/X3S_RF15_lr0.001_b128",
+      "experiment": "X3",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X3S_RF15_lr0.001_b128/windfarm_A_lr0.001_batch128.yaml",
+          "sha256": "1cc6baac8ed8ed15ffbf2bf37c6efb2504c3cb96a427397cfc0dba6c3ab29146"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X3S_RF15_lr0.001_b128/windfarm_B_lr0.001_batch128.yaml",
+          "sha256": "c9856e89a4956f484b0d5c8dabe7b28fc51d7cbcec78488bbf52d75464ef1081"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X3S_RF15_lr0.001_b128/windfarm_C_lr0.001_batch128.yaml",
+          "sha256": "06010109995265d3bddaf23d7c01b203f1fe8c4bf21d9815f3404c338112df19"
+        }
+      ],
+      "n_params_A": 44678,
+      "params": {
+        "L": 72,
+        "batch": 128,
+        "bottleneck": 16,
+        "dilations": [
+          1
+        ],
+        "filters": 64,
+        "kernel": 8,
+        "lr": 0.001,
+        "n_layers": 1,
+        "stride": 36
+      },
+      "rf_encoder": 8,
+      "rf_full": 15,
+      "rf_full_uncapped": 15,
+      "role": "search_config",
+      "suffix": "_lr0.001_batch128"
+    },
+    "X3S_RF15_lr0.001_b32": {
+      "config_dir": "configs/checks/X3S_RF15_lr0.001_b32",
+      "experiment": "X3",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X3S_RF15_lr0.001_b32/windfarm_A_lr0.001_batch32.yaml",
+          "sha256": "46e0c3034aa3026c38060225243144a6b1ec7d7ed422e1893eb93f360cb98f3e"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X3S_RF15_lr0.001_b32/windfarm_B_lr0.001_batch32.yaml",
+          "sha256": "af017eb5daae302bbe5ce661810921f6694dd2fc2eb67bd03874113adbc1b113"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X3S_RF15_lr0.001_b32/windfarm_C_lr0.001_batch32.yaml",
+          "sha256": "7a17d8208416eb83370241855b53d56c71c45a69f57e73ed58da3db7e1d9047a"
+        }
+      ],
+      "n_params_A": 44678,
+      "params": {
+        "L": 72,
+        "batch": 32,
+        "bottleneck": 16,
+        "dilations": [
+          1
+        ],
+        "filters": 64,
+        "kernel": 8,
+        "lr": 0.001,
+        "n_layers": 1,
+        "stride": 36
+      },
+      "rf_encoder": 8,
+      "rf_full": 15,
+      "rf_full_uncapped": 15,
+      "role": "search_config",
+      "suffix": "_lr0.001_batch32"
+    },
+    "X3S_RF15_lr0.001_b64": {
+      "config_dir": "configs/checks/X3S_RF15_lr0.001_b64",
+      "experiment": "X3",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [],
+          "farm": "A",
+          "path": "configs/checks/X3S_RF15_lr0.001_b64/windfarm_A_lr0.001_batch64.yaml",
+          "sha256": "3ac8f7cf84ed02ab6da71ae94034f7164192947a2cc4a7358ea677bf03d39037"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [],
+          "farm": "B",
+          "path": "configs/checks/X3S_RF15_lr0.001_b64/windfarm_B_lr0.001_batch64.yaml",
+          "sha256": "054e1d416b1cefc5b7ce7813c82aa05d047851d3d04e007528c370ad2722feb7"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [],
+          "farm": "C",
+          "path": "configs/checks/X3S_RF15_lr0.001_b64/windfarm_C_lr0.001_batch64.yaml",
+          "sha256": "7a89839ed58408932fb71e866c4e709f784bf0c2f523cb8259823d795b63fe49"
+        }
+      ],
+      "n_params_A": 44678,
+      "params": {
+        "L": 72,
+        "batch": 64,
+        "bottleneck": 16,
+        "dilations": [
+          1
+        ],
+        "filters": 64,
+        "kernel": 8,
+        "lr": 0.001,
+        "n_layers": 1,
+        "stride": 36
+      },
+      "rf_encoder": 8,
+      "rf_full": 15,
+      "rf_full_uncapped": 15,
+      "role": "search_config",
+      "suffix": "_lr0.001_batch64"
+    },
+    "X3S_RF15_lr0.003_b128": {
+      "config_dir": "configs/checks/X3S_RF15_lr0.003_b128",
+      "experiment": "X3",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.learning_rate"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X3S_RF15_lr0.003_b128/windfarm_A_lr0.003_batch128.yaml",
+          "sha256": "012474674f53e856d32fb208e5dbbba07e1f7fa61fd869b84a2bda975a5c47ea"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.learning_rate"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X3S_RF15_lr0.003_b128/windfarm_B_lr0.003_batch128.yaml",
+          "sha256": "b3f51112aa23506356ee5ea6b849b4bf6d24f8205b19edbe1f6a9136321d800f"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.learning_rate"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X3S_RF15_lr0.003_b128/windfarm_C_lr0.003_batch128.yaml",
+          "sha256": "e552aa93875b035aeb74c2205a96b71f8b965f3dc1d44acc994df2f6c95d0283"
+        }
+      ],
+      "n_params_A": 44678,
+      "params": {
+        "L": 72,
+        "batch": 128,
+        "bottleneck": 16,
+        "dilations": [
+          1
+        ],
+        "filters": 64,
+        "kernel": 8,
+        "lr": 0.003,
+        "n_layers": 1,
+        "stride": 36
+      },
+      "rf_encoder": 8,
+      "rf_full": 15,
+      "rf_full_uncapped": 15,
+      "role": "search_config",
+      "suffix": "_lr0.003_batch128"
+    },
+    "X3S_RF15_lr0.003_b32": {
+      "config_dir": "configs/checks/X3S_RF15_lr0.003_b32",
+      "experiment": "X3",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.learning_rate"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X3S_RF15_lr0.003_b32/windfarm_A_lr0.003_batch32.yaml",
+          "sha256": "b9c5a2331a62a5d1ec08fdff7c05f68674e3de48432ed2d38267c62bb832bc79"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.learning_rate"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X3S_RF15_lr0.003_b32/windfarm_B_lr0.003_batch32.yaml",
+          "sha256": "b2abdea95f38004b42370eefacd1e7edd56f3af3a6c4a3c247b34ad1618dcdbc"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.learning_rate"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X3S_RF15_lr0.003_b32/windfarm_C_lr0.003_batch32.yaml",
+          "sha256": "b7f253c1a873c615e06d21363be96c628addcbfb49939908c7d36c3ab6f75717"
+        }
+      ],
+      "n_params_A": 44678,
+      "params": {
+        "L": 72,
+        "batch": 32,
+        "bottleneck": 16,
+        "dilations": [
+          1
+        ],
+        "filters": 64,
+        "kernel": 8,
+        "lr": 0.003,
+        "n_layers": 1,
+        "stride": 36
+      },
+      "rf_encoder": 8,
+      "rf_full": 15,
+      "rf_full_uncapped": 15,
+      "role": "search_config",
+      "suffix": "_lr0.003_batch32"
+    },
+    "X3S_RF15_lr0.003_b64": {
+      "config_dir": "configs/checks/X3S_RF15_lr0.003_b64",
+      "experiment": "X3",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.learning_rate"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X3S_RF15_lr0.003_b64/windfarm_A_lr0.003_batch64.yaml",
+          "sha256": "147fbd1f4b58261abd004f3015d7ab60db7dd4748f65e16a07c6c4a5493b4cbb"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.learning_rate"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X3S_RF15_lr0.003_b64/windfarm_B_lr0.003_batch64.yaml",
+          "sha256": "5ca5eedb4c048cde8a9295a558fac2c0766848b9895af89ef8b8e7887ade7beb"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.learning_rate"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X3S_RF15_lr0.003_b64/windfarm_C_lr0.003_batch64.yaml",
+          "sha256": "044e8cf281380b309892ade3fd05a2e6af623ad83c584647e7d44d6ea680d4b2"
+        }
+      ],
+      "n_params_A": 44678,
+      "params": {
+        "L": 72,
+        "batch": 64,
+        "bottleneck": 16,
+        "dilations": [
+          1
+        ],
+        "filters": 64,
+        "kernel": 8,
+        "lr": 0.003,
+        "n_layers": 1,
+        "stride": 36
+      },
+      "rf_encoder": 8,
+      "rf_full": 15,
+      "rf_full_uncapped": 15,
+      "role": "search_config",
+      "suffix": "_lr0.003_batch64"
+    },
+    "X3S_RF213_lr0.0005_b128": {
+      "config_dir": "configs/checks/X3S_RF213_lr0.0005_b128",
+      "experiment": "X3",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.learning_rate",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X3S_RF213_lr0.0005_b128/windfarm_A_lr0.0005_batch128.yaml",
+          "sha256": "9e144909f0bf3c2b2f061a7a3abe2016209270ed0869c004034130e25edf8b92"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.learning_rate",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X3S_RF213_lr0.0005_b128/windfarm_B_lr0.0005_batch128.yaml",
+          "sha256": "1059929f7b7688d6124334c1391760f2e91291725513ad70dcf7ed9143b82359"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.learning_rate",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X3S_RF213_lr0.0005_b128/windfarm_C_lr0.0005_batch128.yaml",
+          "sha256": "e1062b902422319fc3a67a4ae53d4c1c5506ab9e5ae3c6f31ea560b2a35269e7"
+        }
+      ],
+      "n_params_A": 254150,
+      "params": {
+        "L": 72,
+        "batch": 128,
+        "bottleneck": 16,
+        "dilations": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "filters": 64,
+        "kernel": 8,
+        "lr": 0.0005,
+        "n_layers": 4,
+        "stride": 36
+      },
+      "rf_encoder": 106,
+      "rf_full": 72,
+      "rf_full_uncapped": 213,
+      "role": "search_config",
+      "suffix": "_lr0.0005_batch128"
+    },
+    "X3S_RF213_lr0.0005_b32": {
+      "config_dir": "configs/checks/X3S_RF213_lr0.0005_b32",
+      "experiment": "X3",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.learning_rate",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X3S_RF213_lr0.0005_b32/windfarm_A_lr0.0005_batch32.yaml",
+          "sha256": "8018b624a934e506ef28f27f1065202e464eed6d88aca4f2d8118840916118e7"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.learning_rate",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X3S_RF213_lr0.0005_b32/windfarm_B_lr0.0005_batch32.yaml",
+          "sha256": "1744cf22fc9f4963aebd56a30cb024c4e480a4a66f947d6e249b02b2bcae4f28"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.learning_rate",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X3S_RF213_lr0.0005_b32/windfarm_C_lr0.0005_batch32.yaml",
+          "sha256": "acfe8703809b6c3404ec1f6a753cbf5bd8e36c56f18e243de22d0528d5be6936"
+        }
+      ],
+      "n_params_A": 254150,
+      "params": {
+        "L": 72,
+        "batch": 32,
+        "bottleneck": 16,
+        "dilations": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "filters": 64,
+        "kernel": 8,
+        "lr": 0.0005,
+        "n_layers": 4,
+        "stride": 36
+      },
+      "rf_encoder": 106,
+      "rf_full": 72,
+      "rf_full_uncapped": 213,
+      "role": "search_config",
+      "suffix": "_lr0.0005_batch32"
+    },
+    "X3S_RF213_lr0.0005_b64": {
+      "config_dir": "configs/checks/X3S_RF213_lr0.0005_b64",
+      "experiment": "X3",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.learning_rate",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X3S_RF213_lr0.0005_b64/windfarm_A_lr0.0005_batch64.yaml",
+          "sha256": "1dadd8722c4de23cc739b42bb584b5ca911d61dbf7d2c85036b0a340bb48dbd6"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.learning_rate",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X3S_RF213_lr0.0005_b64/windfarm_B_lr0.0005_batch64.yaml",
+          "sha256": "151d0836be9daa67ef5d99e7000b22180498e4077287f3b46cb39511d8dd3669"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.learning_rate",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X3S_RF213_lr0.0005_b64/windfarm_C_lr0.0005_batch64.yaml",
+          "sha256": "867a50d7a800cb511d33d59a35c6073237f43ea799614e8e0681b19b219684c4"
+        }
+      ],
+      "n_params_A": 254150,
+      "params": {
+        "L": 72,
+        "batch": 64,
+        "bottleneck": 16,
+        "dilations": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "filters": 64,
+        "kernel": 8,
+        "lr": 0.0005,
+        "n_layers": 4,
+        "stride": 36
+      },
+      "rf_encoder": 106,
+      "rf_full": 72,
+      "rf_full_uncapped": 213,
+      "role": "search_config",
+      "suffix": "_lr0.0005_batch64"
+    },
+    "X3S_RF213_lr0.001_b128": {
+      "config_dir": "configs/checks/X3S_RF213_lr0.001_b128",
+      "experiment": "X3",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X3S_RF213_lr0.001_b128/windfarm_A_lr0.001_batch128.yaml",
+          "sha256": "fa192ca1765f33c6b96298961090409afa63ee7b8bfa2eb2d91d5cef996dc8f6"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X3S_RF213_lr0.001_b128/windfarm_B_lr0.001_batch128.yaml",
+          "sha256": "4b1d94a08ca7fa45ede25a88890e7a7bfb837881401f13bc2ad19c5f6cf3d95c"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X3S_RF213_lr0.001_b128/windfarm_C_lr0.001_batch128.yaml",
+          "sha256": "bcba3b9db8d1d62d7df49167c06ca94a0f8eb2abc79d35ae52ba2eb913a363ba"
+        }
+      ],
+      "n_params_A": 254150,
+      "params": {
+        "L": 72,
+        "batch": 128,
+        "bottleneck": 16,
+        "dilations": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "filters": 64,
+        "kernel": 8,
+        "lr": 0.001,
+        "n_layers": 4,
+        "stride": 36
+      },
+      "rf_encoder": 106,
+      "rf_full": 72,
+      "rf_full_uncapped": 213,
+      "role": "search_config",
+      "suffix": "_lr0.001_batch128"
+    },
+    "X3S_RF213_lr0.001_b32": {
+      "config_dir": "configs/checks/X3S_RF213_lr0.001_b32",
+      "experiment": "X3",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X3S_RF213_lr0.001_b32/windfarm_A_lr0.001_batch32.yaml",
+          "sha256": "12d58b703aac39d0d67eb33babfb90bea11b1e7cb6d1d26ca6ca4d5e10b79254"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X3S_RF213_lr0.001_b32/windfarm_B_lr0.001_batch32.yaml",
+          "sha256": "bf7872e2850b01c92f86db0d54191b70a3358d8fa6ac0032028cb8bf8b4b27bb"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X3S_RF213_lr0.001_b32/windfarm_C_lr0.001_batch32.yaml",
+          "sha256": "d60e3b1f4746b8e7021a78c23c2b25c52b406c1708efa8fa79290d600eb612e2"
+        }
+      ],
+      "n_params_A": 254150,
+      "params": {
+        "L": 72,
+        "batch": 32,
+        "bottleneck": 16,
+        "dilations": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "filters": 64,
+        "kernel": 8,
+        "lr": 0.001,
+        "n_layers": 4,
+        "stride": 36
+      },
+      "rf_encoder": 106,
+      "rf_full": 72,
+      "rf_full_uncapped": 213,
+      "role": "search_config",
+      "suffix": "_lr0.001_batch32"
+    },
+    "X3S_RF213_lr0.001_b64": {
+      "config_dir": "configs/checks/X3S_RF213_lr0.001_b64",
+      "experiment": "X3",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X3S_RF213_lr0.001_b64/windfarm_A_lr0.001_batch64.yaml",
+          "sha256": "ce00580cf0fe6272065aaefe48c5620b7ed2a99d164b05b26c97176d12bfd2b0"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X3S_RF213_lr0.001_b64/windfarm_B_lr0.001_batch64.yaml",
+          "sha256": "63bdc8922020d5aa8cb3387bd307c90f2a5ddab996365815c5b09cddf9d66252"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X3S_RF213_lr0.001_b64/windfarm_C_lr0.001_batch64.yaml",
+          "sha256": "05fde0a4447cc97b0d150b1d74a98c7d86a78dcf6a53a8609ff3dcc166b92971"
+        }
+      ],
+      "n_params_A": 254150,
+      "params": {
+        "L": 72,
+        "batch": 64,
+        "bottleneck": 16,
+        "dilations": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "filters": 64,
+        "kernel": 8,
+        "lr": 0.001,
+        "n_layers": 4,
+        "stride": 36
+      },
+      "rf_encoder": 106,
+      "rf_full": 72,
+      "rf_full_uncapped": 213,
+      "role": "search_config",
+      "suffix": "_lr0.001_batch64"
+    },
+    "X3S_RF213_lr0.003_b128": {
+      "config_dir": "configs/checks/X3S_RF213_lr0.003_b128",
+      "experiment": "X3",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.learning_rate",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X3S_RF213_lr0.003_b128/windfarm_A_lr0.003_batch128.yaml",
+          "sha256": "2115f931a8d49b7e2851661a6d4fe2be62f9a37b80f842ecbd7c11765bb50c47"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.learning_rate",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X3S_RF213_lr0.003_b128/windfarm_B_lr0.003_batch128.yaml",
+          "sha256": "e20bdcbfa7b2197c63b4dbdedcdeb71a174ddc6b0f0d8a91b40c07ab1cab7090"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.learning_rate",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X3S_RF213_lr0.003_b128/windfarm_C_lr0.003_batch128.yaml",
+          "sha256": "c67851d3b4ae712194d6b21286e9c0797d4aabae2c6b1d4db6bbe6d85967df9d"
+        }
+      ],
+      "n_params_A": 254150,
+      "params": {
+        "L": 72,
+        "batch": 128,
+        "bottleneck": 16,
+        "dilations": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "filters": 64,
+        "kernel": 8,
+        "lr": 0.003,
+        "n_layers": 4,
+        "stride": 36
+      },
+      "rf_encoder": 106,
+      "rf_full": 72,
+      "rf_full_uncapped": 213,
+      "role": "search_config",
+      "suffix": "_lr0.003_batch128"
+    },
+    "X3S_RF213_lr0.003_b32": {
+      "config_dir": "configs/checks/X3S_RF213_lr0.003_b32",
+      "experiment": "X3",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.learning_rate",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X3S_RF213_lr0.003_b32/windfarm_A_lr0.003_batch32.yaml",
+          "sha256": "0906d29d6b77e550ee5073dace18b4cb3a2e717aef5dcd5e5399b9cdc5919aac"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.learning_rate",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X3S_RF213_lr0.003_b32/windfarm_B_lr0.003_batch32.yaml",
+          "sha256": "b424740c6a208dfd8ddd884b0491868e8053ccfbb3f9fdba17804709a18e2b7f"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.batch_size",
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.learning_rate",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X3S_RF213_lr0.003_b32/windfarm_C_lr0.003_batch32.yaml",
+          "sha256": "8262365e0720c4e0927ad1b32f497f7d9df599465ddf835a81a7f68be7bea91f"
+        }
+      ],
+      "n_params_A": 254150,
+      "params": {
+        "L": 72,
+        "batch": 32,
+        "bottleneck": 16,
+        "dilations": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "filters": 64,
+        "kernel": 8,
+        "lr": 0.003,
+        "n_layers": 4,
+        "stride": 36
+      },
+      "rf_encoder": 106,
+      "rf_full": 72,
+      "rf_full_uncapped": 213,
+      "role": "search_config",
+      "suffix": "_lr0.003_batch32"
+    },
+    "X3S_RF213_lr0.003_b64": {
+      "config_dir": "configs/checks/X3S_RF213_lr0.003_b64",
+      "experiment": "X3",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.learning_rate",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X3S_RF213_lr0.003_b64/windfarm_A_lr0.003_batch64.yaml",
+          "sha256": "d0389d347504e09948e8862fe150706f5b9c5a485f86234730af254eb18be7e6"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.learning_rate",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X3S_RF213_lr0.003_b64/windfarm_B_lr0.003_batch64.yaml",
+          "sha256": "10455640b8d7b82dc69bafbdd0177638bfd6a96d012a73651128bbfc25085717"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.learning_rate",
+            "train.autoencoder.params.n_layers"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X3S_RF213_lr0.003_b64/windfarm_C_lr0.003_batch64.yaml",
+          "sha256": "771875fe6d07f80b8fc2412f79c884d64a5ef124b97b4f5ce8d1d4fdc7a9cdaf"
+        }
+      ],
+      "n_params_A": 254150,
+      "params": {
+        "L": 72,
+        "batch": 64,
+        "bottleneck": 16,
+        "dilations": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "filters": 64,
+        "kernel": 8,
+        "lr": 0.003,
+        "n_layers": 4,
+        "stride": 36
+      },
+      "rf_encoder": 106,
+      "rf_full": 72,
+      "rf_full_uncapped": 213,
+      "role": "search_config",
+      "suffix": "_lr0.003_batch64"
+    },
+    "X5_L144_s36_RF15": {
+      "config_dir": "configs/checks/X5_L144_s36_RF15",
+      "experiment": "X5",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.sequence_length"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X5_L144_s36_RF15/windfarm_A_lr0.001_batch64.yaml",
+          "sha256": "26265419d6d925e1b5e7c263aad6b86af300378e986522871c0c81e573d4c708"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.sequence_length"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X5_L144_s36_RF15/windfarm_B_lr0.001_batch64.yaml",
+          "sha256": "c3eb31a7090eb1d49e67e794c4c34aea08a61277d81bda16dc6c4713a8641771"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.sequence_length"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X5_L144_s36_RF15/windfarm_C_lr0.001_batch64.yaml",
+          "sha256": "956afa93eb34cfb302c619a1c06d191ee4db54fbc5d2927a50eacb2035ba6c0e"
+        }
+      ],
+      "n_params_A": 44678,
+      "params": {
+        "L": 144,
+        "batch": 64,
+        "bottleneck": 16,
+        "dilations": [
+          1
+        ],
+        "filters": 64,
+        "kernel": 8,
+        "lr": 0.001,
+        "n_layers": 1,
+        "stride": 36
+      },
+      "rf_encoder": 8,
+      "rf_full": 15,
+      "rf_full_uncapped": 15,
+      "role": "run",
+      "suffix": "_lr0.001_batch64"
+    },
+    "X5_L144_s36_RF60": {
+      "config_dir": "configs/checks/X5_L144_s36_RF60",
+      "experiment": "X5",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.n_layers",
+            "train.autoencoder.params.sequence_length"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X5_L144_s36_RF60/windfarm_A_lr0.001_batch64.yaml",
+          "sha256": "7c2552bf86c52c42779d1f3aebcf32f8b12785986c7453aabc139c592a12d9d6"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.n_layers",
+            "train.autoencoder.params.sequence_length"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X5_L144_s36_RF60/windfarm_B_lr0.001_batch64.yaml",
+          "sha256": "2471071a7700c16d43bb5e49fa66b147e786e30206e18dc3d20135d6c17bc6b0"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.n_layers",
+            "train.autoencoder.params.sequence_length"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X5_L144_s36_RF60/windfarm_C_lr0.001_batch64.yaml",
+          "sha256": "e5bd7b5739e611fc46b6e484947bdda7c41129de8c0e08dc2a3e9cff6150bcbc"
+        }
+      ],
+      "n_params_A": 254150,
+      "params": {
+        "L": 144,
+        "batch": 64,
+        "bottleneck": 16,
+        "dilations": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "filters": 64,
+        "kernel": 8,
+        "lr": 0.001,
+        "n_layers": 4,
+        "stride": 36
+      },
+      "rf_encoder": 29,
+      "rf_full": 60,
+      "rf_full_uncapped": 60,
+      "role": "run",
+      "suffix": "_lr0.001_batch64"
+    },
+    "X5_L36_s36_RF15": {
+      "config_dir": "configs/checks/X5_L36_s36_RF15",
+      "experiment": "X5",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.sequence_length"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X5_L36_s36_RF15/windfarm_A_lr0.001_batch64.yaml",
+          "sha256": "94b2f4990e62485a90d70d59efce0cdeb1ca4849c0e5fc23554d49f16214f505"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.sequence_length"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X5_L36_s36_RF15/windfarm_B_lr0.001_batch64.yaml",
+          "sha256": "29c1f38ab62467053f4010dcfe4355aac5fc6dd4239966eae2c1f6dcdf788ae9"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.sequence_length"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X5_L36_s36_RF15/windfarm_C_lr0.001_batch64.yaml",
+          "sha256": "ec591d8e0ead4f15ecabdbce38b7c8c1fbc1289ff204b4f5ed59c3c402242d37"
+        }
+      ],
+      "n_params_A": 44678,
+      "params": {
+        "L": 36,
+        "batch": 64,
+        "bottleneck": 16,
+        "dilations": [
+          1
+        ],
+        "filters": 64,
+        "kernel": 8,
+        "lr": 0.001,
+        "n_layers": 1,
+        "stride": 36
+      },
+      "rf_encoder": 8,
+      "rf_full": 15,
+      "rf_full_uncapped": 15,
+      "role": "run",
+      "suffix": "_lr0.001_batch64"
+    },
+    "X5_L36_s36_RF60": {
+      "config_dir": "configs/checks/X5_L36_s36_RF60",
+      "experiment": "X5",
+      "farms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "files": [
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_A_lr0.001_batch64.yaml",
+          "base_sha256": "c8ce5aad8dedcb138138db24d3ac4945f326278128a8d7fe1bf4bdeaa7f2f5be",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.n_layers",
+            "train.autoencoder.params.sequence_length"
+          ],
+          "farm": "A",
+          "path": "configs/checks/X5_L36_s36_RF60/windfarm_A_lr0.001_batch64.yaml",
+          "sha256": "a239fa5a086ff24a7cad9a8620661ba58c5b6e93eac94b4cacc76040799fb5d8"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_B_lr0.001_batch64.yaml",
+          "base_sha256": "44a5bb4813cb872075eea614c9373d13c311b3e1a7554c4871e5ae03e617906b",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.n_layers",
+            "train.autoencoder.params.sequence_length"
+          ],
+          "farm": "B",
+          "path": "configs/checks/X5_L36_s36_RF60/windfarm_B_lr0.001_batch64.yaml",
+          "sha256": "3b2996b223de2410bdce3e0f864de23d4650a09dc746472b56b3eb09337062c0"
+        },
+        {
+          "base": "configs/grid/base/G1_C15/windfarm_C_lr0.001_batch64.yaml",
+          "base_sha256": "3f1d5ab798d3afe15d02a48b0a75746ca52564523b47a9806a265bdffd8b5a0b",
+          "changed_keys": [
+            "train.autoencoder.params.dilations",
+            "train.autoencoder.params.n_layers",
+            "train.autoencoder.params.sequence_length"
+          ],
+          "farm": "C",
+          "path": "configs/checks/X5_L36_s36_RF60/windfarm_C_lr0.001_batch64.yaml",
+          "sha256": "6fc4b4e17a47141e98d4b294052cfd640b82e85c24cd9559d85eb9cdc492f149"
+        }
+      ],
+      "n_params_A": 254150,
+      "params": {
+        "L": 36,
+        "batch": 64,
+        "bottleneck": 16,
+        "dilations": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "filters": 64,
+        "kernel": 8,
+        "lr": 0.001,
+        "n_layers": 4,
+        "stride": 36
+      },
+      "rf_encoder": 29,
+      "rf_full": 36,
+      "rf_full_uncapped": 60,
+      "role": "run",
+      "suffix": "_lr0.001_batch64"
+    }
+  },
+  "note": "X configs generated from base/G1_C15 by tools/gen_configs_x.py (definitions: tools/x_def.py)"
+}

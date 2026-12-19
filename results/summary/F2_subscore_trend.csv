@@ -1,0 +1,11 @@
+sub_score,level_set,n_points,n_blocks,k,spearman_rho,spearman_p,page_l_z,page_l_p_one_sided,friedman_chi2,friedman_p,source
+Coverage,"6 levels (15,30,45,60,71,213)",60,10,6,-0.145950,0.265831,-0.888934,0.187019,15.771429,0.00752788,f2_subscore_trend.py
+Coverage,"5 levels in window (15,30,45,60,71)",50,10,5,-0.319477,0.0237261,-2.340085,0.00963966,16.400000,0.00252681,f2_subscore_trend.py
+Earliness,"6 levels (15,30,45,60,71,213)",60,10,6,-0.729188,3.92787e-11,-5.131575,1.43664e-07,31.428571,7.70797e-06,f2_subscore_trend.py
+Earliness,"5 levels in window (15,30,45,60,71)",50,10,5,-0.655615,2.37485e-07,-4.300698,8.51306e-06,23.600000,9.60583e-05,f2_subscore_trend.py
+Accuracy,"6 levels (15,30,45,60,71,213)",60,10,6,-0.176944,0.176226,-1.010153,0.156211,13.085714,0.0225886,f2_subscore_trend.py
+Accuracy,"5 levels in window (15,30,45,60,71)",50,10,5,0.143079,0.321567,0.822192,0.794516,5.200000,0.267385,f2_subscore_trend.py
+Reliability,"6 levels (15,30,45,60,71,213)",60,10,6,-0.532699,1.17957e-05,-3.555737,0.000188461,17.714286,0.00332664,f2_subscore_trend.py
+Reliability,"5 levels in window (15,30,45,60,71)",50,10,5,-0.511716,0.00014576,-3.035787,0.00119955,14.160000,0.00680153,f2_subscore_trend.py
+CARE,"6 levels (15,30,45,60,71,213)",60,10,6,-0.591690,6.40186e-07,-4.202235,1.32147e-05,21.257143,0.000724262,f2_subscore_trend.py
+CARE,"5 levels in window (15,30,45,60,71)",50,10,5,-0.496856,0.000242292,-3.035787,0.00119955,12.800000,0.0122955,f2_subscore_trend.py

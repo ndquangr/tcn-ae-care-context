@@ -1,0 +1,87 @@
+check,protocol,response,model,term,max_abs_diff
+this script vs c_secondary.models_table,P1,earliness,additive,beta_RF,0.0
+this script vs c_secondary.models_table,P1,earliness,additive,beta_L,0.0
+this script vs c_secondary.models_table,P1,earliness,additive,beta_RF+beta_L,0.0
+this script vs c_secondary.models_table,P1,earliness,interaction,beta_RF,0.0
+this script vs c_secondary.models_table,P1,earliness,interaction,beta_L,0.0
+this script vs c_secondary.models_table,P1,earliness,interaction,beta_RFxL,0.0
+this script vs c_secondary.models_table,P1,y_comb,additive,beta_RF,3.469446951953614e-18
+this script vs c_secondary.models_table,P1,y_comb,additive,beta_L,4.7704895589362195e-18
+this script vs c_secondary.models_table,P1,y_comb,additive,beta_RF+beta_L,8.673617379884035e-18
+this script vs c_secondary.models_table,P1,y_comb,interaction,beta_RF,3.469446951953614e-18
+this script vs c_secondary.models_table,P1,y_comb,interaction,beta_L,5.204170427930421e-18
+this script vs c_secondary.models_table,P1,y_comb,interaction,beta_RFxL,7.37257477290143e-18
+this script vs c_secondary.models_table,P1,CARE,additive,beta_RF,0.0
+this script vs c_secondary.models_table,P1,CARE,additive,beta_L,0.0
+this script vs c_secondary.models_table,P1,CARE,additive,beta_RF+beta_L,0.0
+this script vs c_secondary.models_table,P1,CARE,interaction,beta_RF,0.0
+this script vs c_secondary.models_table,P1,CARE,interaction,beta_L,0.0
+this script vs c_secondary.models_table,P1,CARE,interaction,beta_RFxL,0.0
+this script vs c_secondary.contrasts,P1,earliness,contrast,RF15-RF213 @L72,0.0
+this script vs c_secondary.contrasts,P1,earliness,contrast,RF15-RF213 @L144,0.0
+this script vs c_secondary.contrasts,P1,earliness,contrast,(RF15-RF213 @L144) - (RF15-RF213 @L72),0.0
+this script vs c_secondary.contrasts,P1,y_comb,contrast,RF15-RF213 @L72,0.0
+this script vs c_secondary.contrasts,P1,y_comb,contrast,RF15-RF213 @L144,0.0
+this script vs c_secondary.contrasts,P1,y_comb,contrast,(RF15-RF213 @L144) - (RF15-RF213 @L72),0.0
+this script vs c_secondary.contrasts,P1,CARE,contrast,RF15-RF213 @L72,0.0
+this script vs c_secondary.contrasts,P1,CARE,contrast,RF15-RF213 @L144,0.0
+this script vs c_secondary.contrasts,P1,CARE,contrast,(RF15-RF213 @L144) - (RF15-RF213 @L72),0.0
+this script vs c_secondary.models_table,P2,earliness,additive,beta_RF,8.673617379884035e-19
+this script vs c_secondary.models_table,P2,earliness,additive,beta_L,0.0
+this script vs c_secondary.models_table,P2,earliness,additive,beta_RF+beta_L,1.734723475976807e-18
+this script vs c_secondary.models_table,P2,earliness,interaction,beta_RF,8.673617379884035e-19
+this script vs c_secondary.models_table,P2,earliness,interaction,beta_L,8.673617379884035e-19
+this script vs c_secondary.models_table,P2,earliness,interaction,beta_RFxL,9.75781955236954e-19
+this script vs c_secondary.models_table,P2,y_comb,additive,beta_RF,0.0
+this script vs c_secondary.models_table,P2,y_comb,additive,beta_L,0.0
+this script vs c_secondary.models_table,P2,y_comb,additive,beta_RF+beta_L,0.0
+this script vs c_secondary.models_table,P2,y_comb,interaction,beta_RF,0.0
+this script vs c_secondary.models_table,P2,y_comb,interaction,beta_L,0.0
+this script vs c_secondary.models_table,P2,y_comb,interaction,beta_RFxL,3.74049749507499e-18
+this script vs c_secondary.models_table,P2,CARE,additive,beta_RF,0.0
+this script vs c_secondary.models_table,P2,CARE,additive,beta_L,0.0
+this script vs c_secondary.models_table,P2,CARE,additive,beta_RF+beta_L,0.0
+this script vs c_secondary.models_table,P2,CARE,interaction,beta_RF,0.0
+this script vs c_secondary.models_table,P2,CARE,interaction,beta_L,0.0
+this script vs c_secondary.models_table,P2,CARE,interaction,beta_RFxL,0.0
+this script vs c_secondary.contrasts,P2,earliness,contrast,RF15-RF213 @L72,0.0
+this script vs c_secondary.contrasts,P2,earliness,contrast,RF15-RF213 @L144,0.0
+this script vs c_secondary.contrasts,P2,earliness,contrast,(RF15-RF213 @L144) - (RF15-RF213 @L72),0.0
+this script vs c_secondary.contrasts,P2,y_comb,contrast,RF15-RF213 @L72,0.0
+this script vs c_secondary.contrasts,P2,y_comb,contrast,RF15-RF213 @L144,0.0
+this script vs c_secondary.contrasts,P2,y_comb,contrast,(RF15-RF213 @L144) - (RF15-RF213 @L72),0.0
+this script vs c_secondary.contrasts,P2,CARE,contrast,RF15-RF213 @L72,0.0
+this script vs c_secondary.contrasts,P2,CARE,contrast,RF15-RF213 @L144,0.0
+this script vs c_secondary.contrasts,P2,CARE,contrast,(RF15-RF213 @L144) - (RF15-RF213 @L72),0.0
+P1(B) vs C/results_full/C_sec_models.csv,P1,earliness,additive,beta_RF,9.71445146547012e-17
+P1(B) vs C/results_full/C_sec_models.csv,P1,earliness,additive,beta_L,8.153200337090993e-17
+P1(B) vs C/results_full/C_sec_models.csv,P1,earliness,additive,beta_RF+beta_L,4.380176776841438e-17
+P1(B) vs C/results_full/C_sec_models.csv,P1,earliness,interaction,beta_RF,8.326672684688674e-17
+P1(B) vs C/results_full/C_sec_models.csv,P1,earliness,interaction,beta_L,8.847089727481716e-17
+P1(B) vs C/results_full/C_sec_models.csv,P1,earliness,interaction,beta_RFxL,9.871660780480518e-17
+P1(B) vs C/results_full/C_sec_models.csv,P1,y_comb,additive,beta_RF,9.269928574751063e-17
+P1(B) vs C/results_full/C_sec_models.csv,P1,y_comb,additive,beta_L,1.5785983631388945e-16
+P1(B) vs C/results_full/C_sec_models.csv,P1,y_comb,additive,beta_RF+beta_L,9.584347204771859e-17
+P1(B) vs C/results_full/C_sec_models.csv,P1,y_comb,interaction,beta_RF,9.746977530644685e-17
+P1(B) vs C/results_full/C_sec_models.csv,P1,y_comb,interaction,beta_L,1.5785983631388945e-16
+P1(B) vs C/results_full/C_sec_models.csv,P1,y_comb,interaction,beta_RFxL,1.1449174941446927e-16
+P1(B) vs C/results_full/C_sec_models.csv,P1,CARE,additive,beta_RF,7.979727989493313e-17
+P1(B) vs C/results_full/C_sec_models.csv,P1,CARE,additive,beta_L,1.5135462327897642e-16
+P1(B) vs C/results_full/C_sec_models.csv,P1,CARE,additive,beta_RF+beta_L,2.1206994493816467e-16
+P1(B) vs C/results_full/C_sec_models.csv,P1,CARE,interaction,beta_RF,8.066464163292153e-17
+P1(B) vs C/results_full/C_sec_models.csv,P1,CARE,interaction,beta_L,1.5482407023093003e-16
+P1(B) vs C/results_full/C_sec_models.csv,P1,CARE,interaction,beta_RFxL,1.0061396160665481e-16
+P1(B) vs C/results_full/C_sec_rf_contrasts.csv,P1,earliness,contrast,RF15-RF213 @L72,1.3183898417423734e-16
+P1(B) vs C/results_full/C_sec_rf_contrasts.csv,P1,earliness,contrast,RF15-RF213 @L144,8.673617379884035e-17
+P1(B) vs C/results_full/C_sec_rf_contrasts.csv,P1,earliness,contrast,(RF15-RF213 @L144) - (RF15-RF213 @L72),8.673617379884035e-17
+P1(B) vs C/results_full/C_sec_rf_contrasts.csv,P1,y_comb,contrast,RF15-RF213 @L72,2.0778734635684692e-16
+P1(B) vs C/results_full/C_sec_rf_contrasts.csv,P1,y_comb,contrast,RF15-RF213 @L144,1.5612511283791264e-16
+P1(B) vs C/results_full/C_sec_rf_contrasts.csv,P1,y_comb,contrast,(RF15-RF213 @L144) - (RF15-RF213 @L72),2.463307335887066e-16
+P1(B) vs C/results_full/C_sec_rf_contrasts.csv,P1,CARE,contrast,RF15-RF213 @L72,1.3877787807814457e-16
+P1(B) vs C/results_full/C_sec_rf_contrasts.csv,P1,CARE,contrast,RF15-RF213 @L144,2.979387569990166e-16
+P1(B) vs C/results_full/C_sec_rf_contrasts.csv,P1,CARE,contrast,(RF15-RF213 @L144) - (RF15-RF213 @L72),3.972516759986888e-16
+P1(B) vs C/results_full/C_main_coefficients.csv,P1,earliness,additive,beta_RF,9.71445146547012e-17
+P1(B) vs C/results_full/C_main_coefficients.csv,P1,earliness,additive,beta_L,8.153200337090993e-17
+P1(B) vs C/results_full/C_main_coefficients.csv,P1,earliness,additive,beta_RF+beta_L,4.380176776841438e-17
+Resp(CARE) point estimate vs B_jobs_long care_score,P1,CARE,,global,2.220446049250313e-16
+Resp(CARE) point estimate vs B_jobs_long care_score,P2,CARE,,global,2.220446049250313e-16

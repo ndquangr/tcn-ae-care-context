@@ -1,0 +1,58 @@
+{
+  "anchor": 0.001,
+  "best_score": 0.5913793888984518,
+  "best_value": 0.001,
+  "branch": "argmax",
+  "candidate_scores": {
+    "0.0005": 0.5610694302080155,
+    "0.001": 0.5913793888984518,
+    "0.003": 0.5834597913097264
+  },
+  "candidate_seed": 42,
+  "delta": 0.0049785403808745715,
+  "endpoint": "RF15",
+  "fold": "foldA",
+  "leading_group": [
+    0.001
+  ],
+  "notes": "best - runner_up > delta -> argmax (spec branch 2).",
+  "o0_mean": 0.5913793888984518,
+  "o0_scores": [
+    0.5896397064784671,
+    0.5972659045625622,
+    0.5959709036274522,
+    0.5880601019423414,
+    0.5859603278814359
+  ],
+  "o0_seeds": [
+    42,
+    0,
+    1,
+    123,
+    2024
+  ],
+  "protocol": "FAIR E1 protocol via select_optimizer.select_branch",
+  "runs_root": "runs",
+  "selected_value": 0.001,
+  "selection_farms": [
+    "B",
+    "C"
+  ],
+  "source_runs": {
+    "O0": [
+      "runs/X3S_RF15_foldA_lr0.001_b64/seed42",
+      "runs/X3S_RF15_foldA_lr0.001_b64/seed0",
+      "runs/X3S_RF15_foldA_lr0.001_b64/seed1",
+      "runs/X3S_RF15_foldA_lr0.001_b64/seed123",
+      "runs/X3S_RF15_foldA_lr0.001_b64/seed2024"
+    ],
+    "O1-a": [
+      "runs/X3S_RF15_foldA_lr0.0005_b64/seed42"
+    ],
+    "O1-c": [
+      "runs/X3S_RF15_foldA_lr0.003_b64/seed42"
+    ]
+  },
+  "stage": "o1",
+  "test_farm": "A"
+}

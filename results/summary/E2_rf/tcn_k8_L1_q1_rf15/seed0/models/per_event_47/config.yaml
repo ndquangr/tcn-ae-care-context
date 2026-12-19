@@ -1,0 +1,101 @@
+train:
+  anomaly_score:
+    name: rmse
+  autoencoder:
+    name: tcnae
+    params:
+      batch_size: 64
+      bottleneck_filters: 16
+      dilations:
+      - 1
+      early_stopping: true
+      epochs: 400
+      kernel_size: 8
+      learning_rate: 0.001
+      loss_name: mean_squared_error
+      min_delta: 0.0005
+      n_filters: 64
+      n_layers: 1
+      patience: 15
+      pool_size: 4
+      sequence_length: 72
+      train_stride: 36
+    verbose: 1
+  data_clipping:
+    lower_percentile: 0.001
+    upper_percentile: 0.999
+  data_preprocessor:
+    steps:
+    - name: column_selector
+      params:
+        features_to_exclude: []
+        max_nan_frac_per_col: 0.05
+      step_name: column_selector
+    - name: low_unique_value_filter
+      params:
+        max_col_zero_frac: 0.99
+        min_unique_value_count: 10
+      step_name: low_unique_value_filter
+    - name: minmax_scaler
+      step_name: minmax_scaler
+    - name: angle_transformer
+      params:
+        angles:
+        - sensor_16_avg
+        - sensor_16_max
+        - sensor_16_min
+        - sensor_16_std
+        - sensor_76_avg
+        - sensor_76_max
+        - sensor_76_std
+        - sensor_76_min
+        - sensor_100_avg
+        - sensor_100_min
+        - sensor_100_std
+        - sensor_100_max
+        - sensor_101_avg
+        - sensor_101_min
+        - sensor_101_max
+        - sensor_101_std
+        - sensor_102_avg
+        - sensor_102_std
+        - sensor_102_min
+        - sensor_102_max
+        - sensor_103_max
+        - sensor_103_std
+        - sensor_103_avg
+        - sensor_103_min
+        - sensor_104_avg
+        - sensor_104_max
+        - sensor_104_std
+        - sensor_104_min
+        - sensor_105_avg
+        - sensor_105_max
+        - sensor_105_std
+        - sensor_105_min
+        - sensor_123_max
+        - sensor_123_avg
+        - sensor_123_std
+        - sensor_123_min
+        - sensor_124_avg
+        - sensor_124_std
+        - sensor_124_min
+        - sensor_124_max
+        - sensor_125_avg
+        - sensor_125_min
+        - sensor_125_std
+        - sensor_125_max
+        - sensor_126_avg
+        - sensor_126_std
+        - sensor_126_min
+        - sensor_126_max
+      step_name: angle_transformer
+  data_splitter:
+    shuffle: false
+    type: sklearn
+    validation_split: 0.2
+  threshold_selector:
+    fit_on_val: true
+    name: fbeta
+    params:
+      beta: 0.5

@@ -1,0 +1,22 @@
+{
+  "gate": "E5 base parameters refitted vs saved P2",
+  "pass": true,
+  "jobs": [
+    [
+      "W_L72_RF15",
+      0
+    ],
+    [
+      "W_L72_RF213",
+      0
+    ]
+  ],
+  "n_events_AB": 74,
+  "n_events_A": 44,
+  "n_events_B": 30,
+  "n_mismatch": 0,
+  "n_worker_errors": 0,
+  "missing_jobs": [],
+  "tol": 1e-09,
+  "seconds": 42.8
+}

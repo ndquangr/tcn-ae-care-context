@@ -1,0 +1,11 @@
+{
+ "rows_w_in_x": 4560,
+ "rows_matched": 4560,
+ "max_abs_diff": {
+  "weighted_score": 0.0,
+  "max_criticality": 0.0,
+  "f_beta_score": 0.0,
+  "accuracy": 0.0
+ },
+ "ok": true
+}

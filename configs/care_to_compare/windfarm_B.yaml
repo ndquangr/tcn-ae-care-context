@@ -1,0 +1,55 @@
+# Farm B config — offshore, Germany, 9 turbines, 257 features
+# Paper Table 3: layers=[40,15,40], lr=0.003, noise=0, batch=64, epochs=200, threshold=adaptive, gamma=0.234, nn_size=36
+#
+# Version history (tag → results/aefdy/<tag>/all-farm/):
+#   v0  (untagged, all-farm/)     batch=128  epochs=100  CARE_B≈0.619
+#   v1+ (paper-fix-v1)            batch=64   epochs=200  CARE_B≈0.647  # fixed to paper — clear improvement
+
+train:
+  data_clipping:
+    lower_percentile: 0.001
+    upper_percentile: 0.999
+
+  data_preprocessor:
+    steps:
+      - name: column_selector
+        params:
+          max_nan_frac_per_col: 0.05
+      - name: low_unique_value_filter
+        params:
+          min_unique_value_count: 10
+          max_col_zero_frac: 0.8
+      - name: minmax_scaler
+
+  data_splitter:
+    shuffle: true
+    type: sklearn
+    validation_split: 0.25
+
+  autoencoder:
+    name: default
+    verbose: 0
+    params:
+      batch_size: 64    # v0: 128 → v1+: 64 (paper Table 3)
+      code_size: 15
+      early_stopping: true
+      epochs: 200       # v0: 100 → v1+: 200 (paper Table 3)
+      layers:
+      - 40
+      learning_rate: 0.0029611612451500868
+      loss_name: mean_squared_error
+
+  anomaly_score:
+    name: rmse
+
+  threshold_selector:
+    fit_on_val: true
+    name: adaptive
+    params:
+      gamma: 0.23352435547982522
+      nn_batch_size: 64
+      nn_learning_rate: 0.0030167274747193618
+      nn_size: 36
+      early_stopping: True
+      validation_split: 0.25
+      smoothing_parameter: 1

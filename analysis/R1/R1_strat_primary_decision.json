@@ -1,0 +1,118 @@
+{
+  "unstratified": {
+    "P1": {
+      "delta": 0.0062,
+      "rf_trend_not_reproduced_ci95_contains_zero": true,
+      "H_abs": {
+        "stands": false,
+        "ci90": [
+          -0.010017878282990781,
+          -0.0010664844721823708
+        ],
+        "tost_p": 0.342
+      },
+      "H_ratio": {
+        "stands": false,
+        "equivalence_ci90_within_margin": false,
+        "beta_RF_ci95_below_zero": false,
+        "ci90_sum": [
+          -0.0390912719072916,
+          -0.0037864852266295437
+        ],
+        "tost_p_sum": 0.9195,
+        "ci95_beta_RF": [
+          -0.034770366850203696,
+          0.0012025845485364708
+        ]
+      },
+      "conclusion_code": "UNRESOLVED_NEITHER",
+      "conclusion_text": "khong phan giai (khong cai nao dung)"
+    },
+    "P2": {
+      "delta": 0.0062,
+      "rf_trend_not_reproduced_ci95_contains_zero": true,
+      "H_abs": {
+        "stands": false,
+        "ci90": [
+          -0.007097897734570832,
+          -0.0016846398875516918
+        ],
+        "tost_p": 0.127
+      },
+      "H_ratio": {
+        "stands": false,
+        "equivalence_ci90_within_margin": false,
+        "beta_RF_ci95_below_zero": false,
+        "ci90_sum": [
+          -0.01241713859499858,
+          -0.0011141581015760573
+        ],
+        "tost_p_sum": 0.509,
+        "ci95_beta_RF": [
+          -0.007348814314098499,
+          0.002655287450953936
+        ]
+      },
+      "conclusion_code": "UNRESOLVED_NEITHER",
+      "conclusion_text": "khong phan giai (khong cai nao dung)"
+    }
+  },
+  "farm_stratified": {
+    "P1": {
+      "delta": 0.0062,
+      "rf_trend_not_reproduced_ci95_contains_zero": false,
+      "H_abs": {
+        "stands": false,
+        "ci90": [
+          -0.0092952873148904,
+          -0.001624114984850497
+        ],
+        "tost_p": 0.3305
+      },
+      "H_ratio": {
+        "stands": false,
+        "equivalence_ci90_within_margin": false,
+        "beta_RF_ci95_below_zero": true,
+        "ci90_sum": [
+          -0.03523154509373086,
+          -0.00584657466764445
+        ],
+        "tost_p_sum": 0.945,
+        "ci95_beta_RF": [
+          -0.03043123685853572,
+          -6.366019989550729e-05
+        ]
+      },
+      "conclusion_code": "UNRESOLVED_NEITHER",
+      "conclusion_text": "khong phan giai (khong cai nao dung)"
+    },
+    "P2": {
+      "delta": 0.0062,
+      "rf_trend_not_reproduced_ci95_contains_zero": true,
+      "H_abs": {
+        "stands": false,
+        "ci90": [
+          -0.006880776619465486,
+          -0.001691680531064062
+        ],
+        "tost_p": 0.1025
+      },
+      "H_ratio": {
+        "stands": false,
+        "equivalence_ci90_within_margin": false,
+        "beta_RF_ci95_below_zero": false,
+        "ci90_sum": [
+          -0.0120053573474178,
+          -0.001221584419143116
+        ],
+        "tost_p_sum": 0.524,
+        "ci95_beta_RF": [
+          -0.006955037834575574,
+          0.0028430389016434513
+        ]
+      },
+      "conclusion_code": "UNRESOLVED_NEITHER",
+      "conclusion_text": "khong phan giai (khong cai nao dung)"
+    }
+  }
+}

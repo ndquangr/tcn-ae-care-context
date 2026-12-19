@@ -1,0 +1,530 @@
+{
+ "created_utc": "2026-09-22T18:18:43Z",
+ "event_csv_per_farm": {
+  "A": 22,
+  "B": 15,
+  "C": 58
+ },
+ "files": [
+  {
+   "path": "README.md",
+   "sha256": "0bc9fa689cb28a6fa1439d15047f7f6b77beca53614a304bc86494f8dd6b9456",
+   "size": 5268
+  },
+  {
+   "path": "README.txt",
+   "sha256": "0bc9fa689cb28a6fa1439d15047f7f6b77beca53614a304bc86494f8dd6b9456",
+   "size": 5268
+  },
+  {
+   "path": "Wind Farm A/datasets/0.csv",
+   "sha256": "f0a8365b2b60845b9ad78cf4deb167a2da500abef66199a55c381e8fff2bb26b",
+   "size": 36891572
+  },
+  {
+   "path": "Wind Farm A/datasets/10.csv",
+   "sha256": "16a5bdaaf9afb5ce9b02e456c60e8ed7a6b6943c5e517d4866d7eedf31568914",
+   "size": 35826430
+  },
+  {
+   "path": "Wind Farm A/datasets/13.csv",
+   "sha256": "fb3c996efd634e0422d95876a28dc6c777470a07816cc5f5894a3d18ccc32dbd",
+   "size": 36217983
+  },
+  {
+   "path": "Wind Farm A/datasets/14.csv",
+   "sha256": "93bee35d6a6fa0b6d01961cd0980a53561184da36a80118b964750294be0f6ce",
+   "size": 36614003
+  },
+  {
+   "path": "Wind Farm A/datasets/17.csv",
+   "sha256": "54237f22c32ff0b5dcedb8d3eb5dc452424baad2cdc4d599ca3215605eab6c8f",
+   "size": 36850928
+  },
+  {
+   "path": "Wind Farm A/datasets/22.csv",
+   "sha256": "06b0745cc1b5ed3ec9bd0e34a81b1074bc23c4f76f854c8b395ea625237a76a3",
+   "size": 35472117
+  },
+  {
+   "path": "Wind Farm A/datasets/24.csv",
+   "sha256": "310c27badde12582045627ae22a29d79d642b58f1379e2676bd3f21f46ac697e",
+   "size": 36979351
+  },
+  {
+   "path": "Wind Farm A/datasets/25.csv",
+   "sha256": "f09afa3bfea796bb2bb52058830981554734a2a2b6085e3415f20d67b91defc6",
+   "size": 36624095
+  },
+  {
+   "path": "Wind Farm A/datasets/26.csv",
+   "sha256": "6bf52430a8102d198c9bea3986e4bf81a120f7e86c8acc859ca1b606a3f08d35",
+   "size": 36068832
+  },
+  {
+   "path": "Wind Farm A/datasets/3.csv",
+   "sha256": "af3e8a8b9907183edecb763f60b1a5a79bb437228cbaa158be0a6dde24e93910",
+   "size": 37088823
+  },
+  {
+   "path": "Wind Farm A/datasets/38.csv",
+   "sha256": "085324d3dffe3fa12d37a2d95b71d439d8ba7085839dca644192b2b4ee360775",
+   "size": 37275500
+  },
+  {
+   "path": "Wind Farm A/datasets/40.csv",
+   "sha256": "59a051d79baac85548922248013e1136407514d8bd7a2f374670865e6a6cf2ef",
+   "size": 37308306
+  },
+  {
+   "path": "Wind Farm A/datasets/42.csv",
+   "sha256": "22af8df47d9d9844f15506980847ed27dca3b8148167073ee6e85e6faada5b4a",
+   "size": 35944110
+  },
+  {
+   "path": "Wind Farm A/datasets/45.csv",
+   "sha256": "cc51aeabe485286e2fee4df23f39caf77c19ce5fdc34f1e16b01097209f4aa1b",
+   "size": 36479816
+  },
+  {
+   "path": "Wind Farm A/datasets/51.csv",
+   "sha256": "cc4eaa53400424e1044f68379da070215d311d92f940b7050affbf2f289d0ebc",
+   "size": 36496359
+  },
+  {
+   "path": "Wind Farm A/datasets/68.csv",
+   "sha256": "ab1db0f9a261c525572e09067def2c2876b2002335ec9d5c9c268246573bbcc3",
+   "size": 36380960
+  },
+  {
+   "path": "Wind Farm A/datasets/69.csv",
+   "sha256": "fa66f3fc0e9af250cbc23b409a78b3d76e5b9a8526a0f138ee5efaf7b9508d9b",
+   "size": 36686027
+  },
+  {
+   "path": "Wind Farm A/datasets/71.csv",
+   "sha256": "540b1b258c234ef898b087af4626aa46a86f08dc539f30836c2417f95a83533e",
+   "size": 36547342
+  },
+  {
+   "path": "Wind Farm A/datasets/72.csv",
+   "sha256": "18964bc4ff606b77e7313427df81080d5651dfd6a9dd619be7657947ab42600f",
+   "size": 36248659
+  },
+  {
+   "path": "Wind Farm A/datasets/73.csv",
+   "sha256": "d6071fe582077dd0ee1900597548497e17344f61c2ab4a784ecdd57529881db0",
+   "size": 36314694
+  },
+  {
+   "path": "Wind Farm A/datasets/84.csv",
+   "sha256": "ac88e2141ec5c87c38bb3cee2c0fc084310b238f59464f1d9380cca0537c025a",
+   "size": 36479271
+  },
+  {
+   "path": "Wind Farm A/datasets/92.csv",
+   "sha256": "a979ae914688dd4f4f5f3e3abd0d3ea2d607343363bca39292ad8e2de1c0a01d",
+   "size": 36069145
+  },
+  {
+   "path": "Wind Farm A/event_info.csv",
+   "sha256": "9254667b70d73e8eb23e7143ad56f1c280ba020c8b3d9289ad56fcaa59270aa5",
+   "size": 1788
+  },
+  {
+   "path": "Wind Farm A/feature_description.csv",
+   "sha256": "8834c8481585d133fc37ea70033fbdb4c64e5cd1e5d7f7257ca97a1e229ee921",
+   "size": 4098
+  },
+  {
+   "path": "Wind Farm B/datasets/19.csv",
+   "sha256": "5a70079af0dcd4a8012235b68552a9d4b37c0680a664c8361f8aa364d69e1972",
+   "size": 89680003
+  },
+  {
+   "path": "Wind Farm B/datasets/2.csv",
+   "sha256": "0d103687d779a4f9714a6dab80aeda526346ea6def85006541a24a6038b947c5",
+   "size": 87149492
+  },
+  {
+   "path": "Wind Farm B/datasets/21.csv",
+   "sha256": "11d5a6221ea4e2c367a777e08528e0b295d8c51f2aa716d3e99ffff13047e663",
+   "size": 85180339
+  },
+  {
+   "path": "Wind Farm B/datasets/23.csv",
+   "sha256": "daabd43cd9ad3d742aa5e4dfb752f607e22741429accb657a119b3bd759b747d",
+   "size": 86384882
+  },
+  {
+   "path": "Wind Farm B/datasets/27.csv",
+   "sha256": "1d0778d613a5d7cb2e8d1f31c8d5b68559ca3b355b4724525fc8234878e8d889",
+   "size": 98960870
+  },
+  {
+   "path": "Wind Farm B/datasets/34.csv",
+   "sha256": "2bea7a785a4ec6d170965bb57fb183c39b09c119e6d3a27047e8f35419474120",
+   "size": 89434660
+  },
+  {
+   "path": "Wind Farm B/datasets/52.csv",
+   "sha256": "29250e477ad7b41626fb041329d88796cbd56ea9a7cc83584f167d708a0f7d1a",
+   "size": 87397671
+  },
+  {
+   "path": "Wind Farm B/datasets/53.csv",
+   "sha256": "9a8fd31ce4efb75323edf1daef46af46b25a7f2a4baf39359112be469291b0c6",
+   "size": 93271611
+  },
+  {
+   "path": "Wind Farm B/datasets/7.csv",
+   "sha256": "4a3c90b68f97079efac7f50db51ae066be89d07b616557b01da3911a7e3a1236",
+   "size": 92094858
+  },
+  {
+   "path": "Wind Farm B/datasets/74.csv",
+   "sha256": "14c870e25b4eec0dc73f378e556e15197b020a7e131a27a10e0a6eb215276819",
+   "size": 88646969
+  },
+  {
+   "path": "Wind Farm B/datasets/77.csv",
+   "sha256": "8ef8d082f0ff2f7c8c816aa15ba215e88cd2a2f407c521501ad9baafe56ccbd3",
+   "size": 98677572
+  },
+  {
+   "path": "Wind Farm B/datasets/82.csv",
+   "sha256": "3f83609f4cac332834a3f1f08e8951d3fe0234da81ad85dcc02e979e3d6db781",
+   "size": 87397445
+  },
+  {
+   "path": "Wind Farm B/datasets/83.csv",
+   "sha256": "a1df7aafd3792f66f515b245f5e09ea9d77e78ced3e84fede67e50cbf0219092",
+   "size": 105007050
+  },
+  {
+   "path": "Wind Farm B/datasets/86.csv",
+   "sha256": "2ae869069d0ca3c3042c0310c2a85e48457aa3f6ae877ef76d08b5ab1dba7ccd",
+   "size": 88573954
+  },
+  {
+   "path": "Wind Farm B/datasets/87.csv",
+   "sha256": "54c13391b96392f301dcf09f958df082a2c58d1b219aeafb82de67bda8674e1a",
+   "size": 87964022
+  },
+  {
+   "path": "Wind Farm B/event_info.csv",
+   "sha256": "e27b4de2fc9f87b7c73ca5bc5a0950cb56cf666a26d9749c52c4aff7c473e681",
+   "size": 1344
+  },
+  {
+   "path": "Wind Farm B/feature_description.csv",
+   "sha256": "140b0446767c4d2a0399791e0086258596c3a58370b0c4ebfbe1d0f5edc0efed",
+   "size": 5324
+  },
+  {
+   "path": "Wind Farm C/datasets/1.csv",
+   "sha256": "3cbc9b3227bee128b8c51c334f32033f36d821190994c38331531f1dcf860773",
+   "size": 299784529
+  },
+  {
+   "path": "Wind Farm C/datasets/11.csv",
+   "sha256": "b007e43996cc7fcbce7a39db611f694b795cbdb181887f31e4cd24eb99c36340",
+   "size": 314674941
+  },
+  {
+   "path": "Wind Farm C/datasets/12.csv",
+   "sha256": "bc3e2338108b031f961c0aff3934582e9b246663760ac092dd56bf4e7cf79e52",
+   "size": 314764359
+  },
+  {
+   "path": "Wind Farm C/datasets/15.csv",
+   "sha256": "4a77d0b7a02f8bb4c62fedb147b5ea48f011948f91140b2f7958d17f28b18a15",
+   "size": 300987880
+  },
+  {
+   "path": "Wind Farm C/datasets/16.csv",
+   "sha256": "38abe14a6321f5fa39708df0292d5d48c3574e95de94db89399bbefa9082622a",
+   "size": 298753935
+  },
+  {
+   "path": "Wind Farm C/datasets/18.csv",
+   "sha256": "27980c456d31241b27d862ba021db074c8aa5b4c6b9a87d6a5763f111f56eae3",
+   "size": 294703160
+  },
+  {
+   "path": "Wind Farm C/datasets/20.csv",
+   "sha256": "a164741aff777aef54be7e65e2503bb5ff7d23817b4615bd0cd2f39cfa90435a",
+   "size": 302666495
+  },
+  {
+   "path": "Wind Farm C/datasets/28.csv",
+   "sha256": "286fbc8d89a2518b6c3d91f93d4ce1c0b2e0786b378c65ee3af82bcfefa7acb6",
+   "size": 310643463
+  },
+  {
+   "path": "Wind Farm C/datasets/29.csv",
+   "sha256": "1dab34b25a4804356f7e7f23dd5a7d9629ffe635a8155a110ce993c1396b30cc",
+   "size": 303107037
+  },
+  {
+   "path": "Wind Farm C/datasets/30.csv",
+   "sha256": "c507bc5c5d87a9150cf4b3a851db0c40a143ef1360b8bea88a1283fc1c0057e7",
+   "size": 311747245
+  },
+  {
+   "path": "Wind Farm C/datasets/31.csv",
+   "sha256": "96188fe44ac26ff741cd6c6fab9a507a2462c727b93b3334f689c62fa79a778d",
+   "size": 305882491
+  },
+  {
+   "path": "Wind Farm C/datasets/32.csv",
+   "sha256": "d93ea0919ec237406fbabd63a58a8f8d0f4b1af7bcabe831c59926316e607e07",
+   "size": 309545484
+  },
+  {
+   "path": "Wind Farm C/datasets/33.csv",
+   "sha256": "2b91a0e4a52186f431a8096131e7229aff8d55fa1c30b09b86b6937670e3b8d4",
+   "size": 313179051
+  },
+  {
+   "path": "Wind Farm C/datasets/35.csv",
+   "sha256": "7945cac30fb69e087d7d0a1eea07abfc595f14578e4d7fb102a3eb52dcdb79f7",
+   "size": 294337537
+  },
+  {
+   "path": "Wind Farm C/datasets/36.csv",
+   "sha256": "0bd26e3830256d42ab9bfcb1dd3f8b9e486fa95c2e78152b348c71634acaaa4d",
+   "size": 310249395
+  },
+  {
+   "path": "Wind Farm C/datasets/37.csv",
+   "sha256": "7727de7fa42a9eb1b9061acf456d6e3eba420a1c22569614e8eb032b11d478ae",
+   "size": 300367686
+  },
+  {
+   "path": "Wind Farm C/datasets/39.csv",
+   "sha256": "12b76427b646f65558f6278da1cdf494814ab086cdf0e9e3a27bfd8b57c023a7",
+   "size": 298512034
+  },
+  {
+   "path": "Wind Farm C/datasets/4.csv",
+   "sha256": "be61e9e522404a32c98156f076577ef7a7e8a1cd151b2d7a932389a4476a291d",
+   "size": 315221402
+  },
+  {
+   "path": "Wind Farm C/datasets/41.csv",
+   "sha256": "83f7f30ea499d08dfa5e23a09a2543d594b851a578588ba58db0cfdfdd4419f4",
+   "size": 309227112
+  },
+  {
+   "path": "Wind Farm C/datasets/43.csv",
+   "sha256": "a97ea11e0f3d88ba4eda5bd3b6a397b22d9a4c86d1f2c3d1a2bfc3bee3e6d3dd",
+   "size": 306504483
+  },
+  {
+   "path": "Wind Farm C/datasets/44.csv",
+   "sha256": "ec71a502912a18d98044a4e78850a4d28ea58e6d75c34912670252fee09ca100",
+   "size": 354063087
+  },
+  {
+   "path": "Wind Farm C/datasets/46.csv",
+   "sha256": "2f3a5f5391c3cf95b99dcf5d68f6dc8e398f8163edd504626f0b32a4106dc85e",
+   "size": 311140504
+  },
+  {
+   "path": "Wind Farm C/datasets/47.csv",
+   "sha256": "8e43ed41b5b68415875f1b9023e503f919119a5bc0b541ef98879935d1a1850a",
+   "size": 301857392
+  },
+  {
+   "path": "Wind Farm C/datasets/48.csv",
+   "sha256": "90f3ab627ff421d7c9a3ea33817d9abaa408d7e3e3b2b234a1fbf5ea357229d4",
+   "size": 310077065
+  },
+  {
+   "path": "Wind Farm C/datasets/49.csv",
+   "sha256": "ccdfd11431825c183be25eb66685bee5fa1e4d0da65012f020a85016a8749e9c",
+   "size": 294017886
+  },
+  {
+   "path": "Wind Farm C/datasets/5.csv",
+   "sha256": "ea13f81b6df22e0c44c8c2484c3789de96e8c314905599fdf54113cc35ec9579",
+   "size": 295114453
+  },
+  {
+   "path": "Wind Farm C/datasets/50.csv",
+   "sha256": "6a487aa3d5ad02292b8761fa9c5c972bc0348c8de809a240b29fdfe29b7e0a9e",
+   "size": 305973953
+  },
+  {
+   "path": "Wind Farm C/datasets/54.csv",
+   "sha256": "1dd53cbc3c0f7dfb38903e2ec21ef2aad8252b7c8cc2cca7b527e65415759da3",
+   "size": 308675860
+  },
+  {
+   "path": "Wind Farm C/datasets/55.csv",
+   "sha256": "669902eac803f9cdc4b3f259ac44d38aa69d234a978f41a463c66fa357f83290",
+   "size": 312651912
+  },
+  {
+   "path": "Wind Farm C/datasets/56.csv",
+   "sha256": "d0828ef6a475f7621b91f165342ab70ec302722e94da260ba6acea1211b95e1f",
+   "size": 298406675
+  },
+  {
+   "path": "Wind Farm C/datasets/57.csv",
+   "sha256": "0b836a971ae1cb7e0729b2e32a63ab70bc767bfad306d2111063ae916750b6aa",
+   "size": 309037783
+  },
+  {
+   "path": "Wind Farm C/datasets/58.csv",
+   "sha256": "b9452b9521829368ad5703c2a9866297df03e66fbe94f32f669a2f6f424a415b",
+   "size": 306322566
+  },
+  {
+   "path": "Wind Farm C/datasets/59.csv",
+   "sha256": "6f53b36e851c968d9a91294b47bdb0efcd1b7a3273543dc8f91a07a13ec15fef",
+   "size": 306753215
+  },
+  {
+   "path": "Wind Farm C/datasets/6.csv",
+   "sha256": "e9c0f9021fc5707590ade5879638e6ed21b627a59d1fa0c2535387e136680d3c",
+   "size": 304985781
+  },
+  {
+   "path": "Wind Farm C/datasets/60.csv",
+   "sha256": "764bb8b3c616507e09d0e03e47c3c97392a4b5d9e54d1433225e034955c6bbe7",
+   "size": 301805533
+  },
+  {
+   "path": "Wind Farm C/datasets/61.csv",
+   "sha256": "636809b581d26e63d35a1dadf6bbda08e2a4fad76fa0605638e90e4f57259222",
+   "size": 312639582
+  },
+  {
+   "path": "Wind Farm C/datasets/62.csv",
+   "sha256": "28580addf3c38db316b43445093db87393e0a485f775b164ed4610adaa134d5e",
+   "size": 298891736
+  },
+  {
+   "path": "Wind Farm C/datasets/63.csv",
+   "sha256": "28d84e57c6e5d68913976910ee233c004017e06258166528e6346b4287c44533",
+   "size": 307228572
+  },
+  {
+   "path": "Wind Farm C/datasets/64.csv",
+   "sha256": "a4b4651386cffe05428d90894866c68f00b59f5895ad6c786c4ff00be1935957",
+   "size": 307374415
+  },
+  {
+   "path": "Wind Farm C/datasets/65.csv",
+   "sha256": "1c97e3fd8e46cb220fd66458ecbc47c2b6b0c1b3a7356fa70945c128d3da3b65",
+   "size": 311866781
+  },
+  {
+   "path": "Wind Farm C/datasets/66.csv",
+   "sha256": "fc6712fa5c7b5f72ccc7130cb066c4707c732ad742999b7fac056737b08fa133",
+   "size": 295779639
+  },
+  {
+   "path": "Wind Farm C/datasets/67.csv",
+   "sha256": "25a56d0ba778768ccce090f96b6404236799fabed425439066873aca6e52afa2",
+   "size": 344830246
+  },
+  {
+   "path": "Wind Farm C/datasets/70.csv",
+   "sha256": "e487f3d45b54238a2c41f861336b361dd72be99b17e7ed3cb68b069aeafc9169",
+   "size": 315968484
+  },
+  {
+   "path": "Wind Farm C/datasets/75.csv",
+   "sha256": "40b85caafa18b59be6c2fc9e2695179899eab62589f546548416c37e9897c38a",
+   "size": 316452199
+  },
+  {
+   "path": "Wind Farm C/datasets/76.csv",
+   "sha256": "7560dab612e1e0754a5055efd11325823740d12b03c065d9c480308ecba308f7",
+   "size": 290309797
+  },
+  {
+   "path": "Wind Farm C/datasets/78.csv",
+   "sha256": "88d9cbb2f1e5bd78f7153bad9bcebc5a13fc0fb7cb186bd98ebc3caf2ea1e419",
+   "size": 297287308
+  },
+  {
+   "path": "Wind Farm C/datasets/79.csv",
+   "sha256": "b9a4fe63ab579281a1565fd2e8a9fb5d9910600b279deb56f73471ca53881518",
+   "size": 299858364
+  },
+  {
+   "path": "Wind Farm C/datasets/8.csv",
+   "sha256": "9d42d02b95946542cbff577c10381e2c37996af70ad89e63612524d4457a80d4",
+   "size": 307847655
+  },
+  {
+   "path": "Wind Farm C/datasets/80.csv",
+   "sha256": "85c15bc710fa717ac905333d068e328179004a65b4f9ae842953e22c74b29769",
+   "size": 309606724
+  },
+  {
+   "path": "Wind Farm C/datasets/81.csv",
+   "sha256": "a2d2f819d8227de6cdcf4ff803c7e5e21c3905a363ad25ca951dd857caa00b53",
+   "size": 299760683
+  },
+  {
+   "path": "Wind Farm C/datasets/85.csv",
+   "sha256": "c36997adf5fd92bcb44af4d363b5e92e7bfa648cd9f0de40b18b3c5d9eabf7c8",
+   "size": 291875901
+  },
+  {
+   "path": "Wind Farm C/datasets/88.csv",
+   "sha256": "0b3f7f46399de252eb0499735a71ecf35042e57096a6548a8cdae1b12e9048fc",
+   "size": 310924172
+  },
+  {
+   "path": "Wind Farm C/datasets/89.csv",
+   "sha256": "fbeb72ee20bb29b2430f1320d5dacea1043a68af274e2872690ff9884bf63bff",
+   "size": 305580092
+  },
+  {
+   "path": "Wind Farm C/datasets/9.csv",
+   "sha256": "93d4de53c6177a853b5345897adab8061239869207bead46734a7661041d8974",
+   "size": 314336070
+  },
+  {
+   "path": "Wind Farm C/datasets/90.csv",
+   "sha256": "c9be60a0cb06631272418e28ac854b858b176769dd3939b2b1cd1fca52a883f0",
+   "size": 307259862
+  },
+  {
+   "path": "Wind Farm C/datasets/91.csv",
+   "sha256": "29068de4463409ad33289443b9fcda5ae775de5642441ce271578b234a79c4d9",
+   "size": 318329877
+  },
+  {
+   "path": "Wind Farm C/datasets/93.csv",
+   "sha256": "0aa5f17a38b81aee409749279642d03428513cf0c55a89d2fb3a80ead9170d39",
+   "size": 313279637
+  },
+  {
+   "path": "Wind Farm C/datasets/94.csv",
+   "sha256": "e5be352db6ce74997bb08256ec1e54dfe12bb34e466f37bcf58a1d668ddb8ae4",
+   "size": 305718534
+  },
+  {
+   "path": "Wind Farm C/event_info.csv",
+   "sha256": "5c1e35122df6417d836a364ff5055ca4f5311b0c2c59b690733a08c89298ab80",
+   "size": 6070
+  },
+  {
+   "path": "Wind Farm C/feature_description.csv",
+   "sha256": "4b673a7f6d0fdcb1b6003d3cb1c602efb9fdd84db060f7281f959e791ea1a055",
+   "size": 21396
+  }
+ ],
+ "n_events": 95,
+ "n_files": 103,
+ "release": "CARE_To_Compare v6 (DOI 10.5281/zenodo.15846963) as used for the reported runs",
+ "total_bytes": 20117936990,
+ "excluded_note": "Excluded 3 files present in the dev copy but not part of the CARE release: Wind Farm A/0.csv, Wind Farm B/34.xlsx, Wind Farm B/event_info.xlsx. They were created locally for convenience and are not read by training or scoring."
+}

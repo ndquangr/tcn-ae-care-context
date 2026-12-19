@@ -1,0 +1,79 @@
+{
+  "label": "E5 NN size / smoothing, 11 cells x 10 seeds",
+  "jobs_per_variant": {
+    "N0.5": {
+      "n_jobs": 110,
+      "n_events_min": 95,
+      "n_events_max": 95
+    },
+    "N2": {
+      "n_jobs": 110,
+      "n_events_min": 95,
+      "n_events_max": 95
+    },
+    "S1": {
+      "n_jobs": 110,
+      "n_events_min": 95,
+      "n_events_max": 95
+    },
+    "S12": {
+      "n_jobs": 110,
+      "n_events_min": 95,
+      "n_events_max": 95
+    },
+    "S3": {
+      "n_jobs": 110,
+      "n_events_min": 95,
+      "n_events_max": 95
+    },
+    "S6": {
+      "n_jobs": 110,
+      "n_events_min": 95,
+      "n_events_max": 95
+    }
+  },
+  "complete": true,
+  "farmC_identical_across_variants": true,
+  "base_identity_vs_B_P2": {
+    "S6@A": {
+      "n_rows": 2420,
+      "n_ref": 2420,
+      "n_matched": 2420,
+      "int_mismatches": {
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0,
+        "max_criticality": 0,
+        "n_pred_pos": 0
+      },
+      "max_abs_float_diff": {
+        "weighted_score": 9.71445146547012e-17,
+        "f_beta_score": 9.71445146547012e-17,
+        "accuracy": 1.1102230246251565e-16
+      },
+      "ok": true
+    },
+    "S1@B": {
+      "n_rows": 1650,
+      "n_ref": 1650,
+      "n_matched": 1650,
+      "int_mismatches": {
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0,
+        "max_criticality": 0,
+        "n_pred_pos": 0
+      },
+      "max_abs_float_diff": {
+        "weighted_score": 9.71445146547012e-17,
+        "f_beta_score": 8.326672684688674e-17,
+        "accuracy": 1.1102230246251565e-16
+      },
+      "ok": true
+    }
+  },
+  "base_identity_pass": true,
+  "pass": true
+}

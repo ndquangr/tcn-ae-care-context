@@ -1,0 +1,15 @@
+package,version,source
+python,3.11.15,env/env_backup.yml:85
+h5py,3.14.0,env/env_backup.yml:120
+keras,3.14.1,env/env_backup.yml:123
+numpy,1.26.4,env/env_backup.yml:133
+nvidia-cublas-cu12,12.9.2.10,env/env_backup.yml:134
+nvidia-cuda-nvrtc-cu12,12.9.86,env/env_backup.yml:135
+nvidia-cudnn-cu12,9.23.0.39,env/env_backup.yml:136
+pandas,3.0.3,env/env_backup.yml:140
+scikit-learn,1.7.0,env/env_backup.yml:149
+scipy,1.16.3,env/env_backup.yml:150
+tensorflow,2.21.0,env/env_backup.yml:153
+GPU,NVIDIA L40S (46068 MiB),RUN_MANIFEST.json gpu (110/110)
+NVIDIA driver,595.91.07,RUN_MANIFEST.json driver_version (110/110)
+nvidia-smi CUDA version (driver capability),13.2,RUN_MANIFEST.json nvidia_smi_cuda_version

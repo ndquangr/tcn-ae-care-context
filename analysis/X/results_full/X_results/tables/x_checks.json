@@ -1,0 +1,11 @@
+{
+ "missing_analysis_jobs": [],
+ "incomplete_jobs": [],
+ "n_jobs_present": 114,
+ "n_jobs_wanted": 138,
+ "n_params_closed_form_mismatches": 0,
+ "gate2_RF15": "PASS",
+ "gate2_RF213": "PASS",
+ "p1_gate": "PASS",
+ "status": "PASS"
+}

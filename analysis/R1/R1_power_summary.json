@@ -1,0 +1,26 @@
+{
+  "MDS80_beta_RF": 0.025909028901252452,
+  "MDS80_beta_RF_over_sweep": 2.089437814617133,
+  "MDS80_beta_L": 0.007637166168698616,
+  "MDS80_beta_sum": 0.030266422125272523,
+  "boot_se_beta_RF": 0.009247988864926872,
+  "boot_se_beta_L": 0.0027260160138347297,
+  "boot_se_sum": 0.010803320180872003,
+  "P_Habs_stands_if_true_beta_L_is_0": 0.470996379478424,
+  "max_abs_beta_L_hat_for_Habs": 0.0017161026725161501,
+  "P_Hratio_equivalence_any_true_value": 0.0,
+  "SE_sum_needed_for_Hratio_equivalence_possible": 0.0037693323578529684,
+  "SE_sum_reduction_factor_needed": 2.866109739133121,
+  "turbine_multiplier_if_SE_scales_1_over_sqrt_n": 8.214585036753729,
+  "SE_rf_for_80pct_power_at_sweep_slope": 0.004426065614506677,
+  "sweep_slope_exact": -0.0124365045824431,
+  "sweep_slope_ci95": [
+    -0.0243957082365551,
+    -0.0005130673393949
+  ],
+  "delta_range_from_sweep_ci95": [
+    0.00025653366969745,
+    0.01219785411827755
+  ],
+  "note": "normal approximation with the unstratified turbine-bootstrap SE; RF range in the 3x3 block is 2 doublings (15-60)"
+}

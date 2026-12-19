@@ -1,0 +1,10 @@
+{
+ "all_ok": true,
+ "n_checks": 15,
+ "window_count_diff_events_per_cell": {
+  "W_L72_RF15": 0,
+  "W_L72_RF30": 0,
+  "W_L72_RF60": 0,
+  "W_L72_RF213": 0
+ }
+}

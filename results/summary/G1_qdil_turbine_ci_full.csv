@@ -1,0 +1,10 @@
+pair,quantity,config_dilated,config_non_dilated,observed_diff,mean_diff_boot,ci_lower,ci_upper,contains_zero,within_pm_0_05,B,seed,source
+RF45,aggregate_CARE,tcn_k8_L2_q1-2_rf45,tcn_k8_L3_q1-1-1_rf45,-0.005448,-0.00534,-0.0119,0.0014,True,True,2000,12345,g1_qdil_turbine_ci_full.py
+RF45,per_sub_dataset_score,tcn_k8_L2_q1-2_rf45,tcn_k8_L3_q1-1-1_rf45,-0.003498,-0.003483,-0.0096,0.0013,True,True,2000,12345,g1_qdil_turbine_ci_full.py
+RF45,earliness_anomaly_only,tcn_k8_L2_q1-2_rf45,tcn_k8_L3_q1-1-1_rf45,0.000122,4e-05,-0.0093,0.0083,True,True,2000,12345,g1_qdil_turbine_ci_full.py
+RF60,aggregate_CARE,tcn_k8_L3_q1-1-2_rf60,tcn_k8_L4_q1-1-1-1_rf60,-0.001062,-0.001072,-0.0091,0.007,True,True,2000,12345,g1_qdil_turbine_ci_full.py
+RF60,per_sub_dataset_score,tcn_k8_L3_q1-1-2_rf60,tcn_k8_L4_q1-1-1-1_rf60,-0.000282,-0.000301,-0.0057,0.0046,True,True,2000,12345,g1_qdil_turbine_ci_full.py
+RF60,earliness_anomaly_only,tcn_k8_L3_q1-1-2_rf60,tcn_k8_L4_q1-1-1-1_rf60,0.004747,0.004924,-0.005,0.0192,True,True,2000,12345,g1_qdil_turbine_ci_full.py
+RF71,aggregate_CARE,tcn_k8_L4_q1-1-1-2_rf71,tcn_k8_L5_q1-1-1-1-1_rf71,-0.000397,-0.000289,-0.0124,0.0116,True,True,2000,12345,g1_qdil_turbine_ci_full.py
+RF71,per_sub_dataset_score,tcn_k8_L4_q1-1-1-2_rf71,tcn_k8_L5_q1-1-1-1-1_rf71,0.000149,0.000203,-0.0073,0.0072,True,True,2000,12345,g1_qdil_turbine_ci_full.py
+RF71,earliness_anomaly_only,tcn_k8_L4_q1-1-1-2_rf71,tcn_k8_L5_q1-1-1-1-1_rf71,-0.007856,-0.00754,-0.0227,0.0078,True,True,2000,12345,g1_qdil_turbine_ci_full.py

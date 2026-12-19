@@ -1,0 +1,51 @@
+# Base configuration; learning_rate and batch_size are overridden by train/gen_configs_e2.py.
+
+train:
+  data_clipping:
+    lower_percentile: 0.001
+    upper_percentile: 0.999
+
+  data_preprocessor:
+    steps:
+      - name: column_selector
+        params:
+          max_nan_frac_per_col: 0.05
+      - name: low_unique_value_filter
+        params:
+          min_unique_value_count: 10
+          max_col_zero_frac: 0.99
+      - name: minmax_scaler
+
+  data_splitter:
+    shuffle: false
+    type: sklearn
+    validation_split: 0.2
+
+  autoencoder:
+    name: tcnae
+    verbose: 1
+    params:
+      n_layers: 4
+      dilations: [1, 1, 1, 2]
+      kernel_size: 8
+      n_filters: 64
+      bottleneck_filters: 16
+      pool_size: 4
+      sequence_length: 72
+      train_stride: 36
+      batch_size: 64
+      early_stopping: true
+      patience: 15
+      min_delta: 0.0005
+      epochs: 400
+      learning_rate: 0.003
+      loss_name: mean_squared_error
+
+  anomaly_score:
+    name: rmse
+
+  threshold_selector:
+    fit_on_val: true
+    name: fbeta
+    params:
+      beta: 0.5

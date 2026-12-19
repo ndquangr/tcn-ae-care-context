@@ -1,0 +1,95 @@
+item,ours,ref,abs_diff,ok,source
+max|CARE_json - CARE_real(CAREScore.get_final_score on CSV)| over 90 cfg-seed,2.220446049250313e-16,0.0,2.220446049250313e-16,True,metrics_per-event.json vs evaluated_events CSV
+max|CARE_real - CARE_fast(vectorised)| over 90 cfg-seed,2.220446049250313e-16,0.0,2.220446049250313e-16,True,a_common.care_weighted
+max|coverage_json - coverage_fast| over 90,1.1102230246251565e-16,0.0,1.1102230246251565e-16,True,metrics_per-event.json global vs CSV
+max|earliness_json - earliness_fast| over 90,1.6653345369377348e-16,0.0,1.6653345369377348e-16,True,metrics_per-event.json global vs CSV
+max|accuracy_json - accuracy_fast| over 90,3.3306690738754696e-16,0.0,3.3306690738754696e-16,True,metrics_per-event.json global vs CSV
+max|reliability_json - reliability_fast| over 90,0.0,0.0,0.0,True,metrics_per-event.json global vs CSV
+B2 intercept coef,0.6498062674027093,0.649806,2.67402709308584e-07,True,B2_regression_rf_depth.csv
+B2 intercept se,0.008936737310772954,0.008937,2.6268922704610065e-07,True,B2_regression_rf_depth.csv
+B2 intercept t,72.71180127666821,72.7118,1.276668214700294e-06,True,B2_regression_rf_depth.csv
+B2 intercept p,0.0,0.0,0.0,True,B2_regression_rf_depth.csv
+B2 log(RF) coef,-0.008247661331795586,-0.008248,3.38668204414444e-07,True,B2_regression_rf_depth.csv
+B2 log(RF) se,0.0028417590643975673,0.002842,2.409356024326431e-07,True,B2_regression_rf_depth.csv
+B2 log(RF) t,-2.9023084451897514,-2.9023,8.445189751515869e-06,True,B2_regression_rf_depth.csv
+B2 log(RF) p,0.004813533704758788,0.00481353,3.704758787942408e-09,True,B2_regression_rf_depth.csv
+B2 depth coef,-0.0010910606422945574,-0.001091,6.06422945574614e-08,True,B2_regression_rf_depth.csv
+B2 depth se,0.0016041071821880507,0.001604,1.0718218805072857e-07,True,B2_regression_rf_depth.csv
+B2 depth t,-0.6801669205210575,-0.6802,3.3079478942488194e-05,True,B2_regression_rf_depth.csv
+B2 depth p,0.4984126603138028,0.498413,3.3968619717050785e-07,True,B2_regression_rf_depth.csv
+B2 R2,0.32480338123165153,0.3248,3.381231651555794e-06,True,B2_regression_rf_depth.csv
+F2 Coverage 6-level rho,-0.145950240257721,-0.14595,2.402577209958956e-07,True,F2_subscore_trend.csv
+F2 Coverage 6-level spearman_p,0.26583089395899673,0.265831,1.0604100325606325e-07,True,F2_subscore_trend.csv
+F2 Coverage 6-level pageL_z,-0.8889342392059454,-0.888934,2.392059453848461e-07,True,F2_subscore_trend.csv
+F2 Coverage 6-level pageL_p,0.18701921141711364,0.187019,2.1141711364913718e-07,True,F2_subscore_trend.csv
+F2 Coverage 6-level friedman_chi2,15.771428571428572,15.771429,4.2857142723562447e-07,True,F2_subscore_trend.csv
+F2 Coverage 6-level friedman_p,0.007527878060545122,0.00752788,1.939454877947222e-09,True,F2_subscore_trend.csv
+F2 Coverage 5-level rho,-0.3194773643226165,-0.319477,3.64322616464019e-07,True,F2_subscore_trend.csv
+F2 Coverage 5-level spearman_p,0.023726109128339775,0.0237261,9.128339775038574e-09,True,F2_subscore_trend.csv
+F2 Coverage 5-level pageL_z,-2.3400854685246006,-2.340085,4.685246004498822e-07,True,F2_subscore_trend.csv
+F2 Coverage 5-level pageL_p,0.009639663661376942,0.00963966,3.6613769429511e-09,True,F2_subscore_trend.csv
+F2 Coverage 5-level friedman_chi2,16.400000000000006,16.4,7.105427357601002e-15,True,F2_subscore_trend.csv
+F2 Coverage 5-level friedman_p,0.0025268128437437036,0.00252681,2.843743703625362e-09,True,F2_subscore_trend.csv
+F2 Earliness 6-level rho,-0.7291876868474553,-0.729188,3.1315254467312315e-07,True,F2_subscore_trend.csv
+F2 Earliness 6-level spearman_p,3.9278671382452515e-11,3.92787e-11,2.861754748352001e-17,True,F2_subscore_trend.csv
+F2 Earliness 6-level pageL_z,-5.13157492632523,-5.131575,7.367476939634798e-08,True,F2_subscore_trend.csv
+F2 Earliness 6-level pageL_p,1.4366390196464879e-07,1.43664e-07,9.803535122260848e-14,True,F2_subscore_trend.csv
+F2 Earliness 6-level friedman_chi2,31.428571428571416,31.428571,4.285714148011266e-07,True,F2_subscore_trend.csv
+F2 Earliness 6-level friedman_p,7.707968827952994e-06,7.70797e-06,1.1720470056861493e-12,True,F2_subscore_trend.csv
+F2 Earliness 5-level rho,-0.6556145912019338,-0.655615,4.087980661759971e-07,True,F2_subscore_trend.csv
+F2 Earliness 5-level spearman_p,2.374851680657219e-07,2.37485e-07,1.680657218957964e-13,True,F2_subscore_trend.csv
+F2 Earliness 5-level pageL_z,-4.300697617828996,-4.300698,3.8217100328807874e-07,True,F2_subscore_trend.csv
+F2 Earliness 5-level pageL_p,8.513062913578413e-06,8.51306e-06,2.913578412414757e-12,True,F2_subscore_trend.csv
+F2 Earliness 5-level friedman_chi2,23.599999999999994,23.6,7.105427357601002e-15,True,F2_subscore_trend.csv
+F2 Earliness 5-level friedman_p,9.60583413129841e-05,9.60583e-05,4.131298409382374e-11,True,F2_subscore_trend.csv
+F2 Accuracy 6-level rho,-0.17694353452094358,-0.176944,4.654790564107003e-07,True,F2_subscore_trend.csv
+F2 Accuracy 6-level spearman_p,0.17622628097737336,0.176226,2.8097737336807427e-07,True,F2_subscore_trend.csv
+F2 Accuracy 6-level pageL_z,-1.0101525445522108,-1.010153,4.554477892604325e-07,True,F2_subscore_trend.csv
+F2 Accuracy 6-level pageL_p,0.15621110562134677,0.156211,1.0562134677982726e-07,True,F2_subscore_trend.csv
+F2 Accuracy 6-level friedman_chi2,13.085714285714289,13.085714,2.857142895607012e-07,True,F2_subscore_trend.csv
+F2 Accuracy 6-level friedman_p,0.022588636890971448,0.0225886,3.689097144779496e-08,True,F2_subscore_trend.csv
+F2 Accuracy 5-level rho,0.1430788196046074,0.143079,1.803953926238222e-07,True,F2_subscore_trend.csv
+F2 Accuracy 5-level spearman_p,0.3215671043699492,0.321567,1.0436994918316955e-07,True,F2_subscore_trend.csv
+F2 Accuracy 5-level pageL_z,0.8221921916437787,0.822192,1.9164377862423976e-07,True,F2_subscore_trend.csv
+F2 Accuracy 5-level pageL_p,0.794516238955832,0.794516,2.3895583201039017e-07,True,F2_subscore_trend.csv
+F2 Accuracy 5-level friedman_chi2,5.200000000000017,5.2,1.687538997430238e-14,True,F2_subscore_trend.csv
+F2 Accuracy 5-level friedman_p,0.26738488157160023,0.267385,1.1842839975351183e-07,True,F2_subscore_trend.csv
+F2 Reliability 6-level rho,-0.5326987921086851,-0.532699,2.078913149405892e-07,True,F2_subscore_trend.csv
+F2 Reliability 6-level spearman_p,1.179571486838021e-05,1.17957e-05,1.4868380210367117e-11,True,F2_subscore_trend.csv
+F2 Reliability 6-level pageL_z,-3.5557369568237815,-3.555737,4.317621860039367e-08,True,F2_subscore_trend.csv
+F2 Reliability 6-level pageL_p,0.00018846052600894942,0.000188461,4.739910505920358e-10,True,F2_subscore_trend.csv
+F2 Reliability 6-level friedman_chi2,17.714285714285694,17.714286,2.857143073242696e-07,True,F2_subscore_trend.csv
+F2 Reliability 6-level friedman_p,0.0033266448292872067,0.00332664,4.829287206676441e-09,True,F2_subscore_trend.csv
+F2 Reliability 5-level rho,-0.511715523747226,-0.511716,4.7625277399543364e-07,True,F2_subscore_trend.csv
+F2 Reliability 5-level spearman_p,0.00014575994149358326,0.00014576,5.850641672522361e-11,True,F2_subscore_trend.csv
+F2 Reliability 5-level pageL_z,-3.0357865537616444,-3.035787,4.4623835560031466e-07,True,F2_subscore_trend.csv
+F2 Reliability 5-level pageL_p,0.0011995456677737198,0.00119955,4.332226280186549e-09,True,F2_subscore_trend.csv
+F2 Reliability 5-level friedman_chi2,14.159999999999997,14.16,3.552713678800501e-15,True,F2_subscore_trend.csv
+F2 Reliability 5-level friedman_p,0.006801527038898688,0.00680153,2.961101312065617e-09,True,F2_subscore_trend.csv
+F2 CARE 6-level rho,-0.591690163206977,-0.59169,1.632069769330613e-07,True,F2_subscore_trend.csv
+F2 CARE 6-level spearman_p,6.401857262771317e-07,6.40186e-07,2.7372286822485503e-13,True,F2_subscore_trend.csv
+F2 CARE 6-level pageL_z,-4.202234585337196,-4.202235,4.1466280364943486e-07,True,F2_subscore_trend.csv
+F2 CARE 6-level pageL_p,1.3214651962473164e-05,1.32147e-05,4.803752683721178e-11,True,F2_subscore_trend.csv
+F2 CARE 6-level friedman_chi2,21.25714285714284,21.257143,1.4285716076756216e-07,True,F2_subscore_trend.csv
+F2 CARE 6-level friedman_p,0.0007242623110320221,0.000724262,3.110320220779325e-10,True,F2_subscore_trend.csv
+F2 CARE 5-level rho,-0.4968559009557256,-0.496856,9.904427439311192e-08,True,F2_subscore_trend.csv
+F2 CARE 5-level spearman_p,0.0002422916958689254,0.000242292,3.0413107459954097e-10,True,F2_subscore_trend.csv
+F2 CARE 5-level pageL_z,-3.0357865537616444,-3.035787,4.4623835560031466e-07,True,F2_subscore_trend.csv
+F2 CARE 5-level pageL_p,0.0011995456677737198,0.00119955,4.332226280186549e-09,True,F2_subscore_trend.csv
+F2 CARE 5-level friedman_chi2,12.800000000000011,12.8,1.0658141036401503e-14,True,F2_subscore_trend.csv
+F2 CARE 5-level friedman_p,0.012295523821487058,0.0122955,2.3821487058969804e-08,True,F2_subscore_trend.csv
+"B3 spot: weighted vs literal-repeat CAREScore draw0 ('tcn_k8_L1_q1_rf15', 0)",0.62946029537002,0.62946029537002,0.0,True,cs_mod.CAREScore.get_final_score
+"B3 spot: weighted vs literal-repeat CAREScore draw0 ('tcn_k8_L4_q1-2-4-8_rf213', 42)",0.5730041376811997,0.5730041376811997,0.0,True,cs_mod.CAREScore.get_final_score
+"B3 spot: weighted vs literal-repeat CAREScore draw1 ('tcn_k8_L1_q1_rf15', 0)",0.6381045462890303,0.6381045462890305,1.1102230246251565e-16,True,cs_mod.CAREScore.get_final_score
+"B3 spot: weighted vs literal-repeat CAREScore draw1 ('tcn_k8_L4_q1-2-4-8_rf213', 42)",0.5894811182011317,0.5894811182011317,0.0,True,cs_mod.CAREScore.get_final_score
+"B3 spot: weighted vs literal-repeat CAREScore draw1999 ('tcn_k8_L1_q1_rf15', 0)",0.5808953926834498,0.5808953926834498,0.0,True,cs_mod.CAREScore.get_final_score
+"B3 spot: weighted vs literal-repeat CAREScore draw1999 ('tcn_k8_L4_q1-2-4-8_rf213', 42)",0.5612133385008778,0.5612133385008778,0.0,True,cs_mod.CAREScore.get_final_score
+B3 RF15-RF213 mean_diff_boot,0.02503023856371188,0.0250302385637118,7.979727989493313e-17,True,B3_turbine_bootstrap_trend.csv
+B3 RF15-RF213 ci_lower,-0.0005202417386592293,-0.0005202417386592,2.938187887435717e-17,True,B3_turbine_bootstrap_trend.csv
+B3 RF15-RF213 ci_upper,0.05000853558016155,0.0500085355801615,4.85722573273506e-17,True,B3_turbine_bootstrap_trend.csv
+B3 RF15-RF71 mean_diff_boot,0.018490863502536,0.018490863502536,0.0,True,B3_turbine_bootstrap_trend.csv
+B3 RF15-RF71 ci_lower,-0.00242831560137873,-0.0024283156013787,2.992397996059992e-17,True,B3_turbine_bootstrap_trend.csv
+B3 RF15-RF71 ci_upper,0.03881891821649327,0.0388189182164932,6.938893903907228e-17,True,B3_turbine_bootstrap_trend.csv
+B3 rho mean,-0.7291428571428572,-0.7291428571428572,0.0,True,B3_turbine_bootstrap_trend.csv
+B3 rho ci_lower,-1.0,-1.0,0.0,True,B3_turbine_bootstrap_trend.csv
+B3 rho ci_upper,0.14285714285714288,0.1428571428571428,8.326672684688674e-17,True,B3_turbine_bootstrap_trend.csv

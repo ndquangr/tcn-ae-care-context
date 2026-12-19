@@ -1,0 +1,18 @@
+{
+  "n_farmC_event_rows_per_protocol": 6380,
+  "index_identical": true,
+  "count_columns_identical": true,
+  "nan_pattern_identical": true,
+  "max_abs_diff_float_columns": {
+    "weighted_score": 0.0,
+    "f_beta_score": 0.0,
+    "accuracy": 0.0,
+    "threshold": 0.0
+  },
+  "job_level_farmC_max_abs_diff_all_subscores": 0.0,
+  "B_checks_n_jobs": 110,
+  "B_checks_all_complete": true,
+  "B_checks_all_farmC_counts_identical": true,
+  "B_checks_all_farmC_floats_identical": true,
+  "identical": true
+}

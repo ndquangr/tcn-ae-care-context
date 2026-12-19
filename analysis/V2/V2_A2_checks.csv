@@ -1,0 +1,11 @@
+regime,quantity,reference,n,max_abs_diff
+grid,CARE,C/results_full/grid_jobs.csv,40,2.220446049250313e-16
+grid,earliness,C/results_full/grid_jobs.csv,40,1.6653345369377348e-16
+grid,coverage,C/results_full/grid_jobs.csv,40,1.1102230246251565e-16
+grid,accuracy,C/results_full/grid_jobs.csv,40,3.3306690738754696e-16
+grid,reliability,C/results_full/grid_jobs.csv,40,5.551115123125783e-17
+sweep,CARE,A/A_repro_config_seed.csv (*_json),40,2.220446049250313e-16
+sweep,earliness,A/A_repro_config_seed.csv (*_json),40,1.6653345369377348e-16
+sweep,coverage,A/A_repro_config_seed.csv (*_json),40,1.1102230246251565e-16
+sweep,accuracy,A/A_repro_config_seed.csv (*_json),40,3.3306690738754696e-16
+sweep,reliability,A/A_repro_config_seed.csv (*_json),40,5.551115123125783e-17

@@ -1,0 +1,66 @@
+{
+  "anchor": 64,
+  "batch_star": 32,
+  "best_score": 0.617112498637758,
+  "best_value": 32,
+  "branch": "argmax",
+  "candidate_scores": {
+    "128": 0.6012112712349234,
+    "32": 0.617112498637758,
+    "64": 0.5939581372082229
+  },
+  "candidate_seed": 42,
+  "delta": 0.013464609377254065,
+  "endpoint": "RF213",
+  "fold": "foldC",
+  "leading_group": [
+    32
+  ],
+  "lr_star": 0.001,
+  "notes": "best - runner_up > delta -> argmax (spec branch 2).",
+  "o0_mean": 0.5939581372082229,
+  "o0_scores": [
+    0.6024395653978545,
+    0.5969284115876331,
+    0.5736743209508839,
+    0.6082227815307945,
+    0.5885256065739484
+  ],
+  "o0_seeds": [
+    42,
+    0,
+    1,
+    123,
+    2024
+  ],
+  "protocol": "FAIR E1 protocol via select_optimizer.select_branch",
+  "runs_root": "runs",
+  "selected_value": 32,
+  "selection_farms": [
+    "A",
+    "B"
+  ],
+  "source_runs": {
+    "O0": [
+      "runs/X3S_RF213_foldC_lr0.001_b64/seed42",
+      "runs/X3S_RF213_foldC_lr0.001_b64/seed0",
+      "runs/X3S_RF213_foldC_lr0.001_b64/seed1",
+      "runs/X3S_RF213_foldC_lr0.001_b64/seed123",
+      "runs/X3S_RF213_foldC_lr0.001_b64/seed2024"
+    ],
+    "O1-a": [
+      "runs/X3S_RF213_foldC_lr0.0005_b64/seed42"
+    ],
+    "O1-c": [
+      "runs/X3S_RF213_foldC_lr0.003_b64/seed42"
+    ],
+    "O2-a": [
+      "runs/X3S_RF213_foldC_lr0.001_b32/seed42"
+    ],
+    "O2-c": [
+      "runs/X3S_RF213_foldC_lr0.001_b128/seed42"
+    ]
+  },
+  "stage": "o2",
+  "test_farm": "C"
+}

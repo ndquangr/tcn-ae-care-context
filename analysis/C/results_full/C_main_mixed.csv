@@ -1,0 +1,7 @@
+model,term,estimate,se,ci95_lo,ci95_hi,converged,optimizer,n_fixed,n_var,label
+MixedLM_REML_full,beta_RF,-0.01610858962329648,0.008807150041585282,-0.033370286511244074,0.0011531072646511105,True,lbfgs,,,10 seeds
+MixedLM_REML_full,beta_L,-0.005273442307703437,0.0020421668861184583,-0.009276015854915925,-0.0012708687604909485,True,lbfgs,,,10 seeds
+MixedLM_REML_full,beta_RF+beta_L,-0.02138203193099992,0.009040815087466084,-0.03910170389331978,-0.0036623599686800568,True,lbfgs,,,10 seeds
+MixedLM_ML_full(lc+lL),AIC,-6214.398667673624,,,,True,lbfgs,12.0,4.0,10 seeds
+MixedLM_ML_constrained_log2(RF/L),AIC,-6210.991239532428,,,,True,lbfgs,11.0,4.0,10 seeds
+MixedLM_ML,AIC_constrained_minus_full,3.407428141195851,,,,,,,,10 seeds

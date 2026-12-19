@@ -1,0 +1,22 @@
+{
+  "label": "10 seeds",
+  "gate": "PASS",
+  "n_checks": 991,
+  "n_failed": 0,
+  "tol": 1e-09,
+  "seeds": [
+    0,
+    1,
+    42,
+    123,
+    2024,
+    7,
+    13,
+    77,
+    2718,
+    31415
+  ],
+  "n_jobs": 110,
+  "max_abs_diff_care": 2.220446049250313e-16,
+  "elapsed_s": 19.0
+}

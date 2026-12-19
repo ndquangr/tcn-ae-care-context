@@ -1,0 +1,35 @@
+{
+  "anchor": 0.001,
+  "best_score": 0.6043278250332123,
+  "best_value": 0.003,
+  "branch": "nearest_log2",
+  "candidate_scores": {
+    "0.0005": 0.5905481296011121,
+    "0.001": 0.5834361081482,
+    "0.003": 0.6043278250332123
+  },
+  "combo_dir": "E1_lofo/tcn_k8_L4_q1-2-4-8_rf213/foldC",
+  "delta": 0.018214902217469808,
+  "leading_group": [
+    0.0005,
+    0.003
+  ],
+  "notes": "candidates tied within delta but anchor is not among them -> leading-group candidate nearest the anchor by |log2(value/anchor)| (spec branch 4, not raw argmax).",
+  "o0_mean": 0.5834361081482,
+  "o0_scores": [
+    0.5717050718230029,
+    0.6052499383786216,
+    0.5922871169834992,
+    0.5588681232394612,
+    0.5890702903164152
+  ],
+  "selected_value": 0.0005,
+  "source_paths": {
+    "o0": "[PosixPath('E1_lofo/tcn_k8_L4_q1-2-4-8_rf213/foldC/O0/rep0/metrics_per-event.json'), PosixPath('E1_lofo/tcn_k8_L4_q1-2-4-8_rf213/foldC/O0/rep1/metrics_per-event.json'), PosixPath('E1_lofo/tcn_k8_L4_q1-2-4-8_rf213/foldC/O0/rep2/metrics_per-event.json'), PosixPath('E1_lofo/tcn_k8_L4_q1-2-4-8_rf213/foldC/O0/rep3/metrics_per-event.json'), PosixPath('E1_lofo/tcn_k8_L4_q1-2-4-8_rf213/foldC/O0/rep4/metrics_per-event.json')]",
+    "o1": {
+      "O1-a": "E1_lofo/tcn_k8_L4_q1-2-4-8_rf213/foldC/O1/O1-a/metrics_per-event.json",
+      "O1-c": "E1_lofo/tcn_k8_L4_q1-2-4-8_rf213/foldC/O1/O1-c/metrics_per-event.json"
+    }
+  },
+  "stage": "o1"
+}

@@ -1,0 +1,9 @@
+check,protocol,max_abs_diff
+Resp(CARE) point estimate vs job care_score,P1,2.220446049250313e-16
+Resp(CARE) point estimate vs job care_score,P2base,2.220446049250313e-16
+Resp(CARE) point estimate vs job care_score,N0.5,2.220446049250313e-16
+Resp(CARE) point estimate vs job care_score,N2,2.220446049250313e-16
+Resp(CARE) point estimate vs job care_score,S1,2.220446049250313e-16
+Resp(CARE) point estimate vs job care_score,S3,2.220446049250313e-16
+Resp(CARE) point estimate vs job care_score,S6,2.220446049250313e-16
+Resp(CARE) point estimate vs job care_score,S12,2.220446049250313e-16

@@ -1,0 +1,61 @@
+{
+  "mode": "per-event",
+  "farms": [
+    "A",
+    "B",
+    "C"
+  ],
+  "global": {
+    "care_score": 0.6044731837409992,
+    "coverage": 0.33637842017159647,
+    "accuracy": 0.9018947779913604,
+    "earliness": 0.32664238699512377,
+    "reliability": 0.5555555555555556,
+    "event_tp": 17,
+    "event_fp": 10,
+    "event_fn": 28,
+    "n_anomaly_events": 45,
+    "n_normal_events": 50
+  },
+  "per_farm": {
+    "A": {
+      "care_score": 0.6493495392234372,
+      "coverage": 0.5174273016379907,
+      "accuracy": 0.808237153681494,
+      "earliness": 0.4397691640392843,
+      "reliability": 0.6730769230769231,
+      "event_tp": 7,
+      "event_fp": 3,
+      "event_fn": 5,
+      "n_anomaly_events": 12,
+      "n_normal_events": 10
+    },
+    "B": {
+      "care_score": 0.5100209711421376,
+      "coverage": 0.056527679922369206,
+      "accuracy": 0.9573777094136473,
+      "earliness": 0.023266201405468628,
+      "reliability": 0.5555555555555556,
+      "event_tp": 2,
+      "event_fp": 1,
+      "event_fn": 4,
+      "n_anomaly_events": 6,
+      "n_normal_events": 9
+    },
+    "C": {
+      "care_score": 0.5951615396961021,
+      "coverage": 0.3181013040196939,
+      "accuracy": 0.9159989670332339,
+      "earliness": 0.34378074955097565,
+      "reliability": 0.4819277108433735,
+      "event_tp": 8,
+      "event_fp": 6,
+      "event_fn": 19,
+      "n_anomaly_events": 27,
+      "n_normal_events": 31
+    }
+  },
+  "paper_comparable": true,
+  "paper_target_care": 0.66,
+  "paper_comparison_note": "per-event follows the AEFDI CARE notebook protocol and can be compared to CARE=0.66."
+}

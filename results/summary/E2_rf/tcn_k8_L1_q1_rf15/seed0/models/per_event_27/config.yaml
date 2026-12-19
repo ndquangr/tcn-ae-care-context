@@ -1,0 +1,81 @@
+train:
+  anomaly_score:
+    name: rmse
+  autoencoder:
+    name: tcnae
+    params:
+      batch_size: 64
+      bottleneck_filters: 16
+      dilations:
+      - 1
+      early_stopping: true
+      epochs: 400
+      kernel_size: 8
+      learning_rate: 0.001
+      loss_name: mean_squared_error
+      min_delta: 0.0005
+      n_filters: 64
+      n_layers: 1
+      patience: 15
+      pool_size: 4
+      sequence_length: 72
+      train_stride: 36
+    verbose: 1
+  data_clipping:
+    lower_percentile: 0.001
+    upper_percentile: 0.999
+  data_preprocessor:
+    steps:
+    - name: column_selector
+      params:
+        features_to_exclude:
+        - sensor_0_max
+        - sensor_0_min
+        - sensor_0_avg
+        - sensor_0_std
+        - sensor_1_max
+        - sensor_1_std
+        - sensor_1_avg
+        - sensor_1_min
+        - sensor_2_avg
+        - sensor_2_min
+        - sensor_2_max
+        - sensor_2_std
+        - sensor_3_max
+        - sensor_3_std
+        - sensor_3_min
+        - sensor_3_avg
+        max_nan_frac_per_col: 0.05
+      step_name: column_selector
+    - name: low_unique_value_filter
+      params:
+        max_col_zero_frac: 0.8
+        min_unique_value_count: 10
+      step_name: low_unique_value_filter
+    - name: minmax_scaler
+      step_name: minmax_scaler
+    - name: angle_transformer
+      params:
+        angles:
+        - sensor_4_avg
+        - sensor_4_max
+        - sensor_4_min
+        - sensor_4_std
+        - sensor_10_max
+        - sensor_10_std
+        - sensor_10_avg
+        - sensor_10_min
+        - sensor_21_min
+        - sensor_21_max
+        - sensor_21_std
+        - sensor_21_avg
+      step_name: angle_transformer
+  data_splitter:
+    shuffle: false
+    type: sklearn
+    validation_split: 0.2
+  threshold_selector:
+    fit_on_val: true
+    name: fbeta
+    params:
+      beta: 0.5

@@ -1,0 +1,992 @@
+label,item,ours,ref,abs_diff,tol,ok,config,seed
+10 seeds,all expected jobs present (11 cells x seeds),110.0,110.0,0.0,0.0,True,,-1
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF15,0
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF15,0
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF15,0
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6349032903345089,0.6349032903345089,0.0,1e-09,True,W_L36_RF15,0
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.634903290334509,0.6349032903345089,1.1102230246251565e-16,1e-09,True,W_L36_RF15,0
+10 seeds,coverage vectorised vs json,0.3413107337182166,0.3413107337182166,0.0,1e-09,True,W_L36_RF15,0
+10 seeds,earliness vectorised vs json,0.4011533498068566,0.4011533498068565,5.551115123125783e-17,1e-09,True,W_L36_RF15,0
+10 seeds,accuracy vectorised vs json,0.9152743043744879,0.9152743043744875,3.3306690738754696e-16,1e-09,True,W_L36_RF15,0
+10 seeds,reliability vectorised vs json,0.6015037593984962,0.6015037593984962,0.0,1e-09,True,W_L36_RF15,0
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF15,1
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF15,1
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF15,1
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6326827641559327,0.6326827641559327,0.0,1e-09,True,W_L36_RF15,1
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6326827641559327,0.6326827641559327,0.0,1e-09,True,W_L36_RF15,1
+10 seeds,coverage vectorised vs json,0.34565396660166936,0.3456539666016694,5.551115123125783e-17,1e-09,True,W_L36_RF15,1
+10 seeds,earliness vectorised vs json,0.37915877704386525,0.37915877704386514,1.1102230246251565e-16,1e-09,True,W_L36_RF15,1
+10 seeds,accuracy vectorised vs json,0.9089557109808577,0.9089557109808577,0.0,1e-09,True,W_L36_RF15,1
+10 seeds,reliability vectorised vs json,0.6206896551724138,0.6206896551724138,0.0,1e-09,True,W_L36_RF15,1
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF15,42
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF15,42
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF15,42
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6322752784154876,0.6322752784154876,0.0,1e-09,True,W_L36_RF15,42
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6322752784154876,0.6322752784154876,0.0,1e-09,True,W_L36_RF15,42
+10 seeds,coverage vectorised vs json,0.3308163506046006,0.33081635060460063,5.551115123125783e-17,1e-09,True,W_L36_RF15,42
+10 seeds,earliness vectorised vs json,0.3673816345095833,0.3673816345095833,0.0,1e-09,True,W_L36_RF15,42
+10 seeds,accuracy vectorised vs json,0.9124402673114141,0.912440267311414,1.1102230246251565e-16,1e-09,True,W_L36_RF15,42
+10 seeds,reliability vectorised vs json,0.6382978723404256,0.6382978723404256,0.0,1e-09,True,W_L36_RF15,42
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF15,123
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF15,123
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF15,123
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6285073236747183,0.6285073236747183,0.0,1e-09,True,W_L36_RF15,123
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6285073236747183,0.6285073236747183,0.0,1e-09,True,W_L36_RF15,123
+10 seeds,coverage vectorised vs json,0.3308135146872045,0.33081351468720455,5.551115123125783e-17,1e-09,True,W_L36_RF15,123
+10 seeds,earliness vectorised vs json,0.38152936884588756,0.3815293688458875,5.551115123125783e-17,1e-09,True,W_L36_RF15,123
+10 seeds,accuracy vectorised vs json,0.9136784277039378,0.9136784277039378,0.0,1e-09,True,W_L36_RF15,123
+10 seeds,reliability vectorised vs json,0.6028368794326241,0.6028368794326241,0.0,1e-09,True,W_L36_RF15,123
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF15,2024
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF15,2024
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF15,2024
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6473560644509396,0.6473560644509396,0.0,1e-09,True,W_L36_RF15,2024
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6473560644509396,0.6473560644509396,0.0,1e-09,True,W_L36_RF15,2024
+10 seeds,coverage vectorised vs json,0.3518135491355905,0.3518135491355905,0.0,1e-09,True,W_L36_RF15,2024
+10 seeds,earliness vectorised vs json,0.40367570705743894,0.40367570705743894,0.0,1e-09,True,W_L36_RF15,2024
+10 seeds,accuracy vectorised vs json,0.9062506285722356,0.9062506285722356,0.0,1e-09,True,W_L36_RF15,2024
+10 seeds,reliability vectorised vs json,0.6687898089171974,0.6687898089171974,0.0,1e-09,True,W_L36_RF15,2024
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF15,7
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF15,7
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF15,7
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6337997935108224,0.6337997935108224,0.0,1e-09,True,W_L36_RF15,7
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6337997935108223,0.6337997935108224,1.1102230246251565e-16,1e-09,True,W_L36_RF15,7
+10 seeds,coverage vectorised vs json,0.3332818428302239,0.3332818428302239,0.0,1e-09,True,W_L36_RF15,7
+10 seeds,earliness vectorised vs json,0.3846330845506108,0.384633084550611,2.220446049250313e-16,1e-09,True,W_L36_RF15,7
+10 seeds,accuracy vectorised vs json,0.9067500737779135,0.9067500737779136,1.1102230246251565e-16,1e-09,True,W_L36_RF15,7
+10 seeds,reliability vectorised vs json,0.6375838926174496,0.6375838926174496,0.0,1e-09,True,W_L36_RF15,7
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF15,13
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF15,13
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF15,13
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6401380746226654,0.6401380746226654,0.0,1e-09,True,W_L36_RF15,13
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6401380746226654,0.6401380746226654,0.0,1e-09,True,W_L36_RF15,13
+10 seeds,coverage vectorised vs json,0.35581274900791626,0.3558127490079163,5.551115123125783e-17,1e-09,True,W_L36_RF15,13
+10 seeds,earliness vectorised vs json,0.4116009156464425,0.4116009156464425,0.0,1e-09,True,W_L36_RF15,13
+10 seeds,accuracy vectorised vs json,0.9060793480183038,0.9060793480183038,0.0,1e-09,True,W_L36_RF15,13
+10 seeds,reliability vectorised vs json,0.6211180124223602,0.6211180124223602,0.0,1e-09,True,W_L36_RF15,13
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF15,77
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF15,77
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF15,77
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6200813592122876,0.6200813592122876,0.0,1e-09,True,W_L36_RF15,77
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6200813592122877,0.6200813592122876,1.1102230246251565e-16,1e-09,True,W_L36_RF15,77
+10 seeds,coverage vectorised vs json,0.3236696834396257,0.32366968343962577,5.551115123125783e-17,1e-09,True,W_L36_RF15,77
+10 seeds,earliness vectorised vs json,0.37117973165484786,0.3711797316548479,5.551115123125783e-17,1e-09,True,W_L36_RF15,77
+10 seeds,accuracy vectorised vs json,0.9086610434246589,0.9086610434246587,2.220446049250313e-16,1e-09,True,W_L36_RF15,77
+10 seeds,reliability vectorised vs json,0.5882352941176471,0.5882352941176471,0.0,1e-09,True,W_L36_RF15,77
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF15,2718
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF15,2718
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF15,2718
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6407278049192733,0.6407278049192733,0.0,1e-09,True,W_L36_RF15,2718
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6407278049192733,0.6407278049192733,0.0,1e-09,True,W_L36_RF15,2718
+10 seeds,coverage vectorised vs json,0.3488592140563522,0.3488592140563522,0.0,1e-09,True,W_L36_RF15,2718
+10 seeds,earliness vectorised vs json,0.37915823064992776,0.37915823064992776,0.0,1e-09,True,W_L36_RF15,2718
+10 seeds,accuracy vectorised vs json,0.9110134043241281,0.9110134043241281,0.0,1e-09,True,W_L36_RF15,2718
+10 seeds,reliability vectorised vs json,0.6535947712418301,0.6535947712418301,0.0,1e-09,True,W_L36_RF15,2718
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF15,31415
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF15,31415
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF15,31415
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6378334474654468,0.6378334474654468,0.0,1e-09,True,W_L36_RF15,31415
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6378334474654468,0.6378334474654468,0.0,1e-09,True,W_L36_RF15,31415
+10 seeds,coverage vectorised vs json,0.3470715323284438,0.34707153232844384,5.551115123125783e-17,1e-09,True,W_L36_RF15,31415
+10 seeds,earliness vectorised vs json,0.39042124324609073,0.39042124324609084,1.1102230246251565e-16,1e-09,True,W_L36_RF15,31415
+10 seeds,accuracy vectorised vs json,0.9073658932967322,0.9073658932967319,3.3306690738754696e-16,1e-09,True,W_L36_RF15,31415
+10 seeds,reliability vectorised vs json,0.6369426751592356,0.6369426751592356,0.0,1e-09,True,W_L36_RF15,31415
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF30,0
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF30,0
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF30,0
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6137449023239351,0.6137449023239351,0.0,1e-09,True,W_L36_RF30,0
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.613744902323935,0.6137449023239351,1.1102230246251565e-16,1e-09,True,W_L36_RF30,0
+10 seeds,coverage vectorised vs json,0.3406978874792205,0.34069788747922053,5.551115123125783e-17,1e-09,True,W_L36_RF30,0
+10 seeds,earliness vectorised vs json,0.3686979470975783,0.3686979470975783,0.0,1e-09,True,W_L36_RF30,0
+10 seeds,accuracy vectorised vs json,0.8930401346997822,0.8930401346997825,3.3306690738754696e-16,1e-09,True,W_L36_RF30,0
+10 seeds,reliability vectorised vs json,0.5732484076433121,0.5732484076433121,0.0,1e-09,True,W_L36_RF30,0
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF30,1
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF30,1
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF30,1
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6118954030425736,0.6118954030425736,0.0,1e-09,True,W_L36_RF30,1
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6118954030425736,0.6118954030425736,0.0,1e-09,True,W_L36_RF30,1
+10 seeds,coverage vectorised vs json,0.3283135653424391,0.3283135653424392,1.1102230246251565e-16,1e-09,True,W_L36_RF30,1
+10 seeds,earliness vectorised vs json,0.34106097043227324,0.34106097043227324,0.0,1e-09,True,W_L36_RF30,1
+10 seeds,accuracy vectorised vs json,0.9009335926602542,0.9009335926602543,1.1102230246251565e-16,1e-09,True,W_L36_RF30,1
+10 seeds,reliability vectorised vs json,0.5882352941176471,0.5882352941176471,0.0,1e-09,True,W_L36_RF30,1
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF30,42
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF30,42
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF30,42
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6005179683912945,0.6005179683912945,0.0,1e-09,True,W_L36_RF30,42
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6005179683912945,0.6005179683912945,0.0,1e-09,True,W_L36_RF30,42
+10 seeds,coverage vectorised vs json,0.3143040291297552,0.31430402912975525,5.551115123125783e-17,1e-09,True,W_L36_RF30,42
+10 seeds,earliness vectorised vs json,0.31984539981258187,0.319845399812582,1.1102230246251565e-16,1e-09,True,W_L36_RF30,42
+10 seeds,accuracy vectorised vs json,0.9022653192890223,0.9022653192890222,1.1102230246251565e-16,1e-09,True,W_L36_RF30,42
+10 seeds,reliability vectorised vs json,0.5639097744360902,0.5639097744360902,0.0,1e-09,True,W_L36_RF30,42
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF30,123
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF30,123
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF30,123
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6159704144072627,0.6159704144072627,0.0,1e-09,True,W_L36_RF30,123
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6159704144072626,0.6159704144072627,1.1102230246251565e-16,1e-09,True,W_L36_RF30,123
+10 seeds,coverage vectorised vs json,0.33108641922654164,0.33108641922654175,1.1102230246251565e-16,1e-09,True,W_L36_RF30,123
+10 seeds,earliness vectorised vs json,0.35720593817835433,0.3572059381783544,5.551115123125783e-17,1e-09,True,W_L36_RF30,123
+10 seeds,accuracy vectorised vs json,0.9091556534940527,0.9091556534940526,1.1102230246251565e-16,1e-09,True,W_L36_RF30,123
+10 seeds,reliability vectorised vs json,0.5732484076433121,0.5732484076433121,0.0,1e-09,True,W_L36_RF30,123
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF30,2024
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF30,2024
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF30,2024
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6215949517026254,0.6215949517026254,0.0,1e-09,True,W_L36_RF30,2024
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6215949517026254,0.6215949517026254,0.0,1e-09,True,W_L36_RF30,2024
+10 seeds,coverage vectorised vs json,0.3297982802924971,0.3297982802924971,0.0,1e-09,True,W_L36_RF30,2024
+10 seeds,earliness vectorised vs json,0.35141702330023106,0.3514170233002311,5.551115123125783e-17,1e-09,True,W_L36_RF30,2024
+10 seeds,accuracy vectorised vs json,0.90292221112033,0.9029222111203302,2.220446049250313e-16,1e-09,True,W_L36_RF30,2024
+10 seeds,reliability vectorised vs json,0.6209150326797386,0.6209150326797386,0.0,1e-09,True,W_L36_RF30,2024
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF30,7
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF30,7
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF30,7
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6099568338890204,0.6099568338890204,0.0,1e-09,True,W_L36_RF30,7
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6099568338890204,0.6099568338890204,0.0,1e-09,True,W_L36_RF30,7
+10 seeds,coverage vectorised vs json,0.32855093915979083,0.3285509391597909,5.551115123125783e-17,1e-09,True,W_L36_RF30,7
+10 seeds,earliness vectorised vs json,0.3561404045814616,0.3561404045814616,0.0,1e-09,True,W_L36_RF30,7
+10 seeds,accuracy vectorised vs json,0.904768635074147,0.9047686350741471,1.1102230246251565e-16,1e-09,True,W_L36_RF30,7
+10 seeds,reliability vectorised vs json,0.5555555555555556,0.5555555555555556,0.0,1e-09,True,W_L36_RF30,7
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF30,13
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF30,13
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF30,13
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6025896655323197,0.6025896655323197,0.0,1e-09,True,W_L36_RF30,13
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6025896655323197,0.6025896655323197,0.0,1e-09,True,W_L36_RF30,13
+10 seeds,coverage vectorised vs json,0.3322970867537652,0.3322970867537652,0.0,1e-09,True,W_L36_RF30,13
+10 seeds,earliness vectorised vs json,0.3541731332382649,0.3541731332382649,0.0,1e-09,True,W_L36_RF30,13
+10 seeds,accuracy vectorised vs json,0.8947826779958583,0.8947826779958583,0.0,1e-09,True,W_L36_RF30,13
+10 seeds,reliability vectorised vs json,0.5369127516778524,0.5369127516778524,0.0,1e-09,True,W_L36_RF30,13
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF30,77
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF30,77
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF30,77
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6140260539749552,0.6140260539749551,1.1102230246251565e-16,1e-09,True,W_L36_RF30,77
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6140260539749554,0.6140260539749551,2.220446049250313e-16,1e-09,True,W_L36_RF30,77
+10 seeds,coverage vectorised vs json,0.32506892675410015,0.32506892675410015,0.0,1e-09,True,W_L36_RF30,77
+10 seeds,earliness vectorised vs json,0.3451380823449917,0.3451380823449917,0.0,1e-09,True,W_L36_RF30,77
+10 seeds,accuracy vectorised vs json,0.9058439833290187,0.9058439833290184,3.3306690738754696e-16,1e-09,True,W_L36_RF30,77
+10 seeds,reliability vectorised vs json,0.5882352941176471,0.5882352941176471,0.0,1e-09,True,W_L36_RF30,77
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF30,2718
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF30,2718
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF30,2718
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6097388909017178,0.6097388909017178,0.0,1e-09,True,W_L36_RF30,2718
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6097388909017178,0.6097388909017178,0.0,1e-09,True,W_L36_RF30,2718
+10 seeds,coverage vectorised vs json,0.3271058735547286,0.3271058735547286,0.0,1e-09,True,W_L36_RF30,2718
+10 seeds,earliness vectorised vs json,0.34412739750437565,0.34412739750437576,1.1102230246251565e-16,1e-09,True,W_L36_RF30,2718
+10 seeds,accuracy vectorised vs json,0.9128685227592251,0.9128685227592251,0.0,1e-09,True,W_L36_RF30,2718
+10 seeds,reliability vectorised vs json,0.5517241379310345,0.5517241379310345,0.0,1e-09,True,W_L36_RF30,2718
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF30,31415
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF30,31415
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF30,31415
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6247343069753846,0.6247343069753846,0.0,1e-09,True,W_L36_RF30,31415
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6247343069753846,0.6247343069753846,0.0,1e-09,True,W_L36_RF30,31415
+10 seeds,coverage vectorised vs json,0.3227481891458722,0.3227481891458722,0.0,1e-09,True,W_L36_RF30,31415
+10 seeds,earliness vectorised vs json,0.3711522129860322,0.3711522129860321,5.551115123125783e-17,1e-09,True,W_L36_RF30,31415
+10 seeds,accuracy vectorised vs json,0.9044280500326398,0.9044280500326398,0.0,1e-09,True,W_L36_RF30,31415
+10 seeds,reliability vectorised vs json,0.6209150326797386,0.6209150326797386,0.0,1e-09,True,W_L36_RF30,31415
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF60,0
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF60,0
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF60,0
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5961938176027464,0.5961938176027464,0.0,1e-09,True,W_L36_RF60,0
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5961938176027464,0.5961938176027464,0.0,1e-09,True,W_L36_RF60,0
+10 seeds,coverage vectorised vs json,0.2996351149025381,0.2996351149025381,0.0,1e-09,True,W_L36_RF60,0
+10 seeds,earliness vectorised vs json,0.31783186572358285,0.31783186572358285,0.0,1e-09,True,W_L36_RF60,0
+10 seeds,accuracy vectorised vs json,0.9104332242364411,0.910433224236441,1.1102230246251565e-16,1e-09,True,W_L36_RF60,0
+10 seeds,reliability vectorised vs json,0.5426356589147286,0.5426356589147286,0.0,1e-09,True,W_L36_RF60,0
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF60,1
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF60,1
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF60,1
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5981682254927361,0.5981682254927361,0.0,1e-09,True,W_L36_RF60,1
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.598168225492736,0.5981682254927361,1.1102230246251565e-16,1e-09,True,W_L36_RF60,1
+10 seeds,coverage vectorised vs json,0.32607150318462186,0.3260715031846218,5.551115123125783e-17,1e-09,True,W_L36_RF60,1
+10 seeds,earliness vectorised vs json,0.33312355035183894,0.33312355035183905,1.1102230246251565e-16,1e-09,True,W_L36_RF60,1
+10 seeds,accuracy vectorised vs json,0.9043851284668776,0.9043851284668777,1.1102230246251565e-16,1e-09,True,W_L36_RF60,1
+10 seeds,reliability vectorised vs json,0.5228758169934641,0.5228758169934641,0.0,1e-09,True,W_L36_RF60,1
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF60,42
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF60,42
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF60,42
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6121174678798418,0.6121174678798418,0.0,1e-09,True,W_L36_RF60,42
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6121174678798418,0.6121174678798418,0.0,1e-09,True,W_L36_RF60,42
+10 seeds,coverage vectorised vs json,0.3386984331395973,0.3386984331395974,1.1102230246251565e-16,1e-09,True,W_L36_RF60,42
+10 seeds,earliness vectorised vs json,0.3634410415629737,0.3634410415629737,0.0,1e-09,True,W_L36_RF60,42
+10 seeds,accuracy vectorised vs json,0.9033618633828019,0.9033618633828019,0.0,1e-09,True,W_L36_RF60,42
+10 seeds,reliability vectorised vs json,0.5517241379310345,0.5517241379310345,0.0,1e-09,True,W_L36_RF60,42
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF60,123
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF60,123
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF60,123
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5915052980858339,0.5915052980858339,0.0,1e-09,True,W_L36_RF60,123
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5915052980858337,0.5915052980858339,1.1102230246251565e-16,1e-09,True,W_L36_RF60,123
+10 seeds,coverage vectorised vs json,0.3107177868824071,0.31071778688240714,5.551115123125783e-17,1e-09,True,W_L36_RF60,123
+10 seeds,earliness vectorised vs json,0.3273891174333817,0.32738911743338167,5.551115123125783e-17,1e-09,True,W_L36_RF60,123
+10 seeds,accuracy vectorised vs json,0.8965518983198479,0.8965518983198482,2.220446049250313e-16,1e-09,True,W_L36_RF60,123
+10 seeds,reliability vectorised vs json,0.5263157894736842,0.5263157894736842,0.0,1e-09,True,W_L36_RF60,123
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF60,2024
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF60,2024
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF60,2024
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6006983515329942,0.6006983515329942,0.0,1e-09,True,W_L36_RF60,2024
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6006983515329942,0.6006983515329942,0.0,1e-09,True,W_L36_RF60,2024
+10 seeds,coverage vectorised vs json,0.3213597112524449,0.3213597112524449,0.0,1e-09,True,W_L36_RF60,2024
+10 seeds,earliness vectorised vs json,0.3433012564373951,0.3433012564373952,5.551115123125783e-17,1e-09,True,W_L36_RF60,2024
+10 seeds,accuracy vectorised vs json,0.9009590191486392,0.9009590191486394,2.220446049250313e-16,1e-09,True,W_L36_RF60,2024
+10 seeds,reliability vectorised vs json,0.5369127516778524,0.5369127516778524,0.0,1e-09,True,W_L36_RF60,2024
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF60,7
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF60,7
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF60,7
+10 seeds,CARE real(CAREScore on CSV) vs json,0.601150844775373,0.601150844775373,0.0,1e-09,True,W_L36_RF60,7
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.601150844775373,0.601150844775373,0.0,1e-09,True,W_L36_RF60,7
+10 seeds,coverage vectorised vs json,0.3256794341113436,0.32567943411134365,5.551115123125783e-17,1e-09,True,W_L36_RF60,7
+10 seeds,earliness vectorised vs json,0.34400287848171024,0.34400287848171035,1.1102230246251565e-16,1e-09,True,W_L36_RF60,7
+10 seeds,accuracy vectorised vs json,0.9020785088333946,0.9020785088333946,0.0,1e-09,True,W_L36_RF60,7
+10 seeds,reliability vectorised vs json,0.5319148936170213,0.5319148936170213,0.0,1e-09,True,W_L36_RF60,7
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF60,13
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF60,13
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF60,13
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5956216177206264,0.5956216177206264,0.0,1e-09,True,W_L36_RF60,13
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5956216177206264,0.5956216177206264,0.0,1e-09,True,W_L36_RF60,13
+10 seeds,coverage vectorised vs json,0.31860058598951846,0.31860058598951846,0.0,1e-09,True,W_L36_RF60,13
+10 seeds,earliness vectorised vs json,0.32796109271992285,0.32796109271992285,0.0,1e-09,True,W_L36_RF60,13
+10 seeds,accuracy vectorised vs json,0.8998157581383347,0.8998157581383347,0.0,1e-09,True,W_L36_RF60,13
+10 seeds,reliability vectorised vs json,0.5319148936170213,0.5319148936170213,0.0,1e-09,True,W_L36_RF60,13
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF60,77
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF60,77
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF60,77
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6068281368050099,0.6068281368050098,1.1102230246251565e-16,1e-09,True,W_L36_RF60,77
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6068281368050099,0.6068281368050098,1.1102230246251565e-16,1e-09,True,W_L36_RF60,77
+10 seeds,coverage vectorised vs json,0.3119823851340205,0.31198238513402055,5.551115123125783e-17,1e-09,True,W_L36_RF60,77
+10 seeds,earliness vectorised vs json,0.340460543039953,0.3404605430399531,1.1102230246251565e-16,1e-09,True,W_L36_RF60,77
+10 seeds,accuracy vectorised vs json,0.9056139785966789,0.9056139785966786,3.3306690738754696e-16,1e-09,True,W_L36_RF60,77
+10 seeds,reliability vectorised vs json,0.5704697986577181,0.5704697986577181,0.0,1e-09,True,W_L36_RF60,77
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF60,2718
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF60,2718
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF60,2718
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5906437571551721,0.5906437571551721,0.0,1e-09,True,W_L36_RF60,2718
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5906437571551721,0.5906437571551721,0.0,1e-09,True,W_L36_RF60,2718
+10 seeds,coverage vectorised vs json,0.32720643844945896,0.327206438449459,5.551115123125783e-17,1e-09,True,W_L36_RF60,2718
+10 seeds,earliness vectorised vs json,0.3343668888572491,0.3343668888572491,0.0,1e-09,True,W_L36_RF60,2718
+10 seeds,accuracy vectorised vs json,0.8941448768855832,0.8941448768855831,1.1102230246251565e-16,1e-09,True,W_L36_RF60,2718
+10 seeds,reliability vectorised vs json,0.5033557046979866,0.5033557046979866,0.0,1e-09,True,W_L36_RF60,2718
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L36_RF60,31415
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L36_RF60,31415
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L36_RF60,31415
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6147187560891301,0.6147187560891301,0.0,1e-09,True,W_L36_RF60,31415
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6147187560891301,0.6147187560891301,0.0,1e-09,True,W_L36_RF60,31415
+10 seeds,coverage vectorised vs json,0.3320681203008089,0.33206812030080896,5.551115123125783e-17,1e-09,True,W_L36_RF60,31415
+10 seeds,earliness vectorised vs json,0.3402370870048664,0.34023708700486643,5.551115123125783e-17,1e-09,True,W_L36_RF60,31415
+10 seeds,accuracy vectorised vs json,0.9075408382941255,0.9075408382941255,0.0,1e-09,True,W_L36_RF60,31415
+10 seeds,reliability vectorised vs json,0.5862068965517241,0.5862068965517241,0.0,1e-09,True,W_L36_RF60,31415
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF15,0
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF15,0
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF15,0
+10 seeds,CARE real(CAREScore on CSV) vs json,0.620561605211247,0.6205616052112471,1.1102230246251565e-16,1e-09,True,W_L72_RF15,0
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.620561605211247,0.6205616052112471,1.1102230246251565e-16,1e-09,True,W_L72_RF15,0
+10 seeds,coverage vectorised vs json,0.32310596916162526,0.32310596916162526,0.0,1e-09,True,W_L72_RF15,0
+10 seeds,earliness vectorised vs json,0.3497983942374031,0.34979839423740305,5.551115123125783e-17,1e-09,True,W_L72_RF15,0
+10 seeds,accuracy vectorised vs json,0.9141999516293555,0.9141999516293556,1.1102230246251565e-16,1e-09,True,W_L72_RF15,0
+10 seeds,reliability vectorised vs json,0.6015037593984962,0.6015037593984962,0.0,1e-09,True,W_L72_RF15,0
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF15,1
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF15,1
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF15,1
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6358821941435893,0.6358821941435893,0.0,1e-09,True,W_L72_RF15,1
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6358821941435892,0.6358821941435893,1.1102230246251565e-16,1e-09,True,W_L72_RF15,1
+10 seeds,coverage vectorised vs json,0.3414093847919451,0.3414093847919451,0.0,1e-09,True,W_L72_RF15,1
+10 seeds,earliness vectorised vs json,0.3808524680373781,0.38085246803737827,1.6653345369377348e-16,1e-09,True,W_L72_RF15,1
+10 seeds,accuracy vectorised vs json,0.9183555808421217,0.9183555808421217,0.0,1e-09,True,W_L72_RF15,1
+10 seeds,reliability vectorised vs json,0.6204379562043796,0.6204379562043796,0.0,1e-09,True,W_L72_RF15,1
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF15,42
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF15,42
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF15,42
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6131496065342247,0.6131496065342248,1.1102230246251565e-16,1e-09,True,W_L72_RF15,42
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6131496065342248,0.6131496065342248,0.0,1e-09,True,W_L72_RF15,42
+10 seeds,coverage vectorised vs json,0.3155852617058894,0.31558526170588946,5.551115123125783e-17,1e-09,True,W_L72_RF15,42
+10 seeds,earliness vectorised vs json,0.3417222441362223,0.3417222441362224,5.551115123125783e-17,1e-09,True,W_L72_RF15,42
+10 seeds,accuracy vectorised vs json,0.9111168151386438,0.9111168151386438,0.0,1e-09,True,W_L72_RF15,42
+10 seeds,reliability vectorised vs json,0.5862068965517241,0.5862068965517241,0.0,1e-09,True,W_L72_RF15,42
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF15,123
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF15,123
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF15,123
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6257949803692169,0.6257949803692169,0.0,1e-09,True,W_L72_RF15,123
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6257949803692169,0.6257949803692169,0.0,1e-09,True,W_L72_RF15,123
+10 seeds,coverage vectorised vs json,0.3363186053989075,0.33631860539890757,5.551115123125783e-17,1e-09,True,W_L72_RF15,123
+10 seeds,earliness vectorised vs json,0.34516320637037085,0.34516320637037085,0.0,1e-09,True,W_L72_RF15,123
+10 seeds,accuracy vectorised vs json,0.9045976088681905,0.9045976088681904,1.1102230246251565e-16,1e-09,True,W_L72_RF15,123
+10 seeds,reliability vectorised vs json,0.6382978723404256,0.6382978723404256,0.0,1e-09,True,W_L72_RF15,123
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF15,2024
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF15,2024
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF15,2024
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6171421690574531,0.6171421690574531,0.0,1e-09,True,W_L72_RF15,2024
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6171421690574531,0.6171421690574531,0.0,1e-09,True,W_L72_RF15,2024
+10 seeds,coverage vectorised vs json,0.3196426538149913,0.3196426538149914,1.1102230246251565e-16,1e-09,True,W_L72_RF15,2024
+10 seeds,earliness vectorised vs json,0.36312903708402916,0.36312903708402916,0.0,1e-09,True,W_L72_RF15,2024
+10 seeds,accuracy vectorised vs json,0.9177816339317113,0.9177816339317113,0.0,1e-09,True,W_L72_RF15,2024
+10 seeds,reliability vectorised vs json,0.5673758865248227,0.5673758865248227,0.0,1e-09,True,W_L72_RF15,2024
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF15,7
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF15,7
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF15,7
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6323717765000325,0.6323717765000325,0.0,1e-09,True,W_L72_RF15,7
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6323717765000325,0.6323717765000325,0.0,1e-09,True,W_L72_RF15,7
+10 seeds,coverage vectorised vs json,0.33313474788492425,0.33313474788492425,0.0,1e-09,True,W_L72_RF15,7
+10 seeds,earliness vectorised vs json,0.36830976121707615,0.36830976121707615,0.0,1e-09,True,W_L72_RF15,7
+10 seeds,accuracy vectorised vs json,0.9110582505288682,0.9110582505288685,2.220446049250313e-16,1e-09,True,W_L72_RF15,7
+10 seeds,reliability vectorised vs json,0.6382978723404256,0.6382978723404256,0.0,1e-09,True,W_L72_RF15,7
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF15,13
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF15,13
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF15,13
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6322091626532431,0.6322091626532431,0.0,1e-09,True,W_L72_RF15,13
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.632209162653243,0.6322091626532431,1.1102230246251565e-16,1e-09,True,W_L72_RF15,13
+10 seeds,coverage vectorised vs json,0.3444458374089576,0.34444583740895773,1.1102230246251565e-16,1e-09,True,W_L72_RF15,13
+10 seeds,earliness vectorised vs json,0.3982132879336981,0.39821328793369803,5.551115123125783e-17,1e-09,True,W_L72_RF15,13
+10 seeds,accuracy vectorised vs json,0.9066455732611426,0.9066455732611428,2.220446049250313e-16,1e-09,True,W_L72_RF15,13
+10 seeds,reliability vectorised vs json,0.6050955414012739,0.6050955414012739,0.0,1e-09,True,W_L72_RF15,13
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF15,77
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF15,77
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF15,77
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6216334380002957,0.6216334380002959,2.220446049250313e-16,1e-09,True,W_L72_RF15,77
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6216334380002957,0.6216334380002959,2.220446049250313e-16,1e-09,True,W_L72_RF15,77
+10 seeds,coverage vectorised vs json,0.32749429029213695,0.32749429029213695,0.0,1e-09,True,W_L72_RF15,77
+10 seeds,earliness vectorised vs json,0.3796319105922869,0.37963191059228685,5.551115123125783e-17,1e-09,True,W_L72_RF15,77
+10 seeds,accuracy vectorised vs json,0.9074170462826653,0.9074170462826655,2.220446049250313e-16,1e-09,True,W_L72_RF15,77
+10 seeds,reliability vectorised vs json,0.5862068965517241,0.5862068965517241,0.0,1e-09,True,W_L72_RF15,77
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF15,2718
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF15,2718
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF15,2718
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6239499164037434,0.6239499164037434,0.0,1e-09,True,W_L72_RF15,2718
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6239499164037434,0.6239499164037434,0.0,1e-09,True,W_L72_RF15,2718
+10 seeds,coverage vectorised vs json,0.33517260502955454,0.3351726050295546,5.551115123125783e-17,1e-09,True,W_L72_RF15,2718
+10 seeds,earliness vectorised vs json,0.3786476000191893,0.37864760001918935,5.551115123125783e-17,1e-09,True,W_L72_RF15,2718
+10 seeds,accuracy vectorised vs json,0.9098612402091245,0.9098612402091245,0.0,1e-09,True,W_L72_RF15,2718
+10 seeds,reliability vectorised vs json,0.5862068965517241,0.5862068965517241,0.0,1e-09,True,W_L72_RF15,2718
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF15,31415
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF15,31415
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF15,31415
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6302499245562367,0.6302499245562367,0.0,1e-09,True,W_L72_RF15,31415
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6302499245562367,0.6302499245562367,0.0,1e-09,True,W_L72_RF15,31415
+10 seeds,coverage vectorised vs json,0.34745214859316315,0.3474521485931631,5.551115123125783e-17,1e-09,True,W_L72_RF15,31415
+10 seeds,earliness vectorised vs json,0.38777672375920674,0.3877767237592068,5.551115123125783e-17,1e-09,True,W_L72_RF15,31415
+10 seeds,accuracy vectorised vs json,0.8975528588745376,0.8975528588745376,0.0,1e-09,True,W_L72_RF15,31415
+10 seeds,reliability vectorised vs json,0.6209150326797386,0.6209150326797386,0.0,1e-09,True,W_L72_RF15,31415
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF30,0
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF30,0
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF30,0
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6141011567768573,0.6141011567768573,0.0,1e-09,True,W_L72_RF30,0
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6141011567768572,0.6141011567768573,1.1102230246251565e-16,1e-09,True,W_L72_RF30,0
+10 seeds,coverage vectorised vs json,0.353769318591192,0.35376931859119193,5.551115123125783e-17,1e-09,True,W_L72_RF30,0
+10 seeds,earliness vectorised vs json,0.3864938078349516,0.3864938078349517,1.1102230246251565e-16,1e-09,True,W_L72_RF30,0
+10 seeds,accuracy vectorised vs json,0.8856182231390091,0.8856182231390092,1.1102230246251565e-16,1e-09,True,W_L72_RF30,0
+10 seeds,reliability vectorised vs json,0.5590062111801242,0.5590062111801242,0.0,1e-09,True,W_L72_RF30,0
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF30,1
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF30,1
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF30,1
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6268912149554537,0.6268912149554537,0.0,1e-09,True,W_L72_RF30,1
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6268912149554537,0.6268912149554537,0.0,1e-09,True,W_L72_RF30,1
+10 seeds,coverage vectorised vs json,0.3266441610703859,0.32664416107038596,5.551115123125783e-17,1e-09,True,W_L72_RF30,1
+10 seeds,earliness vectorised vs json,0.3560069059306952,0.3560069059306953,5.551115123125783e-17,1e-09,True,W_L72_RF30,1
+10 seeds,accuracy vectorised vs json,0.9067535677178812,0.9067535677178811,1.1102230246251565e-16,1e-09,True,W_L72_RF30,1
+10 seeds,reliability vectorised vs json,0.6382978723404256,0.6382978723404256,0.0,1e-09,True,W_L72_RF30,1
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF30,42
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF30,42
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF30,42
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6149742593626017,0.6149742593626017,0.0,1e-09,True,W_L72_RF30,42
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6149742593626017,0.6149742593626017,0.0,1e-09,True,W_L72_RF30,42
+10 seeds,coverage vectorised vs json,0.3366825544448204,0.3366825544448204,0.0,1e-09,True,W_L72_RF30,42
+10 seeds,earliness vectorised vs json,0.36201484449536575,0.3620148444953658,5.551115123125783e-17,1e-09,True,W_L72_RF30,42
+10 seeds,accuracy vectorised vs json,0.8939693018775877,0.8939693018775876,1.1102230246251565e-16,1e-09,True,W_L72_RF30,42
+10 seeds,reliability vectorised vs json,0.5882352941176471,0.5882352941176471,0.0,1e-09,True,W_L72_RF30,42
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF30,123
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF30,123
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF30,123
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5981675443792487,0.5981675443792487,0.0,1e-09,True,W_L72_RF30,123
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5981675443792487,0.5981675443792487,0.0,1e-09,True,W_L72_RF30,123
+10 seeds,coverage vectorised vs json,0.3243181802066095,0.3243181802066095,0.0,1e-09,True,W_L72_RF30,123
+10 seeds,earliness vectorised vs json,0.3436383958332218,0.3436383958332218,0.0,1e-09,True,W_L72_RF30,123
+10 seeds,accuracy vectorised vs json,0.8929841970892799,0.8929841970892799,0.0,1e-09,True,W_L72_RF30,123
+10 seeds,reliability vectorised vs json,0.5369127516778524,0.5369127516778524,0.0,1e-09,True,W_L72_RF30,123
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF30,2024
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF30,2024
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF30,2024
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6310016614762846,0.6310016614762847,1.1102230246251565e-16,1e-09,True,W_L72_RF30,2024
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6310016614762846,0.6310016614762847,1.1102230246251565e-16,1e-09,True,W_L72_RF30,2024
+10 seeds,coverage vectorised vs json,0.3439690745166185,0.3439690745166185,0.0,1e-09,True,W_L72_RF30,2024
+10 seeds,earliness vectorised vs json,0.373263194001715,0.3732631940017151,1.1102230246251565e-16,1e-09,True,W_L72_RF30,2024
+10 seeds,accuracy vectorised vs json,0.9084305030916754,0.9084305030916755,1.1102230246251565e-16,1e-09,True,W_L72_RF30,2024
+10 seeds,reliability vectorised vs json,0.6209150326797386,0.6209150326797386,0.0,1e-09,True,W_L72_RF30,2024
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF30,7
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF30,7
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF30,7
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6227465311191214,0.6227465311191214,0.0,1e-09,True,W_L72_RF30,7
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6227465311191213,0.6227465311191214,1.1102230246251565e-16,1e-09,True,W_L72_RF30,7
+10 seeds,coverage vectorised vs json,0.335902783983896,0.33590278398389606,5.551115123125783e-17,1e-09,True,W_L72_RF30,7
+10 seeds,earliness vectorised vs json,0.3493570787894891,0.34935707878948913,5.551115123125783e-17,1e-09,True,W_L72_RF30,7
+10 seeds,accuracy vectorised vs json,0.903891568824904,0.903891568824904,0.0,1e-09,True,W_L72_RF30,7
+10 seeds,reliability vectorised vs json,0.6206896551724138,0.6206896551724138,0.0,1e-09,True,W_L72_RF30,7
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF30,13
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF30,13
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF30,13
+10 seeds,CARE real(CAREScore on CSV) vs json,0.590655437156036,0.590655437156036,0.0,1e-09,True,W_L72_RF30,13
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.590655437156036,0.590655437156036,0.0,1e-09,True,W_L72_RF30,13
+10 seeds,coverage vectorised vs json,0.3151526375198348,0.31515263751983474,5.551115123125783e-17,1e-09,True,W_L72_RF30,13
+10 seeds,earliness vectorised vs json,0.3247275352626365,0.3247275352626365,0.0,1e-09,True,W_L72_RF30,13
+10 seeds,accuracy vectorised vs json,0.8980778168436819,0.8980778168436819,0.0,1e-09,True,W_L72_RF30,13
+10 seeds,reliability vectorised vs json,0.5172413793103449,0.5172413793103449,0.0,1e-09,True,W_L72_RF30,13
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF30,77
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF30,77
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF30,77
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5944249592989561,0.5944249592989561,0.0,1e-09,True,W_L72_RF30,77
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5944249592989561,0.5944249592989561,0.0,1e-09,True,W_L72_RF30,77
+10 seeds,coverage vectorised vs json,0.31241609440828433,0.31241609440828433,0.0,1e-09,True,W_L72_RF30,77
+10 seeds,earliness vectorised vs json,0.33184368692486577,0.3318436869248658,5.551115123125783e-17,1e-09,True,W_L72_RF30,77
+10 seeds,accuracy vectorised vs json,0.8954761317418888,0.8954761317418888,0.0,1e-09,True,W_L72_RF30,77
+10 seeds,reliability vectorised vs json,0.5369127516778524,0.5369127516778524,0.0,1e-09,True,W_L72_RF30,77
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF30,2718
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF30,2718
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF30,2718
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5988971846260556,0.5988971846260556,0.0,1e-09,True,W_L72_RF30,2718
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5988971846260556,0.5988971846260556,0.0,1e-09,True,W_L72_RF30,2718
+10 seeds,coverage vectorised vs json,0.33287924172236727,0.3328792417223672,5.551115123125783e-17,1e-09,True,W_L72_RF30,2718
+10 seeds,earliness vectorised vs json,0.3501755991177823,0.3501755991177823,0.0,1e-09,True,W_L72_RF30,2718
+10 seeds,accuracy vectorised vs json,0.8897580943365536,0.8897580943365536,0.0,1e-09,True,W_L72_RF30,2718
+10 seeds,reliability vectorised vs json,0.5319148936170213,0.5319148936170213,0.0,1e-09,True,W_L72_RF30,2718
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF30,31415
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF30,31415
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF30,31415
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6256328648771651,0.6256328648771651,0.0,1e-09,True,W_L72_RF30,31415
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6256328648771651,0.6256328648771651,0.0,1e-09,True,W_L72_RF30,31415
+10 seeds,coverage vectorised vs json,0.349086592784089,0.34908659278408904,5.551115123125783e-17,1e-09,True,W_L72_RF30,31415
+10 seeds,earliness vectorised vs json,0.3843000091699231,0.38430000916992296,1.1102230246251565e-16,1e-09,True,W_L72_RF30,31415
+10 seeds,accuracy vectorised vs json,0.8948410905152696,0.8948410905152696,0.0,1e-09,True,W_L72_RF30,31415
+10 seeds,reliability vectorised vs json,0.6050955414012739,0.6050955414012739,0.0,1e-09,True,W_L72_RF30,31415
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF60,0
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF60,0
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF60,0
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6058811971295546,0.6058811971295546,0.0,1e-09,True,W_L72_RF60,0
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6058811971295546,0.6058811971295546,0.0,1e-09,True,W_L72_RF60,0
+10 seeds,coverage vectorised vs json,0.32005648382518403,0.3200564838251841,5.551115123125783e-17,1e-09,True,W_L72_RF60,0
+10 seeds,earliness vectorised vs json,0.33390794517599154,0.33390794517599154,0.0,1e-09,True,W_L72_RF60,0
+10 seeds,accuracy vectorised vs json,0.9118587093577816,0.9118587093577816,0.0,1e-09,True,W_L72_RF60,0
+10 seeds,reliability vectorised vs json,0.5517241379310345,0.5517241379310345,0.0,1e-09,True,W_L72_RF60,0
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF60,1
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF60,1
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF60,1
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6056574317530348,0.6056574317530348,0.0,1e-09,True,W_L72_RF60,1
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6056574317530348,0.6056574317530348,0.0,1e-09,True,W_L72_RF60,1
+10 seeds,coverage vectorised vs json,0.3243298223355813,0.3243298223355813,0.0,1e-09,True,W_L72_RF60,1
+10 seeds,earliness vectorised vs json,0.3408462421192589,0.34084624211925896,5.551115123125783e-17,1e-09,True,W_L72_RF60,1
+10 seeds,accuracy vectorised vs json,0.9130991713162407,0.9130991713162406,1.1102230246251565e-16,1e-09,True,W_L72_RF60,1
+10 seeds,reliability vectorised vs json,0.5369127516778524,0.5369127516778524,0.0,1e-09,True,W_L72_RF60,1
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF60,42
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF60,42
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF60,42
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6138648441884318,0.6138648441884318,0.0,1e-09,True,W_L72_RF60,42
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6138648441884318,0.6138648441884318,0.0,1e-09,True,W_L72_RF60,42
+10 seeds,coverage vectorised vs json,0.31617326294063225,0.31617326294063225,0.0,1e-09,True,W_L72_RF60,42
+10 seeds,earliness vectorised vs json,0.33153368824928375,0.33153368824928386,1.1102230246251565e-16,1e-09,True,W_L72_RF60,42
+10 seeds,accuracy vectorised vs json,0.9087952120573292,0.9087952120573292,0.0,1e-09,True,W_L72_RF60,42
+10 seeds,reliability vectorised vs json,0.6040268456375839,0.6040268456375839,0.0,1e-09,True,W_L72_RF60,42
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF60,123
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF60,123
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF60,123
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6031884276037852,0.6031884276037853,1.1102230246251565e-16,1e-09,True,W_L72_RF60,123
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6031884276037853,0.6031884276037853,0.0,1e-09,True,W_L72_RF60,123
+10 seeds,coverage vectorised vs json,0.32965480461493907,0.32965480461493907,0.0,1e-09,True,W_L72_RF60,123
+10 seeds,earliness vectorised vs json,0.34547941131922916,0.34547941131922916,0.0,1e-09,True,W_L72_RF60,123
+10 seeds,accuracy vectorised vs json,0.9019475852034529,0.9019475852034529,0.0,1e-09,True,W_L72_RF60,123
+10 seeds,reliability vectorised vs json,0.5369127516778524,0.5369127516778524,0.0,1e-09,True,W_L72_RF60,123
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF60,2024
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF60,2024
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF60,2024
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6125112008290694,0.6125112008290694,0.0,1e-09,True,W_L72_RF60,2024
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6125112008290692,0.6125112008290694,2.220446049250313e-16,1e-09,True,W_L72_RF60,2024
+10 seeds,coverage vectorised vs json,0.3362404573433696,0.33624045734336966,5.551115123125783e-17,1e-09,True,W_L72_RF60,2024
+10 seeds,earliness vectorised vs json,0.3469999604988523,0.3469999604988523,0.0,1e-09,True,W_L72_RF60,2024
+10 seeds,accuracy vectorised vs json,0.9044228938227034,0.9044228938227035,1.1102230246251565e-16,1e-09,True,W_L72_RF60,2024
+10 seeds,reliability vectorised vs json,0.5704697986577181,0.5704697986577181,0.0,1e-09,True,W_L72_RF60,2024
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF60,7
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF60,7
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF60,7
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5949353353613203,0.5949353353613203,0.0,1e-09,True,W_L72_RF60,7
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5949353353613202,0.5949353353613203,1.1102230246251565e-16,1e-09,True,W_L72_RF60,7
+10 seeds,coverage vectorised vs json,0.31113766261313075,0.3111376626131308,5.551115123125783e-17,1e-09,True,W_L72_RF60,7
+10 seeds,earliness vectorised vs json,0.32968673408466326,0.32968673408466326,0.0,1e-09,True,W_L72_RF60,7
+10 seeds,accuracy vectorised vs json,0.9009686932458927,0.9009686932458928,1.1102230246251565e-16,1e-09,True,W_L72_RF60,7
+10 seeds,reliability vectorised vs json,0.5319148936170213,0.5319148936170213,0.0,1e-09,True,W_L72_RF60,7
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF60,13
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF60,13
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF60,13
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6042821058352036,0.6042821058352036,0.0,1e-09,True,W_L72_RF60,13
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6042821058352036,0.6042821058352036,0.0,1e-09,True,W_L72_RF60,13
+10 seeds,coverage vectorised vs json,0.33177782666208505,0.33177782666208505,0.0,1e-09,True,W_L72_RF60,13
+10 seeds,earliness vectorised vs json,0.3492947817459612,0.3492947817459612,0.0,1e-09,True,W_L72_RF60,13
+10 seeds,accuracy vectorised vs json,0.8994683234413107,0.8994683234413107,0.0,1e-09,True,W_L72_RF60,13
+10 seeds,reliability vectorised vs json,0.5414012738853503,0.5414012738853503,0.0,1e-09,True,W_L72_RF60,13
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF60,77
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF60,77
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF60,77
+10 seeds,CARE real(CAREScore on CSV) vs json,0.601196453809832,0.601196453809832,0.0,1e-09,True,W_L72_RF60,77
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.601196453809832,0.601196453809832,0.0,1e-09,True,W_L72_RF60,77
+10 seeds,coverage vectorised vs json,0.319642654128213,0.3196426541282131,5.551115123125783e-17,1e-09,True,W_L72_RF60,77
+10 seeds,earliness vectorised vs json,0.33098290144100756,0.33098290144100767,1.1102230246251565e-16,1e-09,True,W_L72_RF60,77
+10 seeds,accuracy vectorised vs json,0.9018162877744526,0.9018162877744527,1.1102230246251565e-16,1e-09,True,W_L72_RF60,77
+10 seeds,reliability vectorised vs json,0.5517241379310345,0.5517241379310345,0.0,1e-09,True,W_L72_RF60,77
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF60,2718
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF60,2718
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF60,2718
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6154716527138786,0.6154716527138786,0.0,1e-09,True,W_L72_RF60,2718
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6154716527138786,0.6154716527138786,0.0,1e-09,True,W_L72_RF60,2718
+10 seeds,coverage vectorised vs json,0.34370352084682076,0.34370352084682076,0.0,1e-09,True,W_L72_RF60,2718
+10 seeds,earliness vectorised vs json,0.357833740861764,0.357833740861764,0.0,1e-09,True,W_L72_RF60,2718
+10 seeds,accuracy vectorised vs json,0.9012862971087482,0.9012862971087481,1.1102230246251565e-16,1e-09,True,W_L72_RF60,2718
+10 seeds,reliability vectorised vs json,0.5732484076433121,0.5732484076433121,0.0,1e-09,True,W_L72_RF60,2718
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF60,31415
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF60,31415
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF60,31415
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6038447457567054,0.6038447457567054,0.0,1e-09,True,W_L72_RF60,31415
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6038447457567054,0.6038447457567054,0.0,1e-09,True,W_L72_RF60,31415
+10 seeds,coverage vectorised vs json,0.3290898957994265,0.32908989579942655,5.551115123125783e-17,1e-09,True,W_L72_RF60,31415
+10 seeds,earliness vectorised vs json,0.3532027328966449,0.353202732896645,1.1102230246251565e-16,1e-09,True,W_L72_RF60,31415
+10 seeds,accuracy vectorised vs json,0.8957382773164553,0.8957382773164551,2.220446049250313e-16,1e-09,True,W_L72_RF60,31415
+10 seeds,reliability vectorised vs json,0.5454545454545454,0.5454545454545454,0.0,1e-09,True,W_L72_RF60,31415
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF213,0
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF213,0
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF213,0
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6000604696928866,0.6000604696928866,0.0,1e-09,True,W_L72_RF213,0
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6000604696928866,0.6000604696928866,0.0,1e-09,True,W_L72_RF213,0
+10 seeds,coverage vectorised vs json,0.35347497418853013,0.35347497418853013,0.0,1e-09,True,W_L72_RF213,0
+10 seeds,earliness vectorised vs json,0.36822410794017163,0.3682241079401717,5.551115123125783e-17,1e-09,True,W_L72_RF213,0
+10 seeds,accuracy vectorised vs json,0.8908544281989217,0.8908544281989215,2.220446049250313e-16,1e-09,True,W_L72_RF213,0
+10 seeds,reliability vectorised vs json,0.4968944099378882,0.4968944099378882,0.0,1e-09,True,W_L72_RF213,0
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF213,1
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF213,1
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF213,1
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5875251223734761,0.5875251223734761,0.0,1e-09,True,W_L72_RF213,1
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5875251223734759,0.5875251223734761,2.220446049250313e-16,1e-09,True,W_L72_RF213,1
+10 seeds,coverage vectorised vs json,0.33912953184085537,0.33912953184085537,0.0,1e-09,True,W_L72_RF213,1
+10 seeds,earliness vectorised vs json,0.3046748871695952,0.30467488716959523,5.551115123125783e-17,1e-09,True,W_L72_RF213,1
+10 seeds,accuracy vectorised vs json,0.8986836460738548,0.8986836460738549,1.1102230246251565e-16,1e-09,True,W_L72_RF213,1
+10 seeds,reliability vectorised vs json,0.49645390070921985,0.49645390070921985,0.0,1e-09,True,W_L72_RF213,1
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF213,42
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF213,42
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF213,42
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6096037205421501,0.6096037205421501,0.0,1e-09,True,W_L72_RF213,42
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6096037205421501,0.6096037205421501,0.0,1e-09,True,W_L72_RF213,42
+10 seeds,coverage vectorised vs json,0.33936866800402776,0.33936866800402776,0.0,1e-09,True,W_L72_RF213,42
+10 seeds,earliness vectorised vs json,0.3509152261685091,0.35091522616850923,1.1102230246251565e-16,1e-09,True,W_L72_RF213,42
+10 seeds,accuracy vectorised vs json,0.8847497072102829,0.8847497072102829,0.0,1e-09,True,W_L72_RF213,42
+10 seeds,reliability vectorised vs json,0.5882352941176471,0.5882352941176471,0.0,1e-09,True,W_L72_RF213,42
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF213,123
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF213,123
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF213,123
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5936109830181635,0.5936109830181635,0.0,1e-09,True,W_L72_RF213,123
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5936109830181635,0.5936109830181635,0.0,1e-09,True,W_L72_RF213,123
+10 seeds,coverage vectorised vs json,0.32147410787240077,0.3214741078724008,5.551115123125783e-17,1e-09,True,W_L72_RF213,123
+10 seeds,earliness vectorised vs json,0.3297165370272469,0.32971653702724696,5.551115123125783e-17,1e-09,True,W_L72_RF213,123
+10 seeds,accuracy vectorised vs json,0.8969942265988532,0.8969942265988532,0.0,1e-09,True,W_L72_RF213,123
+10 seeds,reliability vectorised vs json,0.5228758169934641,0.5228758169934641,0.0,1e-09,True,W_L72_RF213,123
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF213,2024
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF213,2024
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF213,2024
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5923420149145378,0.5923420149145378,0.0,1e-09,True,W_L72_RF213,2024
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5923420149145378,0.5923420149145378,0.0,1e-09,True,W_L72_RF213,2024
+10 seeds,coverage vectorised vs json,0.31918771029865034,0.31918771029865045,1.1102230246251565e-16,1e-09,True,W_L72_RF213,2024
+10 seeds,earliness vectorised vs json,0.34436122957641696,0.344361229576417,5.551115123125783e-17,1e-09,True,W_L72_RF213,2024
+10 seeds,accuracy vectorised vs json,0.8876426588520785,0.8876426588520785,0.0,1e-09,True,W_L72_RF213,2024
+10 seeds,reliability vectorised vs json,0.5228758169934641,0.5228758169934641,0.0,1e-09,True,W_L72_RF213,2024
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF213,7
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF213,7
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF213,7
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5710081983431838,0.5710081983431838,0.0,1e-09,True,W_L72_RF213,7
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5710081983431838,0.5710081983431838,0.0,1e-09,True,W_L72_RF213,7
+10 seeds,coverage vectorised vs json,0.32662214196840217,0.32662214196840217,0.0,1e-09,True,W_L72_RF213,7
+10 seeds,earliness vectorised vs json,0.3223422055310422,0.3223422055310422,0.0,1e-09,True,W_L72_RF213,7
+10 seeds,accuracy vectorised vs json,0.8579402828925511,0.857940282892551,1.1102230246251565e-16,1e-09,True,W_L72_RF213,7
+10 seeds,reliability vectorised vs json,0.49019607843137253,0.49019607843137253,0.0,1e-09,True,W_L72_RF213,7
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF213,13
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF213,13
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF213,13
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5888722078407995,0.5888722078407995,0.0,1e-09,True,W_L72_RF213,13
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5888722078407994,0.5888722078407995,1.1102230246251565e-16,1e-09,True,W_L72_RF213,13
+10 seeds,coverage vectorised vs json,0.32860866658343946,0.32860866658343946,0.0,1e-09,True,W_L72_RF213,13
+10 seeds,earliness vectorised vs json,0.31973087540704365,0.3197308754070437,5.551115123125783e-17,1e-09,True,W_L72_RF213,13
+10 seeds,accuracy vectorised vs json,0.8893900589515846,0.8893900589515847,1.1102230246251565e-16,1e-09,True,W_L72_RF213,13
+10 seeds,reliability vectorised vs json,0.5172413793103449,0.5172413793103449,0.0,1e-09,True,W_L72_RF213,13
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF213,77
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF213,77
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF213,77
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6006589656862797,0.6006589656862797,0.0,1e-09,True,W_L72_RF213,77
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6006589656862797,0.6006589656862797,0.0,1e-09,True,W_L72_RF213,77
+10 seeds,coverage vectorised vs json,0.3583078971227308,0.35830789712273087,5.551115123125783e-17,1e-09,True,W_L72_RF213,77
+10 seeds,earliness vectorised vs json,0.3440463517433203,0.3440463517433203,0.0,1e-09,True,W_L72_RF213,77
+10 seeds,accuracy vectorised vs json,0.8797696528399988,0.8797696528399988,0.0,1e-09,True,W_L72_RF213,77
+10 seeds,reliability vectorised vs json,0.5414012738853503,0.5414012738853503,0.0,1e-09,True,W_L72_RF213,77
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF213,2718
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF213,2718
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF213,2718
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5944546601841532,0.5944546601841532,0.0,1e-09,True,W_L72_RF213,2718
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5944546601841532,0.5944546601841532,0.0,1e-09,True,W_L72_RF213,2718
+10 seeds,coverage vectorised vs json,0.33309915900160975,0.3330991590016098,5.551115123125783e-17,1e-09,True,W_L72_RF213,2718
+10 seeds,earliness vectorised vs json,0.3294681122180724,0.3294681122180724,0.0,1e-09,True,W_L72_RF213,2718
+10 seeds,accuracy vectorised vs json,0.8682288110288856,0.8682288110288857,1.1102230246251565e-16,1e-09,True,W_L72_RF213,2718
+10 seeds,reliability vectorised vs json,0.5732484076433121,0.5732484076433121,0.0,1e-09,True,W_L72_RF213,2718
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L72_RF213,31415
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L72_RF213,31415
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L72_RF213,31415
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5912084505700136,0.5912084505700135,1.1102230246251565e-16,1e-09,True,W_L72_RF213,31415
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5912084505700136,0.5912084505700135,1.1102230246251565e-16,1e-09,True,W_L72_RF213,31415
+10 seeds,coverage vectorised vs json,0.3369332981649903,0.3369332981649903,0.0,1e-09,True,W_L72_RF213,31415
+10 seeds,earliness vectorised vs json,0.31677123940777674,0.31677123940777674,0.0,1e-09,True,W_L72_RF213,31415
+10 seeds,accuracy vectorised vs json,0.8871937023591474,0.8871937023591472,2.220446049250313e-16,1e-09,True,W_L72_RF213,31415
+10 seeds,reliability vectorised vs json,0.5279503105590062,0.5279503105590062,0.0,1e-09,True,W_L72_RF213,31415
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF15,0
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF15,0
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF15,0
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6066966880641609,0.6066966880641609,0.0,1e-09,True,W_L144_RF15,0
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6066966880641609,0.6066966880641609,0.0,1e-09,True,W_L144_RF15,0
+10 seeds,coverage vectorised vs json,0.313237988000529,0.313237988000529,0.0,1e-09,True,W_L144_RF15,0
+10 seeds,earliness vectorised vs json,0.33007560332357727,0.3300756033235772,5.551115123125783e-17,1e-09,True,W_L144_RF15,0
+10 seeds,accuracy vectorised vs json,0.913130037280304,0.913130037280304,0.0,1e-09,True,W_L144_RF15,0
+10 seeds,reliability vectorised vs json,0.5639097744360902,0.5639097744360902,0.0,1e-09,True,W_L144_RF15,0
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF15,1
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF15,1
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF15,1
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6309441454726282,0.6309441454726282,0.0,1e-09,True,W_L144_RF15,1
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6309441454726282,0.6309441454726282,0.0,1e-09,True,W_L144_RF15,1
+10 seeds,coverage vectorised vs json,0.3365954723991376,0.3365954723991376,0.0,1e-09,True,W_L144_RF15,1
+10 seeds,earliness vectorised vs json,0.3824956596227738,0.3824956596227739,5.551115123125783e-17,1e-09,True,W_L144_RF15,1
+10 seeds,accuracy vectorised vs json,0.9074699700844079,0.9074699700844079,0.0,1e-09,True,W_L144_RF15,1
+10 seeds,reliability vectorised vs json,0.6206896551724138,0.6206896551724138,0.0,1e-09,True,W_L144_RF15,1
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF15,42
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF15,42
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF15,42
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6356168636634175,0.6356168636634175,0.0,1e-09,True,W_L144_RF15,42
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6356168636634175,0.6356168636634175,0.0,1e-09,True,W_L144_RF15,42
+10 seeds,coverage vectorised vs json,0.33512003359741205,0.3351200335974121,5.551115123125783e-17,1e-09,True,W_L144_RF15,42
+10 seeds,earliness vectorised vs json,0.37774936008958077,0.37774936008958077,0.0,1e-09,True,W_L144_RF15,42
+10 seeds,accuracy vectorised vs json,0.9134585261448345,0.9134585261448345,0.0,1e-09,True,W_L144_RF15,42
+10 seeds,reliability vectorised vs json,0.6382978723404256,0.6382978723404256,0.0,1e-09,True,W_L144_RF15,42
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF15,123
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF15,123
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF15,123
+10 seeds,CARE real(CAREScore on CSV) vs json,0.620865086056938,0.620865086056938,0.0,1e-09,True,W_L144_RF15,123
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.620865086056938,0.620865086056938,0.0,1e-09,True,W_L144_RF15,123
+10 seeds,coverage vectorised vs json,0.3298729503755285,0.3298729503755285,0.0,1e-09,True,W_L144_RF15,123
+10 seeds,earliness vectorised vs json,0.3603919557489208,0.3603919557489208,0.0,1e-09,True,W_L144_RF15,123
+10 seeds,accuracy vectorised vs json,0.9056118223638083,0.9056118223638084,1.1102230246251565e-16,1e-09,True,W_L144_RF15,123
+10 seeds,reliability vectorised vs json,0.6028368794326241,0.6028368794326241,0.0,1e-09,True,W_L144_RF15,123
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF15,2024
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF15,2024
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF15,2024
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6149100094144504,0.6149100094144504,0.0,1e-09,True,W_L144_RF15,2024
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6149100094144504,0.6149100094144504,0.0,1e-09,True,W_L144_RF15,2024
+10 seeds,coverage vectorised vs json,0.3307480898233828,0.3307480898233828,0.0,1e-09,True,W_L144_RF15,2024
+10 seeds,earliness vectorised vs json,0.3472865632406673,0.34728656324066726,5.551115123125783e-17,1e-09,True,W_L144_RF15,2024
+10 seeds,accuracy vectorised vs json,0.906286894084393,0.906286894084393,0.0,1e-09,True,W_L144_RF15,2024
+10 seeds,reliability vectorised vs json,0.583941605839416,0.583941605839416,0.0,1e-09,True,W_L144_RF15,2024
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF15,7
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF15,7
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF15,7
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6111583080928368,0.6111583080928368,0.0,1e-09,True,W_L144_RF15,7
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6111583080928368,0.6111583080928368,0.0,1e-09,True,W_L144_RF15,7
+10 seeds,coverage vectorised vs json,0.3154448308209128,0.31544483082091285,5.551115123125783e-17,1e-09,True,W_L144_RF15,7
+10 seeds,earliness vectorised vs json,0.3589370782997852,0.35893707829978533,1.1102230246251565e-16,1e-09,True,W_L144_RF15,7
+10 seeds,accuracy vectorised vs json,0.9087499284536977,0.9087499284536977,0.0,1e-09,True,W_L144_RF15,7
+10 seeds,reliability vectorised vs json,0.5639097744360902,0.5639097744360902,0.0,1e-09,True,W_L144_RF15,7
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF15,13
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF15,13
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF15,13
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6151319327013349,0.6151319327013349,0.0,1e-09,True,W_L144_RF15,13
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.615131932701335,0.6151319327013349,1.1102230246251565e-16,1e-09,True,W_L144_RF15,13
+10 seeds,coverage vectorised vs json,0.30446873919439355,0.3044687391943936,5.551115123125783e-17,1e-09,True,W_L144_RF15,13
+10 seeds,earliness vectorised vs json,0.35962503795845335,0.35962503795845346,1.1102230246251565e-16,1e-09,True,W_L144_RF15,13
+10 seeds,accuracy vectorised vs json,0.9138121402572059,0.9138121402572057,2.220446049250313e-16,1e-09,True,W_L144_RF15,13
+10 seeds,reliability vectorised vs json,0.583941605839416,0.583941605839416,0.0,1e-09,True,W_L144_RF15,13
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF15,77
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF15,77
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF15,77
+10 seeds,CARE real(CAREScore on CSV) vs json,0.620549437812827,0.620549437812827,0.0,1e-09,True,W_L144_RF15,77
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.620549437812827,0.620549437812827,0.0,1e-09,True,W_L144_RF15,77
+10 seeds,coverage vectorised vs json,0.32462501666978766,0.32462501666978766,0.0,1e-09,True,W_L144_RF15,77
+10 seeds,earliness vectorised vs json,0.3681264267820176,0.3681264267820178,1.6653345369377348e-16,1e-09,True,W_L144_RF15,77
+10 seeds,accuracy vectorised vs json,0.913027069886457,0.913027069886457,0.0,1e-09,True,W_L144_RF15,77
+10 seeds,reliability vectorised vs json,0.583941605839416,0.583941605839416,0.0,1e-09,True,W_L144_RF15,77
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF15,2718
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF15,2718
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF15,2718
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6140153866997426,0.6140153866997426,0.0,1e-09,True,W_L144_RF15,2718
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6140153866997426,0.6140153866997426,0.0,1e-09,True,W_L144_RF15,2718
+10 seeds,coverage vectorised vs json,0.3165349706159891,0.3165349706159891,0.0,1e-09,True,W_L144_RF15,2718
+10 seeds,earliness vectorised vs json,0.3435303294871607,0.3435303294871608,5.551115123125783e-17,1e-09,True,W_L144_RF15,2718
+10 seeds,accuracy vectorised vs json,0.9130350137780738,0.9130350137780736,2.220446049250313e-16,1e-09,True,W_L144_RF15,2718
+10 seeds,reliability vectorised vs json,0.583941605839416,0.583941605839416,0.0,1e-09,True,W_L144_RF15,2718
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF15,31415
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF15,31415
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF15,31415
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6162610077957895,0.6162610077957896,1.1102230246251565e-16,1e-09,True,W_L144_RF15,31415
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6162610077957896,0.6162610077957896,0.0,1e-09,True,W_L144_RF15,31415
+10 seeds,coverage vectorised vs json,0.31883495050740374,0.3188349505074038,5.551115123125783e-17,1e-09,True,W_L144_RF15,31415
+10 seeds,earliness vectorised vs json,0.3480647822035607,0.3480647822035608,1.1102230246251565e-16,1e-09,True,W_L144_RF15,31415
+10 seeds,accuracy vectorised vs json,0.9057842134176798,0.9057842134176797,1.1102230246251565e-16,1e-09,True,W_L144_RF15,31415
+10 seeds,reliability vectorised vs json,0.6028368794326241,0.6028368794326241,0.0,1e-09,True,W_L144_RF15,31415
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF30,0
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF30,0
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF30,0
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6063544528860734,0.6063544528860735,1.1102230246251565e-16,1e-09,True,W_L144_RF30,0
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6063544528860734,0.6063544528860735,1.1102230246251565e-16,1e-09,True,W_L144_RF30,0
+10 seeds,coverage vectorised vs json,0.30569868692521424,0.3056986869252143,5.551115123125783e-17,1e-09,True,W_L144_RF30,0
+10 seeds,earliness vectorised vs json,0.35102706716725113,0.3510270671672512,5.551115123125783e-17,1e-09,True,W_L144_RF30,0
+10 seeds,accuracy vectorised vs json,0.9055683679509058,0.9055683679509059,1.1102230246251565e-16,1e-09,True,W_L144_RF30,0
+10 seeds,reliability vectorised vs json,0.5639097744360902,0.5639097744360902,0.0,1e-09,True,W_L144_RF30,0
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF30,1
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF30,1
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF30,1
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6165745957762383,0.6165745957762383,0.0,1e-09,True,W_L144_RF30,1
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6165745957762383,0.6165745957762383,0.0,1e-09,True,W_L144_RF30,1
+10 seeds,coverage vectorised vs json,0.3246717241212992,0.3246717241212992,0.0,1e-09,True,W_L144_RF30,1
+10 seeds,earliness vectorised vs json,0.3567149447472732,0.3567149447472731,1.1102230246251565e-16,1e-09,True,W_L144_RF30,1
+10 seeds,accuracy vectorised vs json,0.8987297321875176,0.8987297321875175,1.1102230246251565e-16,1e-09,True,W_L144_RF30,1
+10 seeds,reliability vectorised vs json,0.6040268456375839,0.6040268456375839,0.0,1e-09,True,W_L144_RF30,1
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF30,42
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF30,42
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF30,42
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6200802439997188,0.6200802439997188,0.0,1e-09,True,W_L144_RF30,42
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6200802439997187,0.6200802439997188,1.1102230246251565e-16,1e-09,True,W_L144_RF30,42
+10 seeds,coverage vectorised vs json,0.33009430788838967,0.33009430788838967,0.0,1e-09,True,W_L144_RF30,42
+10 seeds,earliness vectorised vs json,0.34393372849443254,0.34393372849443254,0.0,1e-09,True,W_L144_RF30,42
+10 seeds,accuracy vectorised vs json,0.9027290754680165,0.9027290754680166,1.1102230246251565e-16,1e-09,True,W_L144_RF30,42
+10 seeds,reliability vectorised vs json,0.6209150326797386,0.6209150326797386,0.0,1e-09,True,W_L144_RF30,42
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF30,123
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF30,123
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF30,123
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6117023343891299,0.6117023343891301,2.220446049250313e-16,1e-09,True,W_L144_RF30,123
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6117023343891299,0.6117023343891301,2.220446049250313e-16,1e-09,True,W_L144_RF30,123
+10 seeds,coverage vectorised vs json,0.3287224762694206,0.3287224762694206,0.0,1e-09,True,W_L144_RF30,123
+10 seeds,earliness vectorised vs json,0.35830077270105043,0.35830077270105054,1.1102230246251565e-16,1e-09,True,W_L144_RF30,123
+10 seeds,accuracy vectorised vs json,0.9005093121587302,0.9005093121587303,1.1102230246251565e-16,1e-09,True,W_L144_RF30,123
+10 seeds,reliability vectorised vs json,0.5704697986577181,0.5704697986577181,0.0,1e-09,True,W_L144_RF30,123
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF30,2024
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF30,2024
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF30,2024
+10 seeds,CARE real(CAREScore on CSV) vs json,0.612258956325977,0.612258956325977,0.0,1e-09,True,W_L144_RF30,2024
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.612258956325977,0.612258956325977,0.0,1e-09,True,W_L144_RF30,2024
+10 seeds,coverage vectorised vs json,0.3182644288869876,0.3182644288869876,0.0,1e-09,True,W_L144_RF30,2024
+10 seeds,earliness vectorised vs json,0.3380439153105256,0.3380439153105256,0.0,1e-09,True,W_L144_RF30,2024
+10 seeds,accuracy vectorised vs json,0.9004797958973942,0.9004797958973942,0.0,1e-09,True,W_L144_RF30,2024
+10 seeds,reliability vectorised vs json,0.6040268456375839,0.6040268456375839,0.0,1e-09,True,W_L144_RF30,2024
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF30,7
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF30,7
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF30,7
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6129986221140172,0.6129986221140172,0.0,1e-09,True,W_L144_RF30,7
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6129986221140172,0.6129986221140172,0.0,1e-09,True,W_L144_RF30,7
+10 seeds,coverage vectorised vs json,0.32912498497352677,0.3291249849735268,5.551115123125783e-17,1e-09,True,W_L144_RF30,7
+10 seeds,earliness vectorised vs json,0.34947276851205805,0.3494727685120581,5.551115123125783e-17,1e-09,True,W_L144_RF30,7
+10 seeds,accuracy vectorised vs json,0.9000942302663885,0.9000942302663885,0.0,1e-09,True,W_L144_RF30,7
+10 seeds,reliability vectorised vs json,0.5862068965517241,0.5862068965517241,0.0,1e-09,True,W_L144_RF30,7
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF30,13
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF30,13
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF30,13
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5938695175309233,0.5938695175309233,0.0,1e-09,True,W_L144_RF30,13
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5938695175309234,0.5938695175309233,1.1102230246251565e-16,1e-09,True,W_L144_RF30,13
+10 seeds,coverage vectorised vs json,0.2845500034317899,0.28455000343178993,5.551115123125783e-17,1e-09,True,W_L144_RF30,13
+10 seeds,earliness vectorised vs json,0.32161634554231433,0.32161634554231433,0.0,1e-09,True,W_L144_RF30,13
+10 seeds,accuracy vectorised vs json,0.910272789882892,0.9102727898828918,1.1102230246251565e-16,1e-09,True,W_L144_RF30,13
+10 seeds,reliability vectorised vs json,0.5426356589147286,0.5426356589147286,0.0,1e-09,True,W_L144_RF30,13
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF30,77
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF30,77
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF30,77
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5945400085486227,0.5945400085486227,0.0,1e-09,True,W_L144_RF30,77
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5945400085486228,0.5945400085486227,1.1102230246251565e-16,1e-09,True,W_L144_RF30,77
+10 seeds,coverage vectorised vs json,0.3152909179275484,0.31529091792754843,5.551115123125783e-17,1e-09,True,W_L144_RF30,77
+10 seeds,earliness vectorised vs json,0.33074441578571684,0.3307444157857168,5.551115123125783e-17,1e-09,True,W_L144_RF30,77
+10 seeds,accuracy vectorised vs json,0.889609726777698,0.8896097267776979,1.1102230246251565e-16,1e-09,True,W_L144_RF30,77
+10 seeds,reliability vectorised vs json,0.5474452554744526,0.5474452554744526,0.0,1e-09,True,W_L144_RF30,77
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF30,2718
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF30,2718
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF30,2718
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6283864099809643,0.6283864099809643,0.0,1e-09,True,W_L144_RF30,2718
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6283864099809643,0.6283864099809643,0.0,1e-09,True,W_L144_RF30,2718
+10 seeds,coverage vectorised vs json,0.3386185921560911,0.33861859215609114,5.551115123125783e-17,1e-09,True,W_L144_RF30,2718
+10 seeds,earliness vectorised vs json,0.38531932639696476,0.38531932639696476,0.0,1e-09,True,W_L144_RF30,2718
+10 seeds,accuracy vectorised vs json,0.9059667626455797,0.9059667626455797,0.0,1e-09,True,W_L144_RF30,2718
+10 seeds,reliability vectorised vs json,0.6060606060606061,0.6060606060606061,0.0,1e-09,True,W_L144_RF30,2718
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF30,31415
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF30,31415
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF30,31415
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6070658144497594,0.6070658144497594,0.0,1e-09,True,W_L144_RF30,31415
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6070658144497594,0.6070658144497594,0.0,1e-09,True,W_L144_RF30,31415
+10 seeds,coverage vectorised vs json,0.30906127430164454,0.3090612743016445,5.551115123125783e-17,1e-09,True,W_L144_RF30,31415
+10 seeds,earliness vectorised vs json,0.3420826184726842,0.34208261847268423,5.551115123125783e-17,1e-09,True,W_L144_RF30,31415
+10 seeds,accuracy vectorised vs json,0.918369962000008,0.9183699620000081,1.1102230246251565e-16,1e-09,True,W_L144_RF30,31415
+10 seeds,reliability vectorised vs json,0.5474452554744526,0.5474452554744526,0.0,1e-09,True,W_L144_RF30,31415
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF60,0
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF60,0
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF60,0
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5841603269268588,0.5841603269268588,0.0,1e-09,True,W_L144_RF60,0
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5841603269268588,0.5841603269268588,0.0,1e-09,True,W_L144_RF60,0
+10 seeds,coverage vectorised vs json,0.3042687898034265,0.3042687898034266,1.1102230246251565e-16,1e-09,True,W_L144_RF60,0
+10 seeds,earliness vectorised vs json,0.3301423474697497,0.33014234746974974,5.551115123125783e-17,1e-09,True,W_L144_RF60,0
+10 seeds,accuracy vectorised vs json,0.8980972094648725,0.8980972094648726,1.1102230246251565e-16,1e-09,True,W_L144_RF60,0
+10 seeds,reliability vectorised vs json,0.49019607843137253,0.49019607843137253,0.0,1e-09,True,W_L144_RF60,0
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF60,1
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF60,1
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF60,1
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6017785761870738,0.6017785761870739,1.1102230246251565e-16,1e-09,True,W_L144_RF60,1
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6017785761870739,0.6017785761870739,0.0,1e-09,True,W_L144_RF60,1
+10 seeds,coverage vectorised vs json,0.3122315109080285,0.3122315109080286,1.1102230246251565e-16,1e-09,True,W_L144_RF60,1
+10 seeds,earliness vectorised vs json,0.3299388343768754,0.3299388343768754,0.0,1e-09,True,W_L144_RF60,1
+10 seeds,accuracy vectorised vs json,0.8892436207664092,0.8892436207664092,0.0,1e-09,True,W_L144_RF60,1
+10 seeds,reliability vectorised vs json,0.5882352941176471,0.5882352941176471,0.0,1e-09,True,W_L144_RF60,1
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF60,42
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF60,42
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF60,42
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6057607361482751,0.6057607361482751,0.0,1e-09,True,W_L144_RF60,42
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6057607361482751,0.6057607361482751,0.0,1e-09,True,W_L144_RF60,42
+10 seeds,coverage vectorised vs json,0.31606178573664634,0.3160617857366464,5.551115123125783e-17,1e-09,True,W_L144_RF60,42
+10 seeds,earliness vectorised vs json,0.344503410054464,0.34450341005446405,5.551115123125783e-17,1e-09,True,W_L144_RF60,42
+10 seeds,accuracy vectorised vs json,0.9004312992127212,0.9004312992127212,0.0,1e-09,True,W_L144_RF60,42
+10 seeds,reliability vectorised vs json,0.5673758865248227,0.5673758865248227,0.0,1e-09,True,W_L144_RF60,42
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF60,123
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF60,123
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF60,123
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5995619716059414,0.5995619716059414,0.0,1e-09,True,W_L144_RF60,123
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5995619716059414,0.5995619716059414,0.0,1e-09,True,W_L144_RF60,123
+10 seeds,coverage vectorised vs json,0.32709533812933295,0.327095338129333,5.551115123125783e-17,1e-09,True,W_L144_RF60,123
+10 seeds,earliness vectorised vs json,0.33891003735733577,0.3389100373573359,1.1102230246251565e-16,1e-09,True,W_L144_RF60,123
+10 seeds,accuracy vectorised vs json,0.8999447944630085,0.8999447944630085,0.0,1e-09,True,W_L144_RF60,123
+10 seeds,reliability vectorised vs json,0.5319148936170213,0.5319148936170213,0.0,1e-09,True,W_L144_RF60,123
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF60,2024
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF60,2024
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF60,2024
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6123504479594516,0.6123504479594516,0.0,1e-09,True,W_L144_RF60,2024
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6123504479594515,0.6123504479594516,1.1102230246251565e-16,1e-09,True,W_L144_RF60,2024
+10 seeds,coverage vectorised vs json,0.3361343740325408,0.3361343740325408,0.0,1e-09,True,W_L144_RF60,2024
+10 seeds,earliness vectorised vs json,0.35140098237842654,0.35140098237842665,1.1102230246251565e-16,1e-09,True,W_L144_RF60,2024
+10 seeds,accuracy vectorised vs json,0.900484237871489,0.9004842378714892,2.220446049250313e-16,1e-09,True,W_L144_RF60,2024
+10 seeds,reliability vectorised vs json,0.5732484076433121,0.5732484076433121,0.0,1e-09,True,W_L144_RF60,2024
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF60,7
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF60,7
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF60,7
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5882135680984478,0.5882135680984478,0.0,1e-09,True,W_L144_RF60,7
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5882135680984478,0.5882135680984478,0.0,1e-09,True,W_L144_RF60,7
+10 seeds,coverage vectorised vs json,0.31703862714845576,0.31703862714845576,0.0,1e-09,True,W_L144_RF60,7
+10 seeds,earliness vectorised vs json,0.3370881608642898,0.3370881608642898,0.0,1e-09,True,W_L144_RF60,7
+10 seeds,accuracy vectorised vs json,0.902091215894919,0.902091215894919,0.0,1e-09,True,W_L144_RF60,7
+10 seeds,reliability vectorised vs json,0.4827586206896552,0.4827586206896552,0.0,1e-09,True,W_L144_RF60,7
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF60,13
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF60,13
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF60,13
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6043544682222524,0.6043544682222524,0.0,1e-09,True,W_L144_RF60,13
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6043544682222524,0.6043544682222524,0.0,1e-09,True,W_L144_RF60,13
+10 seeds,coverage vectorised vs json,0.32032414683225546,0.32032414683225546,0.0,1e-09,True,W_L144_RF60,13
+10 seeds,earliness vectorised vs json,0.3501307049911418,0.35013070499114185,5.551115123125783e-17,1e-09,True,W_L144_RF60,13
+10 seeds,accuracy vectorised vs json,0.8961556390538701,0.8961556390538702,1.1102230246251565e-16,1e-09,True,W_L144_RF60,13
+10 seeds,reliability vectorised vs json,0.5590062111801242,0.5590062111801242,0.0,1e-09,True,W_L144_RF60,13
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF60,77
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF60,77
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF60,77
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5993206825003263,0.5993206825003261,2.220446049250313e-16,1e-09,True,W_L144_RF60,77
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5993206825003261,0.5993206825003261,0.0,1e-09,True,W_L144_RF60,77
+10 seeds,coverage vectorised vs json,0.3120557218883754,0.31205572188837544,5.551115123125783e-17,1e-09,True,W_L144_RF60,77
+10 seeds,earliness vectorised vs json,0.3274982602329063,0.32749826023290635,5.551115123125783e-17,1e-09,True,W_L144_RF60,77
+10 seeds,accuracy vectorised vs json,0.8932898158613155,0.8932898158613156,1.1102230246251565e-16,1e-09,True,W_L144_RF60,77
+10 seeds,reliability vectorised vs json,0.5704697986577181,0.5704697986577181,0.0,1e-09,True,W_L144_RF60,77
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF60,2718
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF60,2718
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF60,2718
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6175305235003032,0.6175305235003032,0.0,1e-09,True,W_L144_RF60,2718
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6175305235003032,0.6175305235003032,0.0,1e-09,True,W_L144_RF60,2718
+10 seeds,coverage vectorised vs json,0.31641407323097853,0.31641407323097853,0.0,1e-09,True,W_L144_RF60,2718
+10 seeds,earliness vectorised vs json,0.3422780224320159,0.3422780224320159,0.0,1e-09,True,W_L144_RF60,2718
+10 seeds,accuracy vectorised vs json,0.91944920501864,0.91944920501864,0.0,1e-09,True,W_L144_RF60,2718
+10 seeds,reliability vectorised vs json,0.5900621118012422,0.5900621118012422,0.0,1e-09,True,W_L144_RF60,2718
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF60,31415
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF60,31415
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF60,31415
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5923170003138297,0.5923170003138298,1.1102230246251565e-16,1e-09,True,W_L144_RF60,31415
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5923170003138296,0.5923170003138298,2.220446049250313e-16,1e-09,True,W_L144_RF60,31415
+10 seeds,coverage vectorised vs json,0.3128000071665216,0.3128000071665216,0.0,1e-09,True,W_L144_RF60,31415
+10 seeds,earliness vectorised vs json,0.3291298755943901,0.32912987559439016,5.551115123125783e-17,1e-09,True,W_L144_RF60,31415
+10 seeds,accuracy vectorised vs json,0.8983896509073862,0.8983896509073865,3.3306690738754696e-16,1e-09,True,W_L144_RF60,31415
+10 seeds,reliability vectorised vs json,0.5228758169934641,0.5228758169934641,0.0,1e-09,True,W_L144_RF60,31415
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF213,0
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF213,0
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF213,0
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5905854218204081,0.5905854218204081,0.0,1e-09,True,W_L144_RF213,0
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5905854218204081,0.5905854218204081,0.0,1e-09,True,W_L144_RF213,0
+10 seeds,coverage vectorised vs json,0.31932142251000944,0.3193214225100095,5.551115123125783e-17,1e-09,True,W_L144_RF213,0
+10 seeds,earliness vectorised vs json,0.32050290102674156,0.3205029010267416,5.551115123125783e-17,1e-09,True,W_L144_RF213,0
+10 seeds,accuracy vectorised vs json,0.8902792034335323,0.8902792034335323,0.0,1e-09,True,W_L144_RF213,0
+10 seeds,reliability vectorised vs json,0.5325443786982249,0.5325443786982249,0.0,1e-09,True,W_L144_RF213,0
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF213,1
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF213,1
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF213,1
+10 seeds,CARE real(CAREScore on CSV) vs json,0.6003827488978788,0.6003827488978788,0.0,1e-09,True,W_L144_RF213,1
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.6003827488978789,0.6003827488978788,1.1102230246251565e-16,1e-09,True,W_L144_RF213,1
+10 seeds,coverage vectorised vs json,0.3193549176006454,0.3193549176006454,0.0,1e-09,True,W_L144_RF213,1
+10 seeds,earliness vectorised vs json,0.33042395922215967,0.3304239592221597,5.551115123125783e-17,1e-09,True,W_L144_RF213,1
+10 seeds,accuracy vectorised vs json,0.8908325345044357,0.8908325345044353,3.3306690738754696e-16,1e-09,True,W_L144_RF213,1
+10 seeds,reliability vectorised vs json,0.5704697986577181,0.5704697986577181,0.0,1e-09,True,W_L144_RF213,1
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF213,42
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF213,42
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF213,42
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5882307834367438,0.5882307834367438,0.0,1e-09,True,W_L144_RF213,42
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5882307834367438,0.5882307834367438,0.0,1e-09,True,W_L144_RF213,42
+10 seeds,coverage vectorised vs json,0.31164875307519657,0.31164875307519657,0.0,1e-09,True,W_L144_RF213,42
+10 seeds,earliness vectorised vs json,0.2978890195478711,0.29788901954787117,5.551115123125783e-17,1e-09,True,W_L144_RF213,42
+10 seeds,accuracy vectorised vs json,0.8880302945025482,0.888030294502548,2.220446049250313e-16,1e-09,True,W_L144_RF213,42
+10 seeds,reliability vectorised vs json,0.5555555555555556,0.5555555555555556,0.0,1e-09,True,W_L144_RF213,42
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF213,123
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF213,123
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF213,123
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5707686900491035,0.5707686900491035,0.0,1e-09,True,W_L144_RF213,123
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5707686900491035,0.5707686900491035,0.0,1e-09,True,W_L144_RF213,123
+10 seeds,coverage vectorised vs json,0.3187055413755533,0.3187055413755533,0.0,1e-09,True,W_L144_RF213,123
+10 seeds,earliness vectorised vs json,0.31032975957900005,0.31032975957900005,0.0,1e-09,True,W_L144_RF213,123
+10 seeds,accuracy vectorised vs json,0.8775047457864216,0.8775047457864215,1.1102230246251565e-16,1e-09,True,W_L144_RF213,123
+10 seeds,reliability vectorised vs json,0.4697986577181208,0.4697986577181208,0.0,1e-09,True,W_L144_RF213,123
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF213,2024
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF213,2024
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF213,2024
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5895371484732095,0.5895371484732095,0.0,1e-09,True,W_L144_RF213,2024
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5895371484732095,0.5895371484732095,0.0,1e-09,True,W_L144_RF213,2024
+10 seeds,coverage vectorised vs json,0.35029892309245464,0.3502989230924547,5.551115123125783e-17,1e-09,True,W_L144_RF213,2024
+10 seeds,earliness vectorised vs json,0.32385896226577915,0.32385896226577915,0.0,1e-09,True,W_L144_RF213,2024
+10 seeds,accuracy vectorised vs json,0.8766483215674906,0.8766483215674906,0.0,1e-09,True,W_L144_RF213,2024
+10 seeds,reliability vectorised vs json,0.5202312138728323,0.5202312138728323,0.0,1e-09,True,W_L144_RF213,2024
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF213,7
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF213,7
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF213,7
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5956597073239871,0.595659707323987,1.1102230246251565e-16,1e-09,True,W_L144_RF213,7
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.595659707323987,0.595659707323987,0.0,1e-09,True,W_L144_RF213,7
+10 seeds,coverage vectorised vs json,0.3328246861185902,0.3328246861185902,0.0,1e-09,True,W_L144_RF213,7
+10 seeds,earliness vectorised vs json,0.32591770129001535,0.3259177012900154,5.551115123125783e-17,1e-09,True,W_L144_RF213,7
+10 seeds,accuracy vectorised vs json,0.8787129858482683,0.8787129858482683,0.0,1e-09,True,W_L144_RF213,7
+10 seeds,reliability vectorised vs json,0.5621301775147929,0.5621301775147929,0.0,1e-09,True,W_L144_RF213,7
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF213,13
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF213,13
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF213,13
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5874364114315572,0.5874364114315572,0.0,1e-09,True,W_L144_RF213,13
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5874364114315572,0.5874364114315572,0.0,1e-09,True,W_L144_RF213,13
+10 seeds,coverage vectorised vs json,0.3125133366370676,0.3125133366370676,0.0,1e-09,True,W_L144_RF213,13
+10 seeds,earliness vectorised vs json,0.31721850775422233,0.31721850775422233,0.0,1e-09,True,W_L144_RF213,13
+10 seeds,accuracy vectorised vs json,0.8809978336559753,0.8809978336559753,0.0,1e-09,True,W_L144_RF213,13
+10 seeds,reliability vectorised vs json,0.5454545454545454,0.5454545454545454,0.0,1e-09,True,W_L144_RF213,13
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF213,77
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF213,77
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF213,77
+10 seeds,CARE real(CAREScore on CSV) vs json,0.601643080287708,0.601643080287708,0.0,1e-09,True,W_L144_RF213,77
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.601643080287708,0.601643080287708,0.0,1e-09,True,W_L144_RF213,77
+10 seeds,coverage vectorised vs json,0.33716791288257036,0.3371679128825704,5.551115123125783e-17,1e-09,True,W_L144_RF213,77
+10 seeds,earliness vectorised vs json,0.3210136889497856,0.3210136889497856,0.0,1e-09,True,W_L144_RF213,77
+10 seeds,accuracy vectorised vs json,0.8939518110456955,0.8939518110456955,0.0,1e-09,True,W_L144_RF213,77
+10 seeds,reliability vectorised vs json,0.5621301775147929,0.5621301775147929,0.0,1e-09,True,W_L144_RF213,77
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF213,2718
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF213,2718
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF213,2718
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5831425387193414,0.5831425387193414,0.0,1e-09,True,W_L144_RF213,2718
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.5831425387193413,0.5831425387193414,1.1102230246251565e-16,1e-09,True,W_L144_RF213,2718
+10 seeds,coverage vectorised vs json,0.320971191621814,0.320971191621814,0.0,1e-09,True,W_L144_RF213,2718
+10 seeds,earliness vectorised vs json,0.30889266770240903,0.30889266770240914,1.1102230246251565e-16,1e-09,True,W_L144_RF213,2718
+10 seeds,accuracy vectorised vs json,0.8881473470725474,0.8881473470725477,3.3306690738754696e-16,1e-09,True,W_L144_RF213,2718
+10 seeds,reliability vectorised vs json,0.5095541401273885,0.5095541401273885,0.0,1e-09,True,W_L144_RF213,2718
+10 seeds,95 unique events 0..94,95.0,95.0,0.0,0.0,True,W_L144_RF213,31415
+10 seeds,n anomaly / n normal = 45 / 50 and = json,45.0,45.0,0.0,0.0,True,W_L144_RF213,31415
+10 seeds,anomaly_detected == (max_criticality >= 72),1.0,1.0,0.0,0.0,True,W_L144_RF213,31415
+10 seeds,CARE real(CAREScore on CSV) vs json,0.5898599921747938,0.5898599921747939,1.1102230246251565e-16,1e-09,True,W_L144_RF213,31415
+10 seeds,CARE vectorised(a_common.care_weighted) vs json,0.589859992174794,0.5898599921747939,1.1102230246251565e-16,1e-09,True,W_L144_RF213,31415
+10 seeds,coverage vectorised vs json,0.3344953280305958,0.33449532803059584,5.551115123125783e-17,1e-09,True,W_L144_RF213,31415
+10 seeds,earliness vectorised vs json,0.33203562513056356,0.33203562513056356,0.0,1e-09,True,W_L144_RF213,31415
+10 seeds,accuracy vectorised vs json,0.8751123145072929,0.8751123145072927,2.220446049250313e-16,1e-09,True,W_L144_RF213,31415
+10 seeds,reliability vectorised vs json,0.5325443786982249,0.5325443786982249,0.0,1e-09,True,W_L144_RF213,31415

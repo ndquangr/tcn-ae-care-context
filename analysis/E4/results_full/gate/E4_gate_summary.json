@@ -1,0 +1,19 @@
+{
+  "gate": "E4 m=1.00 vs saved P2",
+  "pass": true,
+  "n_jobs": 110,
+  "n_events_AB": 4070,
+  "n_events_C": 6380,
+  "n_prediction_mismatch": 0,
+  "n_problems": 0,
+  "n_worker_errors": 0,
+  "missing_jobs": [],
+  "jobs_in_B_not_checked": [],
+  "max_abs_job_metric_diff": 1.1102230246251565e-16,
+  "tol": 1e-09,
+  "max_shift_literal_formula_at_m1": 1.1102230246251565e-16,
+  "tensorflow_imported": false,
+  "b_jobs_long": "B_out/tables/B_jobs_long.csv",
+  "care_sha256_note": "CAREScore loaded from --code-root",
+  "seconds": 11.7
+}
